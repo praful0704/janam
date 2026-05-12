@@ -1,0 +1,115 @@
+﻿<liml8>
+  <analysis type="S30" />
+  <node nid="1" x="0" y="0" z="0" />
+  <node nid="2" x="-400" y="300" z="0" />
+  <node nid="3" x="-900" y="300" z="0" />
+  <elset name="Default" color="-6710887" material="Material">
+    <elem eid="1" shape="line2" nodes="1 2" />
+    <elem eid="2" shape="line2" nodes="2 3" />
+  </elset>
+  <fix selection="Unnamed" />
+  <fix selection="Unnamed(2)" />
+  <force selection="Unnamed(3)">
+    <x>0</x>
+    <y>-12000</y>
+    <z>0</z>
+  </force>
+  <mat mid="1" name="Material">
+    <geometric type="CircularBar" roundod="16" />
+    <mechanical type="Isotropic" youngsmodulus="200000" poissonratio="0.3" />
+  </mat>
+  <faceselection name="Unnamed">
+    <face eid="2" faceid="3" />
+  </faceselection>
+  <faceselection name="Unnamed(2)">
+    <face eid="1" faceid="2" />
+  </faceselection>
+  <faceselection name="Unnamed(3)">
+    <face eid="1" faceid="3" />
+    <face eid="2" faceid="2" />
+  </faceselection>
+  <solution>
+    <analysis type="S30" />
+    <node nid="1" x="0" y="0" z="0" />
+    <node nid="2" x="-400" y="300" z="0" />
+    <node nid="3" x="-900" y="300" z="0" />
+    <elset name="Default" color="-6710887" material="Material">
+      <elem eid="1" shape="line2" nodes="1 2" />
+      <elem eid="2" shape="line2" nodes="2 3" />
+    </elset>
+    <fix selection="Unnamed" />
+    <fix selection="Unnamed(2)" />
+    <force selection="Unnamed(3)">
+      <x>0</x>
+      <y>-12000</y>
+      <z>0</z>
+    </force>
+    <mat mid="1" name="Material">
+      <geometric type="CircularBar" roundod="16" />
+      <mechanical type="Isotropic" youngsmodulus="200000" poissonratio="0.3" />
+    </mat>
+    <faceselection name="Unnamed">
+      <face eid="2" faceid="3" />
+    </faceselection>
+    <faceselection name="Unnamed(2)">
+      <face eid="1" faceid="2" />
+    </faceselection>
+    <faceselection name="Unnamed(3)">
+      <face eid="1" faceid="3" />
+      <face eid="2" faceid="2" />
+    </faceselection>
+    <table>
+      <component>Default</component>
+      <namedselection>Unnamed</namedselection>
+      <namedselection>Unnamed(2)</namedselection>
+      <namedselection>Unnamed(3)</namedselection>
+      <fieldvalue>displx</fieldvalue>
+      <fieldvalue>disply</fieldvalue>
+      <fieldvalue>displz</fieldvalue>
+      <fieldvalue>rotx</fieldvalue>
+      <fieldvalue>roty</fieldvalue>
+      <fieldvalue>rotz</fieldvalue>
+      <fieldvalue>tensileforce</fieldvalue>
+      <fieldvalue>sheary</fieldvalue>
+      <fieldvalue>shearz</fieldvalue>
+      <fieldvalue>torsion</fieldvalue>
+      <fieldvalue>bendingmomy</fieldvalue>
+      <fieldvalue>bendingmomz</fieldvalue>
+      <fieldvalue>twistangle</fieldvalue>
+      <fieldvalue>stresspt1</fieldvalue>
+      <fieldvalue>stresspt2</fieldvalue>
+      <fieldvalue>stresspt3</fieldvalue>
+      <fieldvalue>stresspt4</fieldvalue>
+      <fieldvalue>stressptu</fieldvalue>
+      <fieldvalue>displmag</fieldvalue>
+    </table>
+    <results>
+      <stats start="2026-04-26T14:33:35.76" end="2026-04-26T14:33:35.78" duration=".02" />
+      <node nid="1" displx="0" disply="0" displz="0" rotx="0" roty="0" rotz="0" tensileforce="-19876.3953943719" sheary="41.0593160211442" shearz="0" torsion="0" bendingmomy="0" bendingmomz="-10232.8296879382" twistangle="0" stresspt1="-98.8570805582273" stresspt2="-73.4101207667765" stresspt3="-98.8570805582273" stresspt4="-124.304040349678" stressptu="-98.8570805582273" displmag="0" />
+      <node nid="2" displx="-0.19740784268967" disply="-0.675114959245508" displz="0" rotx="0" roty="0" rotz="-2.48674293529491E-05" tensileforce="-17876.4380601284" sheary="-0.127997269391589" shearz="0" torsion="0" bendingmomy="0" bendingmomz="10296.828322634" twistangle="0" stresspt1="-88.9101088170477" stresspt2="-114.516220156357" stresspt3="-88.9101088170477" stresspt4="-63.303997477738" stressptu="-88.9101088170477" displmag="0.703384720158501" />
+      <node nid="3" displx="0" disply="0" displz="0" rotx="0" roty="0" rotz="0" tensileforce="-15876.4807258849" sheary="-41.3153105599274" shearz="0" torsion="0" bendingmomy="0" bendingmomz="-10360.8269573298" twistangle="0" stresspt1="-78.963137075868" stresspt2="-53.1978741886994" stresspt3="-78.963137075868" stresspt4="-104.728399963037" stressptu="-78.963137075868" displmag="0" />
+      <elem eid="1">
+        <localnode id="1" tensileforce="-19876.3953943719" sheary="41.0593160211442" shearz="0" torsion="0" bendingmomy="0" bendingmomz="-10232.8296879382" twistangle="0" stresspt1="-98.8570805582273" stresspt2="-73.4101207667765" stresspt3="-98.8570805582273" stresspt4="-124.304040349678" stressptu="-98.8570805582273" />
+        <localnode id="2" tensileforce="-19876.3953943719" sheary="41.0593160211442" shearz="0" torsion="0" bendingmomy="0" bendingmomz="10296.828322634" twistangle="0" stresspt1="-98.8570805582273" stresspt2="-124.463191897537" stresspt3="-98.8570805582273" stresspt4="-73.2509692189176" stressptu="-98.8570805582273" />
+      </elem>
+      <elem eid="2">
+        <localnode id="1" tensileforce="-15876.4807258849" sheary="-41.3153105599274" shearz="0" torsion="0" bendingmomy="0" bendingmomz="10296.828322634" twistangle="0" stresspt1="-78.963137075868" stresspt2="-104.569248415178" stresspt3="-78.963137075868" stresspt4="-53.3570257365583" stressptu="-78.963137075868" />
+        <localnode id="2" tensileforce="-15876.4807258849" sheary="-41.3153105599274" shearz="0" torsion="0" bendingmomy="0" bendingmomz="-10360.8269573298" twistangle="0" stresspt1="-78.963137075868" stresspt2="-53.1978741886994" stresspt3="-78.963137075868" stresspt4="-104.728399963037" stressptu="-78.963137075868" />
+      </elem>
+      <reactions>
+        <forcex nid="3" value="15876.4807258849" />
+        <forcey nid="3" value="41.3153105599274" />
+        <forcez nid="3" value="0" />
+        <momx nid="3" value="0" />
+        <momy nid="3" value="0" />
+        <momz nid="3" value="10360.8269573298" />
+        <forcex nid="1" value="-15876.4807258849" />
+        <forcey nid="1" value="11958.6846894401" />
+        <forcez nid="1" value="0" />
+        <momx nid="1" value="0" />
+        <momy nid="1" value="0" />
+        <momz nid="1" value="-10232.8296879382" />
+      </reactions>
+    </results>
+  </solution>
+</liml8>

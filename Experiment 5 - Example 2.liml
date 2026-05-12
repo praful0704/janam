@@ -1,0 +1,1471 @@
+﻿<liml8>
+  <analysis type="T31" timesteps="10" stepsize="15" />
+  <physics stefan="5.67E-08" />
+  <node nid="1" x="0" y="0" z="0" />
+  <node nid="2" x="-0.3" y="0" z="0" />
+  <node nid="3" x="-0.3" y="0.3" z="0" />
+  <node nid="4" x="0" y="0.3" z="0" />
+  <node nid="5" x="0" y="0.3" z="0.0125" />
+  <node nid="6" x="0" y="0.3" z="0.025" />
+  <node nid="7" x="0" y="0.3" z="0.0375" />
+  <node nid="8" x="0" y="0.3" z="0.05" />
+  <node nid="9" x="-0.3" y="0.3" z="0.0125" />
+  <node nid="10" x="-0.3" y="0.3" z="0.025" />
+  <node nid="11" x="-0.3" y="0.3" z="0.0375" />
+  <node nid="12" x="-0.3" y="0.3" z="0.05" />
+  <node nid="13" x="-0.3" y="0" z="0.0125" />
+  <node nid="14" x="-0.3" y="0" z="0.025" />
+  <node nid="15" x="-0.3" y="0" z="0.0375" />
+  <node nid="16" x="-0.3" y="0" z="0.05" />
+  <node nid="17" x="0" y="0" z="0.0125" />
+  <node nid="18" x="0" y="0" z="0.025" />
+  <node nid="19" x="0" y="0" z="0.0375" />
+  <node nid="20" x="0" y="0" z="0.05" />
+  <elset name="Default" color="-6710887" material="Material">
+    <elem eid="1" shape="quad4" nodes="1 4 5 17" />
+    <elem eid="2" shape="quad4" nodes="17 5 6 18" />
+    <elem eid="3" shape="quad4" nodes="18 6 7 19" />
+    <elem eid="4" shape="quad4" nodes="19 7 8 20" />
+    <elem eid="5" shape="quad4" nodes="2 1 17 13" />
+    <elem eid="6" shape="quad4" nodes="13 17 18 14" />
+    <elem eid="7" shape="quad4" nodes="14 18 19 15" />
+    <elem eid="8" shape="quad4" nodes="15 19 20 16" />
+    <elem eid="9" shape="quad4" nodes="3 2 13 9" />
+    <elem eid="10" shape="quad4" nodes="9 13 14 10" />
+    <elem eid="11" shape="quad4" nodes="10 14 15 11" />
+    <elem eid="12" shape="quad4" nodes="11 15 16 12" />
+    <elem eid="13" shape="quad4" nodes="4 3 9 5" />
+    <elem eid="14" shape="quad4" nodes="5 9 10 6" />
+    <elem eid="15" shape="quad4" nodes="6 10 11 7" />
+    <elem eid="16" shape="quad4" nodes="7 11 12 8" />
+  </elset>
+  <convectionbc selection="Unnamed(2)">
+    <ambienttemp>70</ambienttemp>
+    <coefficient>525</coefficient>
+  </convectionbc>
+  <initialconditions>
+    <temperature2 selection="Unnamed">
+      <value>200</value>
+    </temperature2>
+  </initialconditions>
+  <mat mid="1" name="Material">
+    <geometric type="Plate" thickness="0.01" planestrain="0" />
+    <mechanical type="Isotropic" density="2700" />
+    <thermal type="Isotropic" thermalconductivity="215" specificheat="900" />
+  </mat>
+  <elementselection name="Unnamed">
+    <element eid="1" />
+    <element eid="2" />
+    <element eid="3" />
+    <element eid="4" />
+    <element eid="5" />
+    <element eid="6" />
+    <element eid="7" />
+    <element eid="8" />
+    <element eid="9" />
+    <element eid="10" />
+    <element eid="11" />
+    <element eid="12" />
+    <element eid="13" />
+    <element eid="14" />
+    <element eid="15" />
+    <element eid="16" />
+  </elementselection>
+  <faceselection name="Unnamed(2)">
+    <face eid="4" faceid="5" />
+    <face eid="3" faceid="5" />
+    <face eid="1" faceid="5" />
+    <face eid="2" faceid="5" />
+  </faceselection>
+  <solution>
+    <analysis type="T31" timesteps="10" stepsize="15" />
+    <physics stefan="5.67E-08" />
+    <node nid="1" x="0" y="0" z="0" />
+    <node nid="2" x="-0.3" y="0" z="0" />
+    <node nid="3" x="-0.3" y="0.3" z="0" />
+    <node nid="4" x="0" y="0.3" z="0" />
+    <node nid="5" x="0" y="0.3" z="0.0125" />
+    <node nid="6" x="0" y="0.3" z="0.025" />
+    <node nid="7" x="0" y="0.3" z="0.0375" />
+    <node nid="8" x="0" y="0.3" z="0.05" />
+    <node nid="9" x="-0.3" y="0.3" z="0.0125" />
+    <node nid="10" x="-0.3" y="0.3" z="0.025" />
+    <node nid="11" x="-0.3" y="0.3" z="0.0375" />
+    <node nid="12" x="-0.3" y="0.3" z="0.05" />
+    <node nid="13" x="-0.3" y="0" z="0.0125" />
+    <node nid="14" x="-0.3" y="0" z="0.025" />
+    <node nid="15" x="-0.3" y="0" z="0.0375" />
+    <node nid="16" x="-0.3" y="0" z="0.05" />
+    <node nid="17" x="0" y="0" z="0.0125" />
+    <node nid="18" x="0" y="0" z="0.025" />
+    <node nid="19" x="0" y="0" z="0.0375" />
+    <node nid="20" x="0" y="0" z="0.05" />
+    <elset name="Default" color="-6710887" material="Material">
+      <elem eid="1" shape="quad4" nodes="1 4 5 17" />
+      <elem eid="2" shape="quad4" nodes="17 5 6 18" />
+      <elem eid="3" shape="quad4" nodes="18 6 7 19" />
+      <elem eid="4" shape="quad4" nodes="19 7 8 20" />
+      <elem eid="5" shape="quad4" nodes="2 1 17 13" />
+      <elem eid="6" shape="quad4" nodes="13 17 18 14" />
+      <elem eid="7" shape="quad4" nodes="14 18 19 15" />
+      <elem eid="8" shape="quad4" nodes="15 19 20 16" />
+      <elem eid="9" shape="quad4" nodes="3 2 13 9" />
+      <elem eid="10" shape="quad4" nodes="9 13 14 10" />
+      <elem eid="11" shape="quad4" nodes="10 14 15 11" />
+      <elem eid="12" shape="quad4" nodes="11 15 16 12" />
+      <elem eid="13" shape="quad4" nodes="4 3 9 5" />
+      <elem eid="14" shape="quad4" nodes="5 9 10 6" />
+      <elem eid="15" shape="quad4" nodes="6 10 11 7" />
+      <elem eid="16" shape="quad4" nodes="7 11 12 8" />
+    </elset>
+    <convectionbc selection="Unnamed(2)">
+      <ambienttemp>70</ambienttemp>
+      <coefficient>525</coefficient>
+    </convectionbc>
+    <initialconditions>
+      <temperature2 selection="Unnamed">
+        <value>200</value>
+      </temperature2>
+    </initialconditions>
+    <mat mid="1" name="Material">
+      <geometric type="Plate" planestrain="0" />
+      <mechanical type="Isotropic" density="2700" />
+      <thermal type="Isotropic" thermalconductivity="215" specificheat="900" />
+    </mat>
+    <elementselection name="Unnamed">
+      <element eid="1" />
+      <element eid="2" />
+      <element eid="3" />
+      <element eid="4" />
+      <element eid="5" />
+      <element eid="6" />
+      <element eid="7" />
+      <element eid="8" />
+      <element eid="9" />
+      <element eid="10" />
+      <element eid="11" />
+      <element eid="12" />
+      <element eid="13" />
+      <element eid="14" />
+      <element eid="15" />
+      <element eid="16" />
+    </elementselection>
+    <faceselection name="Unnamed(2)">
+      <face eid="4" faceid="5" />
+      <face eid="3" faceid="5" />
+      <face eid="1" faceid="5" />
+      <face eid="2" faceid="5" />
+    </faceselection>
+    <table>
+      <component>Default</component>
+      <namedselection>Unnamed</namedselection>
+      <namedselection>Unnamed(2)</namedselection>
+      <fieldvalue>temperature</fieldvalue>
+      <fieldvalue>heatfluxx</fieldvalue>
+      <fieldvalue>heatfluxy</fieldvalue>
+      <fieldvalue>heatfluxz</fieldvalue>
+      <fieldvalue>heatfluxmag</fieldvalue>
+    </table>
+    <results>
+      <stats start="2026-04-27T12:57:05.89" end="2026-04-27T12:57:06.22" duration=".33" />
+      <timestep id="0" time="0">
+        <node nid="1" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="2" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="3" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="4" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="5" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="6" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="7" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="8" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="9" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="10" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="11" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="12" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="13" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="14" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="15" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="16" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="17" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="18" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="19" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <node nid="20" temperature="200" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        <elem eid="1">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="2">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="3">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="4">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="5">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="6">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="7">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="8">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="9">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="10">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="11">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="12">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="13">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="14">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="15">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="16">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+      </timestep>
+      <timestep id="1" time="15">
+        <node nid="1" temperature="-60" heatfluxx="21500" heatfluxy="0" heatfluxz="-5.86624082643539E-10" heatfluxmag="21500.0000000003" />
+        <node nid="2" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="3" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="4" temperature="-60" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="5" temperature="-60" heatfluxx="21500" heatfluxy="1.22213350550737E-11" heatfluxz="3.91082721762359E-10" heatfluxmag="21500.0000000002" />
+        <node nid="6" temperature="-60" heatfluxx="21500" heatfluxy="1.83320025826106E-11" heatfluxz="0" heatfluxmag="21500.0000000004" />
+        <node nid="7" temperature="-60" heatfluxx="21500" heatfluxy="-2.74980038739159E-11" heatfluxz="-1.9554136088118E-10" heatfluxmag="21500.0000000003" />
+        <node nid="8" temperature="-60" heatfluxx="21500" heatfluxy="3.97193389289896E-11" heatfluxz="3.91082721762359E-10" heatfluxmag="21500.0000000002" />
+        <node nid="9" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="10" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="11" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="12" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="13" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="14" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="15" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="16" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="17" temperature="-60" heatfluxx="21500" heatfluxy="1.22213350550737E-11" heatfluxz="-9.77706804405898E-11" heatfluxmag="21500.0000000002" />
+        <node nid="18" temperature="-60" heatfluxx="21500" heatfluxy="1.83320025826106E-11" heatfluxz="9.77706804405898E-10" heatfluxmag="21500.0000000005" />
+        <node nid="19" temperature="-60.0000000000001" heatfluxx="21500" heatfluxy="-2.74980038739159E-11" heatfluxz="-6.84394763084129E-10" heatfluxmag="21500.0000000012" />
+        <node nid="20" temperature="-59.9999999999999" heatfluxx="21500" heatfluxy="3.97193389289896E-11" heatfluxz="-2.93312041321769E-09" heatfluxmag="21500.0000000014" />
+        <elem eid="1">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="-5.86624082643539E-10" heatfluxmag="5.86624082643539E-10" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="2.44426701101474E-11" heatfluxz="0" heatfluxmag="2.44426701101474E-11" />
+          <localnode id="4" heatfluxx="0" heatfluxy="2.44426701101474E-11" heatfluxz="-5.86624082643539E-10" heatfluxmag="5.87133084112526E-10" />
+        </elem>
+        <elem eid="2">
+          <localnode id="1" heatfluxx="0" heatfluxy="2.44426701101474E-11" heatfluxz="3.91082721762359E-10" heatfluxmag="3.91845810725556E-10" />
+          <localnode id="2" heatfluxx="0" heatfluxy="2.44426701101474E-11" heatfluxz="7.82165443524718E-10" heatfluxmag="7.82547267049303E-10" />
+          <localnode id="3" heatfluxx="0" heatfluxy="3.66640051652212E-11" heatfluxz="7.82165443524718E-10" heatfluxmag="7.83024284629139E-10" />
+          <localnode id="4" heatfluxx="0" heatfluxy="3.66640051652212E-11" heatfluxz="3.91082721762359E-10" heatfluxmag="3.92797587232674E-10" />
+        </elem>
+        <elem eid="3">
+          <localnode id="1" heatfluxx="0" heatfluxy="3.66640051652212E-11" heatfluxz="1.56433088704944E-09" heatfluxmag="1.56476048437185E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="3.66640051652212E-11" heatfluxz="-7.82165443524718E-10" heatfluxmag="7.83024284629139E-10" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-5.49960077478318E-11" heatfluxz="-7.82165443524718E-10" heatfluxmag="7.84096513136246E-10" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-5.49960077478318E-11" heatfluxz="1.56433088704944E-09" heatfluxmag="1.56529731522324E-09" />
+        </elem>
+        <elem eid="4">
+          <localnode id="1" heatfluxx="0" heatfluxy="-5.49960077478318E-11" heatfluxz="-2.93312041321769E-09" heatfluxmag="2.93363595548298E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-5.49960077478318E-11" heatfluxz="3.91082721762359E-10" heatfluxmag="3.94930697881609E-10" />
+          <localnode id="3" heatfluxx="0" heatfluxy="7.94386778579792E-11" heatfluxz="3.91082721762359E-10" heatfluxmag="3.99069165434864E-10" />
+          <localnode id="4" heatfluxx="0" heatfluxy="7.94386778579792E-11" heatfluxz="-2.93312041321769E-09" heatfluxmag="2.93419594812176E-09" />
+        </elem>
+        <elem eid="5">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="-5.86624082643539E-10" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="43000" heatfluxy="0" heatfluxz="-5.86624082643539E-10" heatfluxmag="43000" />
+          <localnode id="4" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+        </elem>
+        <elem eid="6">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="3.91082721762359E-10" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="43000" heatfluxy="0" heatfluxz="3.91082721762359E-10" heatfluxmag="43000" />
+          <localnode id="4" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+        </elem>
+        <elem eid="7">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="1.56433088704944E-09" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="1.56433088704944E-09" heatfluxmag="43000.0000000001" />
+          <localnode id="4" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000001" />
+        </elem>
+        <elem eid="8">
+          <localnode id="1" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000001" />
+          <localnode id="2" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="-2.93312041321769E-09" heatfluxmag="43000.0000000001" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="-2.93312041321769E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="9">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="10">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="11">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="12">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="13">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="4" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+        </elem>
+        <elem eid="14">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="7.82165443524718E-10" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="4" heatfluxx="43000" heatfluxy="0" heatfluxz="7.82165443524718E-10" heatfluxmag="43000" />
+        </elem>
+        <elem eid="15">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="-7.82165443524718E-10" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="4" heatfluxx="43000" heatfluxy="0" heatfluxz="-7.82165443524718E-10" heatfluxmag="43000" />
+        </elem>
+        <elem eid="16">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="3.91082721762359E-10" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="4" heatfluxx="43000" heatfluxy="0" heatfluxz="3.91082721762359E-10" heatfluxmag="43000" />
+        </elem>
+      </timestep>
+      <timestep id="2" time="30">
+        <node nid="1" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="7.82165443524718E-10" heatfluxmag="71666.6666666671" />
+        <node nid="2" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="3" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="4" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="1.9554136088118E-09" heatfluxmag="71666.6666666676" />
+        <node nid="5" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="3.66640051652212E-11" heatfluxz="-1.56433088704944E-09" heatfluxmag="71666.6666666684" />
+        <node nid="6" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="-8.55493453855161E-11" heatfluxz="5.86624082643539E-10" heatfluxmag="71666.6666666696" />
+        <node nid="7" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="1.09992015495664E-10" heatfluxz="3.91082721762359E-10" heatfluxmag="71666.6666666695" />
+        <node nid="8" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="-8.55493453855161E-11" heatfluxz="-5.47515810467303E-09" heatfluxmag="71666.6666666695" />
+        <node nid="9" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="10" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="11" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="12" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="13" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="14" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="15" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="16" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="17" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="3.66640051652212E-11" heatfluxz="5.86624082643539E-10" heatfluxmag="71666.6666666669" />
+        <node nid="18" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="-8.55493453855161E-11" heatfluxz="-1.36878952616826E-09" heatfluxmag="71666.6666666675" />
+        <node nid="19" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="1.09992015495664E-10" heatfluxz="3.91082721762359E-10" heatfluxmag="71666.6666666685" />
+        <node nid="20" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="-8.55493453855161E-11" heatfluxz="3.91082721762359E-09" heatfluxmag="71666.6666666686" />
+        <elem eid="1">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="7.82165443524718E-10" heatfluxmag="7.82165443524718E-10" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="1.9554136088118E-09" heatfluxmag="1.9554136088118E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="7.33280103304423E-11" heatfluxz="1.9554136088118E-09" heatfluxmag="1.95678802598171E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="7.33280103304423E-11" heatfluxz="7.82165443524718E-10" heatfluxmag="7.85595174465348E-10" />
+        </elem>
+        <elem eid="2">
+          <localnode id="1" heatfluxx="0" heatfluxy="7.33280103304423E-11" heatfluxz="3.91082721762359E-10" heatfluxmag="3.97897841612739E-10" />
+          <localnode id="2" heatfluxx="0" heatfluxy="7.33280103304423E-11" heatfluxz="-5.08407538291067E-09" heatfluxmag="5.08460416317901E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="-5.08407538291067E-09" heatfluxmag="5.08695363268645E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="3.91082721762359E-10" heatfluxmag="4.26872881833241E-10" />
+        </elem>
+        <elem eid="3">
+          <localnode id="1" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="-3.12866177409887E-09" heatfluxmag="3.13333676113677E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="6.25732354819775E-09" heatfluxmag="6.2596623510229E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="2.19984030991327E-10" heatfluxz="6.25732354819775E-09" heatfluxmag="6.26118926089295E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="2.19984030991327E-10" heatfluxz="-3.12866177409887E-09" heatfluxmag="3.13638605254498E-09" />
+        </elem>
+        <elem eid="4">
+          <localnode id="1" heatfluxx="0" heatfluxy="2.19984030991327E-10" heatfluxz="3.91082721762359E-09" heatfluxmag="3.91700938216858E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="2.19984030991327E-10" heatfluxz="-5.47515810467303E-09" heatfluxmag="5.479575644615E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="-5.47515810467303E-09" heatfluxmag="5.47783086934512E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="3.91082721762359E-09" heatfluxmag="3.91456821221563E-09" />
+        </elem>
+        <elem eid="5">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="7.82165443524718E-10" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="7.82165443524718E-10" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="6">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="3.91082721762359E-10" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="3.91082721762359E-10" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="7">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-3.12866177409887E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-3.12866177409887E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="8">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="3.91082721762359E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="3.91082721762359E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="9">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="10">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="11">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="12">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="13">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="1.9554136088118E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="1.9554136088118E-09" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="14">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-5.08407538291067E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-5.08407538291067E-09" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="15">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="6.25732354819775E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="6.25732354819775E-09" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="16">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-5.47515810467303E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-5.47515810467303E-09" heatfluxmag="143333.333333333" />
+        </elem>
+      </timestep>
+      <timestep id="3" time="45">
+        <node nid="1" temperature="-60" heatfluxx="21500" heatfluxy="0" heatfluxz="-2.93312041321769E-09" heatfluxmag="21500.0000000015" />
+        <node nid="2" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="3" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="4" temperature="-60" heatfluxx="21500" heatfluxy="0" heatfluxz="1.9554136088118E-10" heatfluxmag="21500.0000000001" />
+        <node nid="5" temperature="-60" heatfluxx="21500" heatfluxy="7.02726765666739E-11" heatfluxz="9.77706804405898E-10" heatfluxmag="21500.0000000005" />
+        <node nid="6" temperature="-60.0000000000001" heatfluxx="21500" heatfluxy="6.72173428029055E-11" heatfluxz="-1.56433088704944E-09" heatfluxmag="21500.0000000017" />
+        <node nid="7" temperature="-59.9999999999998" heatfluxx="21499.9999999999" heatfluxy="-1.28324018078274E-10" heatfluxz="-7.82165443524718E-10" heatfluxmag="21500.000000002" />
+        <node nid="8" temperature="-60" heatfluxx="21500" heatfluxy="6.11066752753686E-11" heatfluxz="3.32420313498005E-09" heatfluxmag="21500.0000000017" />
+        <node nid="9" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="10" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="11" temperature="0" heatfluxx="21499.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="21499.9999999999" />
+        <node nid="12" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="13" temperature="0" heatfluxx="21499.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="21499.9999999999" />
+        <node nid="14" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="15" temperature="0" heatfluxx="21500.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="21500.0000000001" />
+        <node nid="16" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="17" temperature="-59.9999999999998" heatfluxx="21499.9999999999" heatfluxy="7.02726765666739E-11" heatfluxz="-6.84394763084129E-10" heatfluxmag="21500.0000000011" />
+        <node nid="18" temperature="-59.9999999999999" heatfluxx="21500" heatfluxy="6.72173428029055E-11" heatfluxz="3.03089109365828E-09" heatfluxmag="21500.0000000015" />
+        <node nid="19" temperature="-60.0000000000002" heatfluxx="21500.0000000001" heatfluxy="-1.28324018078274E-10" heatfluxz="-7.82165443524718E-10" heatfluxmag="21500.0000000027" />
+        <node nid="20" temperature="-59.9999999999999" heatfluxx="21500" heatfluxy="6.11066752753686E-11" heatfluxz="-6.06178218731657E-09" heatfluxmag="21500.000000003" />
+        <elem eid="1">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="-2.93312041321769E-09" heatfluxmag="2.93312041321769E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="1.9554136088118E-10" heatfluxmag="1.9554136088118E-10" />
+          <localnode id="3" heatfluxx="0" heatfluxy="1.40545353133348E-10" heatfluxz="1.9554136088118E-10" heatfluxmag="2.40809925257746E-10" />
+          <localnode id="4" heatfluxx="0" heatfluxy="1.40545353133348E-10" heatfluxz="-2.93312041321769E-09" heatfluxmag="2.93648571505494E-09" />
+        </elem>
+        <elem eid="2">
+          <localnode id="1" heatfluxx="0" heatfluxy="1.40545353133348E-10" heatfluxz="1.56433088704944E-09" heatfluxmag="1.57063175839032E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="1.40545353133348E-10" heatfluxz="1.75987224793062E-09" heatfluxmag="1.765475382248E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="1.34434685605811E-10" heatfluxz="1.75987224793062E-09" heatfluxmag="1.76499943731727E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="1.34434685605811E-10" heatfluxz="1.56433088704944E-09" heatfluxmag="1.5700967514363E-09" />
+        </elem>
+        <elem eid="3">
+          <localnode id="1" heatfluxx="0" heatfluxy="1.34434685605811E-10" heatfluxz="4.49745130026713E-09" heatfluxmag="4.49946006571549E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="1.34434685605811E-10" heatfluxz="-4.88853402202949E-09" heatfluxmag="4.89038214961098E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-2.56648036156548E-10" heatfluxz="-4.88853402202949E-09" heatfluxmag="4.89526639714355E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-2.56648036156548E-10" heatfluxz="4.49745130026713E-09" heatfluxmag="4.5047681863485E-09" />
+        </elem>
+        <elem eid="4">
+          <localnode id="1" heatfluxx="0" heatfluxy="-2.56648036156548E-10" heatfluxz="-6.06178218731657E-09" heatfluxmag="6.06721282805634E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-2.56648036156548E-10" heatfluxz="3.32420313498005E-09" heatfluxmag="3.33409578402814E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="1.22213350550737E-10" heatfluxz="3.32420313498005E-09" heatfluxmag="3.32644894529648E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="1.22213350550737E-10" heatfluxz="-6.06178218731657E-09" heatfluxmag="6.06301405156884E-09" />
+        </elem>
+        <elem eid="5">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="-2.93312041321769E-09" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="-2.93312041321769E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="6">
+          <localnode id="1" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="2" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="1.56433088704944E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="3" heatfluxx="43000" heatfluxy="0" heatfluxz="1.56433088704944E-09" heatfluxmag="43000" />
+          <localnode id="4" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+        </elem>
+        <elem eid="7">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="4.49745130026713E-09" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="4.49745130026713E-09" heatfluxmag="43000.0000000001" />
+          <localnode id="4" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000001" />
+        </elem>
+        <elem eid="8">
+          <localnode id="1" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000001" />
+          <localnode id="2" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="-6.06178218731657E-09" heatfluxmag="43000.0000000001" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="-6.06178218731657E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="9">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="10">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="11">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="12">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="13">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="1.9554136088118E-10" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="4" heatfluxx="43000" heatfluxy="0" heatfluxz="1.9554136088118E-10" heatfluxmag="43000" />
+        </elem>
+        <elem eid="14">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="1.75987224793062E-09" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000001" />
+          <localnode id="4" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="1.75987224793062E-09" heatfluxmag="43000.0000000001" />
+        </elem>
+        <elem eid="15">
+          <localnode id="1" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="-4.88853402202949E-09" heatfluxmag="43000.0000000001" />
+          <localnode id="2" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000001" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="-4.88853402202949E-09" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="16">
+          <localnode id="1" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="3.32420313498005E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="2" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="3" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="4" heatfluxx="43000" heatfluxy="0" heatfluxz="3.32420313498005E-09" heatfluxmag="43000" />
+        </elem>
+      </timestep>
+      <timestep id="4" time="60">
+        <node nid="1" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="3.66640051652212E-11" heatfluxz="1.9554136088118E-09" heatfluxmag="71666.6666666676" />
+        <node nid="2" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="3" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="4" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="3.66640051652212E-11" heatfluxz="-2.34649633057415E-09" heatfluxmag="71666.6666666678" />
+        <node nid="5" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="-6.11066752753686E-11" heatfluxz="-1.17324816528708E-09" heatfluxmag="71666.6666666673" />
+        <node nid="6" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="-3.66640051652212E-11" heatfluxz="2.34649633057415E-09" heatfluxmag="71666.6666666679" />
+        <node nid="7" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="1.58877355715958E-10" heatfluxz="-5.86624082643539E-10" heatfluxmag="71666.6666666692" />
+        <node nid="8" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="-9.77706804405898E-11" heatfluxz="-5.86624082643539E-09" heatfluxmag="71666.6666666697" />
+        <node nid="9" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="10" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="11" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="12" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="13" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="14" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="15" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="16" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="17" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="-6.11066752753686E-11" heatfluxz="3.91082721762359E-10" heatfluxmag="71666.6666666674" />
+        <node nid="18" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="-3.66640051652212E-11" heatfluxz="-3.12866177409887E-09" heatfluxmag="71666.6666666682" />
+        <node nid="19" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="1.58877355715958E-10" heatfluxz="7.82165443524718E-10" heatfluxmag="71666.6666666697" />
+        <node nid="20" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="-9.77706804405898E-11" heatfluxz="6.64840626996011E-09" heatfluxmag="71666.6666666699" />
+        <elem eid="1">
+          <localnode id="1" heatfluxx="0" heatfluxy="7.33280103304423E-11" heatfluxz="1.9554136088118E-09" heatfluxmag="1.95678802598171E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="7.33280103304423E-11" heatfluxz="-2.34649633057415E-09" heatfluxmag="2.34764180114791E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-1.22213350550737E-10" heatfluxz="-2.34649633057415E-09" heatfluxmag="2.34967681446849E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-1.22213350550737E-10" heatfluxz="1.9554136088118E-09" heatfluxmag="1.95922905362778E-09" />
+        </elem>
+        <elem eid="2">
+          <localnode id="1" heatfluxx="0" heatfluxy="-1.22213350550737E-10" heatfluxz="-1.17324816528708E-09" heatfluxmag="1.17959627008665E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-1.22213350550737E-10" heatfluxz="0" heatfluxmag="1.22213350550737E-10" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-7.33280103304423E-11" heatfluxz="0" heatfluxmag="7.33280103304423E-11" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-7.33280103304423E-11" heatfluxz="-1.17324816528708E-09" heatfluxmag="1.17553743217667E-09" />
+        </elem>
+        <elem eid="3">
+          <localnode id="1" heatfluxx="0" heatfluxy="-7.33280103304423E-11" heatfluxz="-5.08407538291067E-09" heatfluxmag="5.08460416317901E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-7.33280103304423E-11" heatfluxz="4.69299266114831E-09" heatfluxmag="4.69356550126776E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="3.17754711431917E-10" heatfluxz="4.69299266114831E-09" heatfluxmag="4.70373768127317E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="3.17754711431917E-10" heatfluxz="-5.08407538291067E-09" heatfluxmag="5.09399553943223E-09" />
+        </elem>
+        <elem eid="4">
+          <localnode id="1" heatfluxx="0" heatfluxy="3.17754711431917E-10" heatfluxz="6.64840626996011E-09" heatfluxmag="6.65599534157605E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="3.17754711431917E-10" heatfluxz="-5.86624082643539E-09" heatfluxmag="5.87484037999115E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-1.9554136088118E-10" heatfluxz="-5.86624082643539E-09" heatfluxmag="5.86949894433525E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-1.9554136088118E-10" heatfluxz="6.64840626996011E-09" heatfluxmag="6.6512812565896E-09" />
+        </elem>
+        <elem eid="5">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="1.9554136088118E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="1.9554136088118E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="6">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-1.17324816528708E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-1.17324816528708E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="7">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-5.08407538291067E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-5.08407538291067E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="8">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="6.64840626996011E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="6.64840626996011E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="9">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="10">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="11">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="12">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="13">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-2.34649633057415E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-2.34649633057415E-09" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="14">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="15">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="4.69299266114831E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="4.69299266114831E-09" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="16">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-5.86624082643539E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-5.86624082643539E-09" heatfluxmag="143333.333333333" />
+        </elem>
+      </timestep>
+      <timestep id="5" time="75">
+        <node nid="1" temperature="-60" heatfluxx="21500" heatfluxy="0" heatfluxz="-2.34649633057415E-09" heatfluxmag="21500.0000000012" />
+        <node nid="2" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="3" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="4" temperature="-60" heatfluxx="21500" heatfluxy="0" heatfluxz="3.32420313498005E-09" heatfluxmag="21500.0000000016" />
+        <node nid="5" temperature="-60.0000000000001" heatfluxx="21500.0000000001" heatfluxy="1.19158016786969E-10" heatfluxz="7.82165443524718E-10" heatfluxmag="21500.0000000013" />
+        <node nid="6" temperature="-60" heatfluxx="21500" heatfluxy="5.49960077478318E-11" heatfluxz="-2.73757905233651E-09" heatfluxmag="21500.0000000014" />
+        <node nid="7" temperature="-59.9999999999998" heatfluxx="21499.9999999999" heatfluxy="-1.68043357007264E-10" heatfluxz="9.77706804405898E-11" heatfluxmag="21500.0000000018" />
+        <node nid="8" temperature="-60.0000000000001" heatfluxx="21500" heatfluxy="8.55493453855161E-11" heatfluxz="3.91082721762359E-09" heatfluxmag="21500.000000002" />
+        <node nid="9" temperature="0" heatfluxx="21500.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="21500.0000000001" />
+        <node nid="10" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="11" temperature="0" heatfluxx="21499.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="21499.9999999999" />
+        <node nid="12" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="13" temperature="0" heatfluxx="21499.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="21499.9999999999" />
+        <node nid="14" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="15" temperature="0" heatfluxx="21500.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="21500.0000000001" />
+        <node nid="16" temperature="0" heatfluxx="21499.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="21499.9999999999" />
+        <node nid="17" temperature="-59.9999999999998" heatfluxx="21499.9999999999" heatfluxy="1.19158016786969E-10" heatfluxz="-5.86624082643539E-10" heatfluxmag="21500.0000000008" />
+        <node nid="18" temperature="-59.9999999999999" heatfluxx="21500" heatfluxy="5.49960077478318E-11" heatfluxz="4.10636857850477E-09" heatfluxmag="21500.000000002" />
+        <node nid="19" temperature="-60.0000000000003" heatfluxx="21500.0000000001" heatfluxy="-1.68043357007264E-10" heatfluxz="-6.84394763084129E-10" heatfluxmag="21500.000000004" />
+        <node nid="20" temperature="-59.9999999999998" heatfluxx="21499.9999999999" heatfluxy="8.55493453855161E-11" heatfluxz="-8.40827851789072E-09" heatfluxmag="21500.0000000041" />
+        <elem eid="1">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="-2.34649633057415E-09" heatfluxmag="2.34649633057415E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="3.32420313498005E-09" heatfluxmag="3.32420313498005E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="2.38316033573938E-10" heatfluxz="3.32420313498005E-09" heatfluxmag="3.33273476509452E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="2.38316033573938E-10" heatfluxz="-2.34649633057415E-09" heatfluxmag="2.35856726875796E-09" />
+        </elem>
+        <elem eid="2">
+          <localnode id="1" heatfluxx="0" heatfluxy="2.38316033573938E-10" heatfluxz="1.17324816528708E-09" heatfluxmag="1.19720749630459E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="2.38316033573938E-10" heatfluxz="-1.75987224793062E-09" heatfluxmag="1.77593492586152E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="1.09992015495664E-10" heatfluxz="-1.75987224793062E-09" heatfluxmag="1.763306148265E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="1.09992015495664E-10" heatfluxz="1.17324816528708E-09" heatfluxmag="1.17839276169802E-09" />
+        </elem>
+        <elem eid="3">
+          <localnode id="1" heatfluxx="0" heatfluxy="1.09992015495664E-10" heatfluxz="7.03948899172246E-09" heatfluxmag="7.04034825190165E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="1.09992015495664E-10" heatfluxz="-3.71528585674241E-09" heatfluxmag="3.71691367141921E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-3.36086714014527E-10" heatfluxz="-3.71528585674241E-09" heatfluxmag="3.73045617540902E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-3.36086714014527E-10" heatfluxz="7.03948899172246E-09" heatfluxmag="7.04750732840476E-09" />
+        </elem>
+        <elem eid="4">
+          <localnode id="1" heatfluxx="0" heatfluxy="-3.36086714014527E-10" heatfluxz="-8.40827851789072E-09" heatfluxmag="8.41499268649472E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-3.36086714014527E-10" heatfluxz="3.91082721762359E-09" heatfluxmag="3.92524187859074E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="1.71098690771032E-10" heatfluxz="3.91082721762359E-09" heatfluxmag="3.91456821221563E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="1.71098690771032E-10" heatfluxz="-8.40827851789072E-09" heatfluxmag="8.41001916742204E-09" />
+        </elem>
+        <elem eid="5">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="-2.34649633057415E-09" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="-2.34649633057415E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="6">
+          <localnode id="1" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="2" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="1.17324816528708E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="1.17324816528708E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="7">
+          <localnode id="1" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="2" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="7.03948899172246E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="3" heatfluxx="43000.0000000002" heatfluxy="0" heatfluxz="7.03948899172246E-09" heatfluxmag="43000.0000000002" />
+          <localnode id="4" heatfluxx="43000.0000000002" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000002" />
+        </elem>
+        <elem eid="8">
+          <localnode id="1" heatfluxx="43000.0000000002" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000002" />
+          <localnode id="2" heatfluxx="43000.0000000002" heatfluxy="0" heatfluxz="-8.40827851789072E-09" heatfluxmag="43000.0000000002" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="-8.40827851789072E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="9">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="10">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="11">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="12">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="13">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="3.32420313498005E-09" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000001" />
+          <localnode id="4" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="3.32420313498005E-09" heatfluxmag="43000.0000000001" />
+        </elem>
+        <elem eid="14">
+          <localnode id="1" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="-1.75987224793062E-09" heatfluxmag="43000.0000000001" />
+          <localnode id="2" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000001" />
+          <localnode id="3" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="4" heatfluxx="43000" heatfluxy="0" heatfluxz="-1.75987224793062E-09" heatfluxmag="43000" />
+        </elem>
+        <elem eid="15">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="-3.71528585674241E-09" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="-3.71528585674241E-09" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="16">
+          <localnode id="1" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="3.91082721762359E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="2" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="3" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="4" heatfluxx="43000" heatfluxy="0" heatfluxz="3.91082721762359E-09" heatfluxmag="43000" />
+        </elem>
+      </timestep>
+      <timestep id="6" time="90">
+        <node nid="1" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="6.11066752753686E-11" heatfluxz="2.73757905233651E-09" heatfluxmag="71666.666666668" />
+        <node nid="2" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="3" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="4" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="6.11066752753686E-11" heatfluxz="-6.25732354819775E-09" heatfluxmag="71666.6666666697" />
+        <node nid="5" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="-1.34434685605811E-10" heatfluxz="-1.36878952616826E-09" heatfluxmag="71666.6666666692" />
+        <node nid="6" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="-8.55493453855161E-11" heatfluxz="4.10636857850477E-09" heatfluxmag="71666.6666666687" />
+        <node nid="7" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="2.07762695936253E-10" heatfluxz="-1.17324816528708E-09" heatfluxmag="71666.6666666695" />
+        <node nid="8" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="-1.46656020660885E-10" heatfluxz="-7.03948899172246E-09" heatfluxmag="71666.6666666703" />
+        <node nid="9" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="10" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="11" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="12" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="13" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="14" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="15" temperature="0" heatfluxx="-71666.6666666668" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666668" />
+        <node nid="16" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="17" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="-1.34434685605811E-10" heatfluxz="2.15095496969298E-09" heatfluxmag="71666.6666666677" />
+        <node nid="18" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="-8.55493453855161E-11" heatfluxz="-3.91082721762359E-09" heatfluxmag="71666.6666666693" />
+        <node nid="19" temperature="200" heatfluxx="-71666.6666666668" heatfluxy="2.07762695936253E-10" heatfluxz="1.9554136088118E-10" heatfluxmag="71666.6666666716" />
+        <node nid="20" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="-1.46656020660885E-10" heatfluxz="9.77706804405898E-09" heatfluxmag="71666.6666666715" />
+        <elem eid="1">
+          <localnode id="1" heatfluxx="0" heatfluxy="1.22213350550737E-10" heatfluxz="2.73757905233651E-09" heatfluxmag="2.74030567106017E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="1.22213350550737E-10" heatfluxz="-6.25732354819775E-09" heatfluxmag="6.25851692415087E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-2.68869371211622E-10" heatfluxz="-6.25732354819775E-09" heatfluxmag="6.26309737475043E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-2.68869371211622E-10" heatfluxz="2.73757905233651E-09" heatfluxmag="2.75075077143812E-09" />
+        </elem>
+        <elem eid="2">
+          <localnode id="1" heatfluxx="0" heatfluxy="-2.68869371211622E-10" heatfluxz="1.56433088704944E-09" heatfluxmag="1.58726868013976E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-2.68869371211622E-10" heatfluxz="3.51974449586123E-09" heatfluxmag="3.52999887463455E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="3.51974449586123E-09" heatfluxmag="3.52390069073023E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="1.56433088704944E-09" heatfluxmag="1.57366002877383E-09" />
+        </elem>
+        <elem eid="3">
+          <localnode id="1" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="-9.38598532229662E-09" heatfluxmag="9.38754468603751E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="4.69299266114831E-09" heatfluxmag="4.69611061194E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="4.15525391872507E-10" heatfluxz="4.69299266114831E-09" heatfluxmag="4.71135240338511E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="4.15525391872507E-10" heatfluxz="-9.38598532229662E-09" heatfluxmag="9.39517864767128E-09" />
+        </elem>
+        <elem eid="4">
+          <localnode id="1" heatfluxx="0" heatfluxy="4.15525391872507E-10" heatfluxz="9.77706804405898E-09" heatfluxmag="9.7858939749749E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="4.15525391872507E-10" heatfluxz="-7.03948899172246E-09" heatfluxmag="7.05174209794095E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-2.93312041321769E-10" heatfluxz="-7.03948899172246E-09" heatfluxmag="7.04559700935032E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-2.93312041321769E-10" heatfluxz="9.77706804405898E-09" heatfluxmag="9.78146673519588E-09" />
+        </elem>
+        <elem eid="5">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="2.73757905233651E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="2.73757905233651E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="6">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="1.56433088704944E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="1.56433088704944E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="7">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-9.38598532229662E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333334" heatfluxy="0" heatfluxz="-9.38598532229662E-09" heatfluxmag="143333.333333334" />
+          <localnode id="4" heatfluxx="-143333.333333334" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333334" />
+        </elem>
+        <elem eid="8">
+          <localnode id="1" heatfluxx="-143333.333333334" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333334" />
+          <localnode id="2" heatfluxx="-143333.333333334" heatfluxy="0" heatfluxz="9.77706804405898E-09" heatfluxmag="143333.333333334" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="9.77706804405898E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="9">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="10">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="11">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="12">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="13">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-6.25732354819775E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-6.25732354819775E-09" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="14">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="3.51974449586123E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="3.51974449586123E-09" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="15">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="4.69299266114831E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="4.69299266114831E-09" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="16">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-7.03948899172246E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-7.03948899172246E-09" heatfluxmag="143333.333333333" />
+        </elem>
+      </timestep>
+      <timestep id="7" time="105">
+        <node nid="1" temperature="-60" heatfluxx="21500" heatfluxy="-1.22213350550737E-11" heatfluxz="-2.34649633057415E-09" heatfluxmag="21500.0000000012" />
+        <node nid="2" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="3" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="4" temperature="-59.9999999999999" heatfluxx="21500" heatfluxy="-1.22213350550737E-11" heatfluxz="6.25732354819775E-09" heatfluxmag="21500.0000000031" />
+        <node nid="5" temperature="-60.0000000000003" heatfluxx="21500.0000000001" heatfluxy="1.64988023243495E-10" heatfluxz="4.88853402202949E-10" heatfluxmag="21500.000000003" />
+        <node nid="6" temperature="-60" heatfluxx="21500" heatfluxy="6.72173428029055E-11" heatfluxz="-4.00859789806418E-09" heatfluxmag="21500.000000002" />
+        <node nid="7" temperature="-59.9999999999998" heatfluxx="21499.9999999999" heatfluxy="-1.83320025826106E-10" heatfluxz="1.07547748484649E-09" heatfluxmag="21500.0000000018" />
+        <node nid="8" temperature="-60.0000000000001" heatfluxx="21500" heatfluxy="1.31379351842043E-10" heatfluxz="4.88853402202949E-09" heatfluxmag="21500.0000000025" />
+        <node nid="9" temperature="0" heatfluxx="21500.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="21500.0000000001" />
+        <node nid="10" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="11" temperature="0" heatfluxx="21499.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="21499.9999999999" />
+        <node nid="12" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="13" temperature="0" heatfluxx="21499.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="21499.9999999999" />
+        <node nid="14" temperature="0" heatfluxx="21499.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="21499.9999999999" />
+        <node nid="15" temperature="0" heatfluxx="21500.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="21500.0000000001" />
+        <node nid="16" temperature="0" heatfluxx="21499.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="21499.9999999999" />
+        <node nid="17" temperature="-59.9999999999998" heatfluxx="21499.9999999999" heatfluxy="1.64988023243495E-10" heatfluxz="-1.56433088704944E-09" heatfluxmag="21500.0000000007" />
+        <node nid="18" temperature="-59.9999999999998" heatfluxx="21499.9999999999" heatfluxy="6.72173428029055E-11" heatfluxz="4.30190993938595E-09" heatfluxmag="21500.0000000025" />
+        <node nid="19" temperature="-60.0000000000003" heatfluxx="21500.0000000001" heatfluxy="-1.83320025826106E-10" heatfluxz="-3.91082721762359E-10" heatfluxmag="21500.000000005" />
+        <node nid="20" temperature="-59.9999999999997" heatfluxx="21499.9999999999" heatfluxy="1.31379351842043E-10" heatfluxz="-1.01681507658213E-08" heatfluxmag="21500.000000005" />
+        <elem eid="1">
+          <localnode id="1" heatfluxx="0" heatfluxy="-2.44426701101474E-11" heatfluxz="-2.34649633057415E-09" heatfluxmag="2.34662363269445E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-2.44426701101474E-11" heatfluxz="6.25732354819775E-09" heatfluxmag="6.25737128760569E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="3.29976046486991E-10" heatfluxz="6.25732354819775E-09" heatfluxmag="6.26601804801783E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="3.29976046486991E-10" heatfluxz="-2.34649633057415E-09" heatfluxmag="2.36958418728965E-09" />
+        </elem>
+        <elem eid="2">
+          <localnode id="1" heatfluxx="0" heatfluxy="3.29976046486991E-10" heatfluxz="-7.82165443524718E-10" heatfluxmag="8.48921063644556E-10" />
+          <localnode id="2" heatfluxx="0" heatfluxy="3.29976046486991E-10" heatfluxz="-5.27961674379185E-09" heatfluxmag="5.28991844479501E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="1.34434685605811E-10" heatfluxz="-5.27961674379185E-09" heatfluxmag="5.28132801916537E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="1.34434685605811E-10" heatfluxz="-7.82165443524718E-10" heatfluxmag="7.93634340069879E-10" />
+        </elem>
+        <elem eid="3">
+          <localnode id="1" heatfluxx="0" heatfluxy="1.34434685605811E-10" heatfluxz="9.38598532229662E-09" heatfluxmag="9.38694802132522E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="1.34434685605811E-10" heatfluxz="-2.73757905233651E-09" heatfluxmag="2.74087791637746E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-3.66640051652212E-10" heatfluxz="-2.73757905233651E-09" heatfluxmag="2.76202172244666E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-3.66640051652212E-10" heatfluxz="9.38598532229662E-09" heatfluxmag="9.39314353120632E-09" />
+        </elem>
+        <elem eid="4">
+          <localnode id="1" heatfluxx="0" heatfluxy="-3.66640051652212E-10" heatfluxz="-1.01681507658213E-08" heatfluxmag="1.01747587157607E-08" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-3.66640051652212E-10" heatfluxz="4.88853402202949E-09" heatfluxmag="4.90226374362043E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="2.62758703684085E-10" heatfluxz="4.88853402202949E-09" heatfluxmag="4.89559056916544E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="2.62758703684085E-10" heatfluxz="-1.01681507658213E-08" heatfluxmag="1.01715452185415E-08" />
+        </elem>
+        <elem eid="5">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="-2.34649633057415E-09" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="-2.34649633057415E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="6">
+          <localnode id="1" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="2" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="-7.82165443524718E-10" heatfluxmag="42999.9999999999" />
+          <localnode id="3" heatfluxx="42999.9999999998" heatfluxy="0" heatfluxz="-7.82165443524718E-10" heatfluxmag="42999.9999999998" />
+          <localnode id="4" heatfluxx="42999.9999999998" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999998" />
+        </elem>
+        <elem eid="7">
+          <localnode id="1" heatfluxx="42999.9999999998" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999998" />
+          <localnode id="2" heatfluxx="42999.9999999998" heatfluxy="0" heatfluxz="9.38598532229662E-09" heatfluxmag="42999.9999999998" />
+          <localnode id="3" heatfluxx="43000.0000000002" heatfluxy="0" heatfluxz="9.38598532229662E-09" heatfluxmag="43000.0000000002" />
+          <localnode id="4" heatfluxx="43000.0000000002" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000002" />
+        </elem>
+        <elem eid="8">
+          <localnode id="1" heatfluxx="43000.0000000002" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000002" />
+          <localnode id="2" heatfluxx="43000.0000000002" heatfluxy="0" heatfluxz="-1.01681507658213E-08" heatfluxmag="43000.0000000002" />
+          <localnode id="3" heatfluxx="42999.9999999998" heatfluxy="0" heatfluxz="-1.01681507658213E-08" heatfluxmag="42999.9999999998" />
+          <localnode id="4" heatfluxx="42999.9999999998" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999998" />
+        </elem>
+        <elem eid="9">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="10">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="11">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="12">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="13">
+          <localnode id="1" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="6.25732354819775E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="2" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="3" heatfluxx="43000.0000000002" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000002" />
+          <localnode id="4" heatfluxx="43000.0000000002" heatfluxy="0" heatfluxz="6.25732354819775E-09" heatfluxmag="43000.0000000002" />
+        </elem>
+        <elem eid="14">
+          <localnode id="1" heatfluxx="43000.0000000002" heatfluxy="0" heatfluxz="-5.27961674379185E-09" heatfluxmag="43000.0000000002" />
+          <localnode id="2" heatfluxx="43000.0000000002" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000002" />
+          <localnode id="3" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="4" heatfluxx="43000" heatfluxy="0" heatfluxz="-5.27961674379185E-09" heatfluxmag="43000" />
+        </elem>
+        <elem eid="15">
+          <localnode id="1" heatfluxx="43000" heatfluxy="0" heatfluxz="-2.73757905233651E-09" heatfluxmag="43000" />
+          <localnode id="2" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="-2.73757905233651E-09" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="16">
+          <localnode id="1" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="4.88853402202949E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="2" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="3" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000001" />
+          <localnode id="4" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="4.88853402202949E-09" heatfluxmag="43000.0000000001" />
+        </elem>
+      </timestep>
+      <timestep id="8" time="120">
+        <node nid="1" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="1.46656020660885E-10" heatfluxz="5.47515810467303E-09" heatfluxmag="71666.6666666695" />
+        <node nid="2" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="3" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="4" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="1.46656020660885E-10" heatfluxz="-8.99490260053426E-09" heatfluxmag="71666.6666666711" />
+        <node nid="5" temperature="200" heatfluxx="-71666.6666666668" heatfluxy="-1.58877355715958E-10" heatfluxz="-2.34649633057415E-09" heatfluxmag="71666.6666666701" />
+        <node nid="6" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="-6.11066752753686E-11" heatfluxz="3.51974449586123E-09" heatfluxmag="71666.6666666684" />
+        <node nid="7" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="1.09992015495664E-10" heatfluxz="-3.91082721762359E-10" heatfluxmag="71666.6666666682" />
+        <node nid="8" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="-7.33280103304423E-11" heatfluxz="-3.51974449586123E-09" heatfluxmag="71666.6666666684" />
+        <node nid="9" temperature="0" heatfluxx="-71666.6666666668" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666668" />
+        <node nid="10" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="11" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="12" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="13" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="14" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="15" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="16" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="17" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="-1.58877355715958E-10" heatfluxz="2.73757905233651E-09" heatfluxmag="71666.6666666681" />
+        <node nid="18" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="-6.11066752753686E-11" heatfluxz="-2.73757905233651E-09" heatfluxmag="71666.666666668" />
+        <node nid="19" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="1.09992015495664E-10" heatfluxz="-1.9554136088118E-10" heatfluxmag="71666.6666666694" />
+        <node nid="20" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="-7.33280103304423E-11" heatfluxz="5.08407538291067E-09" heatfluxmag="71666.6666666692" />
+        <elem eid="1">
+          <localnode id="1" heatfluxx="0" heatfluxy="2.93312041321769E-10" heatfluxz="5.47515810467303E-09" heatfluxmag="5.48300904839223E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="2.93312041321769E-10" heatfluxz="-8.99490260053426E-09" heatfluxmag="8.999683591476E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-3.17754711431917E-10" heatfluxz="-8.99490260053426E-09" heatfluxmag="9.00051336589948E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-3.17754711431917E-10" heatfluxz="5.47515810467303E-09" heatfluxmag="5.48437091449912E-09" />
+        </elem>
+        <elem eid="2">
+          <localnode id="1" heatfluxx="0" heatfluxy="-3.17754711431917E-10" heatfluxz="0" heatfluxmag="3.17754711431917E-10" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-3.17754711431917E-10" heatfluxz="4.30190993938595E-09" heatfluxmag="4.31362923571612E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-1.22213350550737E-10" heatfluxz="4.30190993938595E-09" heatfluxmag="4.30364557435211E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-1.22213350550737E-10" heatfluxz="0" heatfluxmag="1.22213350550737E-10" />
+        </elem>
+        <elem eid="3">
+          <localnode id="1" heatfluxx="0" heatfluxy="-1.22213350550737E-10" heatfluxz="-5.47515810467303E-09" heatfluxmag="5.47652192310225E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-1.22213350550737E-10" heatfluxz="2.73757905233651E-09" heatfluxmag="2.74030567106017E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="2.19984030991327E-10" heatfluxz="2.73757905233651E-09" heatfluxmag="2.7464034739424E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="2.19984030991327E-10" heatfluxz="-5.47515810467303E-09" heatfluxmag="5.479575644615E-09" />
+        </elem>
+        <elem eid="4">
+          <localnode id="1" heatfluxx="0" heatfluxy="2.19984030991327E-10" heatfluxz="5.08407538291067E-09" heatfluxmag="5.08883242728717E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="2.19984030991327E-10" heatfluxz="-3.51974449586123E-09" heatfluxmag="3.52661229653E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-1.46656020660885E-10" heatfluxz="-3.51974449586123E-09" heatfluxmag="3.52279850467516E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-1.46656020660885E-10" heatfluxz="5.08407538291067E-09" heatfluxmag="5.08619017413961E-09" />
+        </elem>
+        <elem eid="5">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="5.47515810467303E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="5.47515810467303E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="6">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="7">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-5.47515810467303E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-5.47515810467303E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="8">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="5.08407538291067E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="5.08407538291067E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="9">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="10">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="11">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="12">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="13">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-8.99490260053426E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333334" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333334" />
+          <localnode id="4" heatfluxx="-143333.333333334" heatfluxy="0" heatfluxz="-8.99490260053426E-09" heatfluxmag="143333.333333334" />
+        </elem>
+        <elem eid="14">
+          <localnode id="1" heatfluxx="-143333.333333334" heatfluxy="0" heatfluxz="4.30190993938595E-09" heatfluxmag="143333.333333334" />
+          <localnode id="2" heatfluxx="-143333.333333334" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333334" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="4.30190993938595E-09" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="15">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="2.73757905233651E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="2.73757905233651E-09" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="16">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-3.51974449586123E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-3.51974449586123E-09" heatfluxmag="143333.333333333" />
+        </elem>
+      </timestep>
+      <timestep id="9" time="135">
+        <node nid="1" temperature="-60.0000000000002" heatfluxx="21500.0000000001" heatfluxy="-1.71098690771032E-10" heatfluxz="-8.21273715700954E-09" heatfluxmag="21500.0000000042" />
+        <node nid="2" temperature="0" heatfluxx="21500.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="21500.0000000001" />
+        <node nid="3" temperature="0" heatfluxx="21499.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="21499.9999999999" />
+        <node nid="4" temperature="-59.9999999999997" heatfluxx="21499.9999999999" heatfluxy="-1.71098690771032E-10" heatfluxz="1.21235643746331E-08" heatfluxmag="21500.000000006" />
+        <node nid="5" temperature="-60.0000000000004" heatfluxx="21500.0000000001" heatfluxy="2.56648036156548E-10" heatfluxz="1.85764292837121E-09" heatfluxmag="21500.0000000053" />
+        <node nid="6" temperature="-59.9999999999999" heatfluxx="21500" heatfluxy="3.05533376376843E-12" heatfluxz="-4.20413925894536E-09" heatfluxmag="21500.0000000021" />
+        <node nid="7" temperature="-59.9999999999999" heatfluxx="21500" heatfluxy="-8.55493453855161E-11" heatfluxz="1.07547748484649E-09" heatfluxmag="21500.0000000006" />
+        <node nid="8" temperature="-60" heatfluxx="21500" heatfluxy="7.02726765666739E-11" heatfluxz="2.15095496969298E-09" heatfluxmag="21500.0000000011" />
+        <node nid="9" temperature="0" heatfluxx="21500.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="21500.0000000001" />
+        <node nid="10" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="11" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="12" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="13" temperature="0" heatfluxx="21499.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="21499.9999999999" />
+        <node nid="14" temperature="0" heatfluxx="21500" heatfluxy="0" heatfluxz="0" heatfluxmag="21500" />
+        <node nid="15" temperature="0" heatfluxx="21500.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="21500.0000000001" />
+        <node nid="16" temperature="0" heatfluxx="21499.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="21499.9999999999" />
+        <node nid="17" temperature="-59.9999999999997" heatfluxx="21499.9999999999" heatfluxy="2.56648036156548E-10" heatfluxz="-2.34649633057415E-09" heatfluxmag="21500.0000000028" />
+        <node nid="18" temperature="-59.9999999999999" heatfluxx="21500" heatfluxy="3.05533376376843E-12" heatfluxz="3.71528585674241E-09" heatfluxmag="21500.0000000018" />
+        <node nid="19" temperature="-60.0000000000001" heatfluxx="21500.0000000001" heatfluxy="-8.55493453855161E-11" heatfluxz="-6.84394763084129E-10" heatfluxmag="21500.0000000024" />
+        <node nid="20" temperature="-59.9999999999998" heatfluxx="21499.9999999999" heatfluxy="7.02726765666739E-11" heatfluxz="-5.27961674379185E-09" heatfluxmag="21500.0000000026" />
+        <elem eid="1">
+          <localnode id="1" heatfluxx="0" heatfluxy="-3.42197381542064E-10" heatfluxz="-8.21273715700954E-09" heatfluxmag="8.21986317757537E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-3.42197381542064E-10" heatfluxz="1.21235643746331E-08" heatfluxmag="1.21283928116551E-08" />
+          <localnode id="3" heatfluxx="0" heatfluxy="5.13296072313096E-10" heatfluxz="1.21235643746331E-08" heatfluxmag="1.21344256561127E-08" />
+          <localnode id="4" heatfluxx="0" heatfluxy="5.13296072313096E-10" heatfluxz="-8.21273715700954E-09" heatfluxmag="8.22876202523668E-09" />
+        </elem>
+        <elem eid="2">
+          <localnode id="1" heatfluxx="0" heatfluxy="5.13296072313096E-10" heatfluxz="3.51974449586123E-09" heatfluxmag="3.55697542499207E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="5.13296072313096E-10" heatfluxz="-8.40827851789072E-09" heatfluxmag="8.42393141545411E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="6.11066752753686E-12" heatfluxz="-8.40827851789072E-09" heatfluxmag="8.40828073833648E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="6.11066752753686E-12" heatfluxz="3.51974449586123E-09" heatfluxmag="3.51974980025613E-09" />
+        </elem>
+        <elem eid="3">
+          <localnode id="1" heatfluxx="0" heatfluxy="6.11066752753686E-12" heatfluxz="3.91082721762359E-09" heatfluxmag="3.91083199157968E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="6.11066752753686E-12" heatfluxz="0" heatfluxmag="6.11066752753686E-12" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="0" heatfluxmag="1.71098690771032E-10" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="3.91082721762359E-09" heatfluxmag="3.91456821221563E-09" />
+        </elem>
+        <elem eid="4">
+          <localnode id="1" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="-5.27961674379185E-09" heatfluxmag="5.28238844873328E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-1.71098690771032E-10" heatfluxz="2.15095496969298E-09" heatfluxmag="2.15774930045881E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="1.40545353133348E-10" heatfluxz="2.15095496969298E-09" heatfluxmag="2.1555417597287E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="1.40545353133348E-10" heatfluxz="-5.27961674379185E-09" heatfluxmag="5.28148709717392E-09" />
+        </elem>
+        <elem eid="5">
+          <localnode id="1" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000001" />
+          <localnode id="2" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="-8.21273715700954E-09" heatfluxmag="43000.0000000001" />
+          <localnode id="3" heatfluxx="42999.9999999998" heatfluxy="0" heatfluxz="-8.21273715700954E-09" heatfluxmag="42999.9999999998" />
+          <localnode id="4" heatfluxx="42999.9999999998" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999998" />
+        </elem>
+        <elem eid="6">
+          <localnode id="1" heatfluxx="42999.9999999998" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999998" />
+          <localnode id="2" heatfluxx="42999.9999999998" heatfluxy="0" heatfluxz="3.51974449586123E-09" heatfluxmag="42999.9999999998" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="3.51974449586123E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="7">
+          <localnode id="1" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="2" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="3.91082721762359E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="3" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="3.91082721762359E-09" heatfluxmag="43000.0000000001" />
+          <localnode id="4" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000001" />
+        </elem>
+        <elem eid="8">
+          <localnode id="1" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000001" />
+          <localnode id="2" heatfluxx="43000.0000000001" heatfluxy="0" heatfluxz="-5.27961674379185E-09" heatfluxmag="43000.0000000001" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="-5.27961674379185E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="9">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="10">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="11">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="12">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="13">
+          <localnode id="1" heatfluxx="42999.9999999998" heatfluxy="0" heatfluxz="1.21235643746331E-08" heatfluxmag="42999.9999999998" />
+          <localnode id="2" heatfluxx="42999.9999999998" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999998" />
+          <localnode id="3" heatfluxx="43000.0000000003" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000003" />
+          <localnode id="4" heatfluxx="43000.0000000003" heatfluxy="0" heatfluxz="1.21235643746331E-08" heatfluxmag="43000.0000000003" />
+        </elem>
+        <elem eid="14">
+          <localnode id="1" heatfluxx="43000.0000000003" heatfluxy="0" heatfluxz="-8.40827851789072E-09" heatfluxmag="43000.0000000003" />
+          <localnode id="2" heatfluxx="43000.0000000003" heatfluxy="0" heatfluxz="0" heatfluxmag="43000.0000000003" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="-8.40827851789072E-09" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="15">
+          <localnode id="1" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="2" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="3" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="4" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+        </elem>
+        <elem eid="16">
+          <localnode id="1" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="2.15095496969298E-09" heatfluxmag="42999.9999999999" />
+          <localnode id="2" heatfluxx="42999.9999999999" heatfluxy="0" heatfluxz="0" heatfluxmag="42999.9999999999" />
+          <localnode id="3" heatfluxx="43000" heatfluxy="0" heatfluxz="0" heatfluxmag="43000" />
+          <localnode id="4" heatfluxx="43000" heatfluxy="0" heatfluxz="2.15095496969298E-09" heatfluxmag="43000" />
+        </elem>
+      </timestep>
+      <timestep id="10" time="150">
+        <node nid="1" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="1.34434685605811E-10" heatfluxz="6.64840626996011E-09" heatfluxmag="71666.6666666701" />
+        <node nid="2" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="3" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="4" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="1.34434685605811E-10" heatfluxz="-9.77706804405898E-09" heatfluxmag="71666.6666666715" />
+        <node nid="5" temperature="200" heatfluxx="-71666.6666666668" heatfluxy="-2.19984030991327E-10" heatfluxz="-1.75987224793062E-09" heatfluxmag="71666.6666666708" />
+        <node nid="6" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="1.22213350550737E-11" heatfluxz="4.49745130026713E-09" heatfluxmag="71666.6666666689" />
+        <node nid="7" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="9.77706804405898E-11" heatfluxz="-1.17324816528708E-09" heatfluxmag="71666.6666666686" />
+        <node nid="8" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="-7.33280103304423E-11" heatfluxz="-5.08407538291067E-09" heatfluxmag="71666.6666666693" />
+        <node nid="9" temperature="0" heatfluxx="-71666.6666666668" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666668" />
+        <node nid="10" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="11" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="12" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="13" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="14" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="15" temperature="0" heatfluxx="-71666.6666666667" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666667" />
+        <node nid="16" temperature="0" heatfluxx="-71666.6666666666" heatfluxy="0" heatfluxz="0" heatfluxmag="71666.6666666666" />
+        <node nid="17" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="-2.19984030991327E-10" heatfluxz="1.17324816528708E-09" heatfluxmag="71666.6666666693" />
+        <node nid="18" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="1.22213350550737E-11" heatfluxz="-3.12866177409887E-09" heatfluxmag="71666.6666666682" />
+        <node nid="19" temperature="200" heatfluxx="-71666.6666666667" heatfluxy="9.77706804405898E-11" heatfluxz="7.82165443524718E-10" heatfluxmag="71666.6666666681" />
+        <node nid="20" temperature="200" heatfluxx="-71666.6666666666" heatfluxy="-7.33280103304423E-11" heatfluxz="3.51974449586123E-09" heatfluxmag="71666.6666666684" />
+        <elem eid="1">
+          <localnode id="1" heatfluxx="0" heatfluxy="2.68869371211622E-10" heatfluxz="6.64840626996011E-09" heatfluxmag="6.65384074570624E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="2.68869371211622E-10" heatfluxz="-9.77706804405898E-09" heatfluxmag="9.78076429922197E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-4.39968061982654E-10" heatfluxz="-9.77706804405898E-09" heatfluxmag="9.78696231901012E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-4.39968061982654E-10" heatfluxz="6.64840626996011E-09" heatfluxmag="6.66294813322223E-09" />
+        </elem>
+        <elem eid="2">
+          <localnode id="1" heatfluxx="0" heatfluxy="-4.39968061982654E-10" heatfluxz="-4.30190993938595E-09" heatfluxmag="4.32434978027361E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="-4.39968061982654E-10" heatfluxz="6.25732354819775E-09" heatfluxmag="6.27277210508997E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="2.44426701101474E-11" heatfluxz="6.25732354819775E-09" heatfluxmag="6.25737128760569E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="2.44426701101474E-11" heatfluxz="-4.30190993938595E-09" heatfluxmag="4.30197937822925E-09" />
+        </elem>
+        <elem eid="3">
+          <localnode id="1" heatfluxx="0" heatfluxy="2.44426701101474E-11" heatfluxz="-1.9554136088118E-09" heatfluxmag="1.955566369533E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="2.44426701101474E-11" heatfluxz="2.73757905233651E-09" heatfluxmag="2.73768816922487E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="1.9554136088118E-10" heatfluxz="2.73757905233651E-09" heatfluxmag="2.74455378734084E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="1.9554136088118E-10" heatfluxz="-1.9554136088118E-09" heatfluxmag="1.96516635564057E-09" />
+        </elem>
+        <elem eid="4">
+          <localnode id="1" heatfluxx="0" heatfluxy="1.9554136088118E-10" heatfluxz="3.51974449586123E-09" heatfluxmag="3.52517201565551E-09" />
+          <localnode id="2" heatfluxx="0" heatfluxy="1.9554136088118E-10" heatfluxz="-5.08407538291067E-09" heatfluxmag="5.08783440404005E-09" />
+          <localnode id="3" heatfluxx="0" heatfluxy="-1.46656020660885E-10" heatfluxz="-5.08407538291067E-09" heatfluxmag="5.08619017413961E-09" />
+          <localnode id="4" heatfluxx="0" heatfluxy="-1.46656020660885E-10" heatfluxz="3.51974449586123E-09" heatfluxmag="3.52279850467516E-09" />
+        </elem>
+        <elem eid="5">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="6.64840626996011E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="6.64840626996011E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="6">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-4.30190993938595E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-4.30190993938595E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="7">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-1.9554136088118E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-1.9554136088118E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="8">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="3.51974449586123E-09" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="3.51974449586123E-09" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="9">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="10">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="11">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="12">
+          <localnode id="1" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="2" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="3" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+          <localnode id="4" heatfluxx="0" heatfluxy="0" heatfluxz="0" heatfluxmag="0" />
+        </elem>
+        <elem eid="13">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-9.77706804405898E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333334" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333334" />
+          <localnode id="4" heatfluxx="-143333.333333334" heatfluxy="0" heatfluxz="-9.77706804405898E-09" heatfluxmag="143333.333333334" />
+        </elem>
+        <elem eid="14">
+          <localnode id="1" heatfluxx="-143333.333333334" heatfluxy="0" heatfluxz="6.25732354819775E-09" heatfluxmag="143333.333333334" />
+          <localnode id="2" heatfluxx="-143333.333333334" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333334" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="6.25732354819775E-09" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="15">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="2.73757905233651E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="2.73757905233651E-09" heatfluxmag="143333.333333333" />
+        </elem>
+        <elem eid="16">
+          <localnode id="1" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-5.08407538291067E-09" heatfluxmag="143333.333333333" />
+          <localnode id="2" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="3" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="0" heatfluxmag="143333.333333333" />
+          <localnode id="4" heatfluxx="-143333.333333333" heatfluxy="0" heatfluxz="-5.08407538291067E-09" heatfluxmag="143333.333333333" />
+        </elem>
+      </timestep>
+    </results>
+  </solution>
+</liml8>

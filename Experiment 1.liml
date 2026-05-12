@@ -1,0 +1,79 @@
+﻿<liml8>
+  <analysis type="S20" />
+  <node nid="1" x="0" y="0" z="0" />
+  <node nid="2" x="100" y="0" z="0" />
+  <elset name="Default" color="-6710887" material="Material">
+    <elem eid="1" shape="line2" nodes="1 2" />
+  </elset>
+  <fix selection="Unnamed" />
+  <force selection="Unnamed(2)">
+    <x>1000</x>
+    <y>0</y>
+    <z>0</z>
+  </force>
+  <mat mid="1" name="Material">
+    <geometric type="CircularBar" roundod="13.82" />
+    <mechanical type="Isotropic" youngsmodulus="200" poissonratio="0.3" />
+  </mat>
+  <faceselection name="Unnamed">
+    <face eid="1" faceid="2" />
+  </faceselection>
+  <faceselection name="Unnamed(2)">
+    <face eid="1" faceid="3" />
+  </faceselection>
+  <solution>
+    <analysis type="S20" />
+    <node nid="1" x="0" y="0" z="0" />
+    <node nid="2" x="100" y="0" z="0" />
+    <elset name="Default" color="-6710887" material="Material">
+      <elem eid="1" shape="line2" nodes="1 2" />
+    </elset>
+    <fix selection="Unnamed" />
+    <force selection="Unnamed(2)">
+      <x>1000</x>
+      <y>0</y>
+      <z>0</z>
+    </force>
+    <mat mid="1" name="Material">
+      <geometric type="CircularBar" roundod="13.82" />
+      <mechanical type="Isotropic" youngsmodulus="200" poissonratio="0.3" />
+    </mat>
+    <faceselection name="Unnamed">
+      <face eid="1" faceid="2" />
+    </faceselection>
+    <faceselection name="Unnamed(2)">
+      <face eid="1" faceid="3" />
+    </faceselection>
+    <table>
+      <component>Default</component>
+      <namedselection>Unnamed</namedselection>
+      <namedselection>Unnamed(2)</namedselection>
+      <fieldvalue>displx</fieldvalue>
+      <fieldvalue>disply</fieldvalue>
+      <fieldvalue>rotz</fieldvalue>
+      <fieldvalue>tensileforce</fieldvalue>
+      <fieldvalue>sheary</fieldvalue>
+      <fieldvalue>bendingmomz</fieldvalue>
+      <fieldvalue>stresspt1</fieldvalue>
+      <fieldvalue>stresspt2</fieldvalue>
+      <fieldvalue>stresspt3</fieldvalue>
+      <fieldvalue>stresspt4</fieldvalue>
+      <fieldvalue>stressptu</fieldvalue>
+      <fieldvalue>displmag</fieldvalue>
+    </table>
+    <results>
+      <stats start="2026-04-26T14:21:54.83" end="2026-04-26T14:21:55.09" duration=".26" />
+      <node nid="1" displx="0" disply="0" rotz="0" tensileforce="1000" sheary="0" bendingmomz="0" stresspt1="6.66644088840793" stresspt2="6.66644088840793" stresspt3="6.66644088840793" stresspt4="6.66644088840793" stressptu="6.66644088840793" displmag="0" />
+      <node nid="2" displx="3.33322044420396" disply="0" rotz="0" tensileforce="1000" sheary="0" bendingmomz="0" stresspt1="6.66644088840793" stresspt2="6.66644088840793" stresspt3="6.66644088840793" stresspt4="6.66644088840793" stressptu="6.66644088840793" displmag="3.33322044420396" />
+      <elem eid="1">
+        <localnode id="1" tensileforce="1000" sheary="0" bendingmomz="0" stresspt1="6.66644088840793" stresspt2="6.66644088840793" stresspt3="6.66644088840793" stresspt4="6.66644088840793" stressptu="6.66644088840793" />
+        <localnode id="2" tensileforce="1000" sheary="0" bendingmomz="0" stresspt1="6.66644088840793" stresspt2="6.66644088840793" stresspt3="6.66644088840793" stresspt4="6.66644088840793" stressptu="6.66644088840793" />
+      </elem>
+      <reactions>
+        <forcex nid="1" value="-1000" />
+        <forcey nid="1" value="0" />
+        <momz nid="1" value="0" />
+      </reactions>
+    </results>
+  </solution>
+</liml8>

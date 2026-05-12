@@ -1,0 +1,1457 @@
+﻿<liml8>
+  <analysis type="S20" />
+  <node nid="1" x="0" y="12" z="0" />
+  <node nid="2" x="2.34108386419354" y="11.7694233648388" z="0" />
+  <node nid="3" x="4.59220118838108" y="11.0865543901354" z="0" />
+  <node nid="4" x="6.66684279623523" y="9.97763534763054" z="0" />
+  <node nid="5" x="8.48528137423857" y="8.48528137423857" z="0" />
+  <node nid="6" x="9.97763534763054" y="6.66684279623523" z="0" />
+  <node nid="7" x="11.0865543901354" y="4.59220118838108" z="0" />
+  <node nid="8" x="11.7694233648388" y="2.34108386419354" z="0" />
+  <node nid="9" x="12" y="2.2E-15" z="0" />
+  <node nid="10" x="11.7694233648388" y="-2.34108386419354" z="0" />
+  <node nid="11" x="11.0865543901354" y="-4.59220118838108" z="0" />
+  <node nid="12" x="9.97763534763055" y="-6.66684279623522" z="0" />
+  <node nid="13" x="8.48528137423857" y="-8.48528137423857" z="0" />
+  <node nid="14" x="6.66684279623523" y="-9.97763534763054" z="0" />
+  <node nid="15" x="4.59220118838108" y="-11.0865543901354" z="0" />
+  <node nid="16" x="2.34108386419354" y="-11.7694233648388" z="0" />
+  <node nid="17" x="2.7E-15" y="-12" z="0" />
+  <node nid="18" x="-55.3410838641935" y="11.7694233648388" z="0" />
+  <node nid="19" x="-53" y="12" z="0" />
+  <node nid="20" x="-57.5922011883811" y="11.0865543901354" z="0" />
+  <node nid="21" x="-59.6668427962352" y="9.97763534763054" z="0" />
+  <node nid="22" x="-61.4852813742386" y="8.48528137423857" z="0" />
+  <node nid="23" x="-62.9776353476305" y="6.66684279623523" z="0" />
+  <node nid="24" x="-64.0865543901354" y="4.59220118838108" z="0" />
+  <node nid="25" x="-64.7694233648388" y="2.34108386419354" z="0" />
+  <node nid="26" x="-65" y="7E-16" z="0" />
+  <node nid="27" x="-64.7694233648388" y="-2.34108386419354" z="0" />
+  <node nid="28" x="-64.0865543901354" y="-4.59220118838108" z="0" />
+  <node nid="29" x="-62.9776353476305" y="-6.66684279623522" z="0" />
+  <node nid="30" x="-61.4852813742386" y="-8.48528137423857" z="0" />
+  <node nid="31" x="-59.6668427962352" y="-9.97763534763054" z="0" />
+  <node nid="32" x="-57.5922011883811" y="-11.0865543901354" z="0" />
+  <node nid="33" x="-55.3410838641935" y="-11.7694233648388" z="0" />
+  <node nid="34" x="-53" y="-12" z="0" />
+  <node nid="35" x="-44.1666666666666" y="12" z="0" />
+  <node nid="36" x="-35.333333333333" y="12" z="0" />
+  <node nid="37" x="-26.4999999999994" y="12" z="0" />
+  <node nid="38" x="-17.6666666666659" y="12" z="0" />
+  <node nid="39" x="-8.8333333333329" y="12" z="0" />
+  <node nid="40" x="-8.83333333333344" y="-12" z="0" />
+  <node nid="41" x="-17.666666666667" y="-12" z="0" />
+  <node nid="42" x="-26.5000000000006" y="-12" z="0" />
+  <node nid="43" x="-35.3333333333341" y="-12" z="0" />
+  <node nid="44" x="-44.1666666666671" y="-12" z="0" />
+  <node nid="45" x="3" y="0" z="0" />
+  <node nid="46" x="0.500000000000001" y="4.33012701892219" z="0" />
+  <node nid="47" x="-4.5" y="4.33012701892219" z="0" />
+  <node nid="48" x="-7" y="-9E-16" z="0" />
+  <node nid="49" x="-4.5" y="-4.33012701892219" z="0" />
+  <node nid="50" x="0.5" y="-4.33012701892219" z="0" />
+  <node nid="51" x="-16.8" y="0" z="0" />
+  <node nid="52" x="-20.3" y="6.06217782649107" z="0" />
+  <node nid="53" x="-27.3" y="6.06217782649107" z="0" />
+  <node nid="54" x="-30.8" y="4.4E-15" z="0" />
+  <node nid="55" x="-27.3" y="-6.06217782649107" z="0" />
+  <node nid="56" x="-20.3" y="-6.06217782649107" z="0" />
+  <node nid="57" x="-38" y="0" z="0" />
+  <node nid="58" x="-40.25" y="3.89711431702998" z="0" />
+  <node nid="59" x="-42.5" y="7.79422863405995" z="0" />
+  <node nid="60" x="-47" y="7.79422863405995" z="0" />
+  <node nid="61" x="-51.5" y="7.79422863405995" z="0" />
+  <node nid="62" x="-53.75" y="3.89711431702997" z="0" />
+  <node nid="63" x="-56" y="5.3E-15" z="0" />
+  <node nid="64" x="-53.75" y="-3.89711431702998" z="0" />
+  <node nid="65" x="-51.5" y="-7.79422863405995" z="0" />
+  <node nid="66" x="-47" y="-7.79422863405995" z="0" />
+  <node nid="67" x="-42.5" y="-7.79422863405995" z="0" />
+  <node nid="68" x="-40.25" y="-3.89711431702997" z="0" />
+  <node nid="69" x="1.19751993283076" y="8.65049393166934" z="0" />
+  <node nid="70" x="4.49696375063188" y="8.40981915572254" z="0" />
+  <node nid="71" x="6.73604536244474" y="6.57091656352662" z="0" />
+  <node nid="72" x="8.74186329795493" y="4.7372471333084" z="0" />
+  <node nid="73" x="9.02056871056037" y="2.22969752959595" z="0" />
+  <node nid="74" x="9.82188368773761" y="-0.166528419081806" z="0" />
+  <node nid="75" x="9.44313082957214" y="-2.59908961300747" z="0" />
+  <node nid="76" x="8.22621872070537" y="-4.81110184804393" z="0" />
+  <node nid="77" x="6.99504983491751" y="-6.9373142438682" z="0" />
+  <node nid="78" x="4.706801880858" y="-8.37316668945002" z="0" />
+  <node nid="79" x="1.67408758656784" y="-9.76184441195378" z="0" />
+  <node nid="80" x="-2.07311271327409" y="-8.11264953353154" z="0" />
+  <node nid="81" x="-53.1281861198979" y="9.89460343287609" z="0" />
+  <node nid="82" x="-60.8131738126146" y="5.72784921402057" z="0" />
+  <node nid="83" x="-62.2199798626246" y="3.09561092807255" z="0" />
+  <node nid="84" x="-62.5900510403456" y="0.0584028718124152" z="0" />
+  <node nid="85" x="-61.9925216602629" y="-4.56421204886884" z="0" />
+  <node nid="86" x="-58.3848569381722" y="-8.06326736693718" z="0" />
+  <node nid="87" x="6.59303725167528" y="-1.08776948189865" z="0" />
+  <node nid="88" x="-49.8275741428518" y="9.81907565380707" z="0" />
+  <node nid="89" x="-10.991024248702" y="5.59624469181392" z="0" />
+  <node nid="90" x="-11.5980408134241" y="-5.89060833207413" z="0" />
+  <node nid="91" x="-35.6613355521381" y="5.42105860652599" z="0" />
+  <node nid="92" x="4.46651648108985" y="-4.24719094344364" z="0" />
+  <node nid="93" x="1.76915100362408" y="-7.00618465631966" z="0" />
+  <node nid="94" x="3.69090551756326" y="5.23270980240572" z="0" />
+  <node nid="95" x="-58.1293079116212" y="3.16516642189125" z="0" />
+  <node nid="96" x="-56.6350600295591" y="-4.80634261736232" z="0" />
+  <node nid="97" x="-57.4752970912197" y="5.89194558420768" z="0" />
+  <node nid="98" x="-59.5034937435801" y="-2.16744361275042" z="0" />
+  <node nid="99" x="-59.0999221141961" y="-5.25637893646285" z="0" />
+  <node nid="100" x="-35.1159242300237" y="-6.15046070986552" z="0" />
+  <node nid="101" x="-55.4782772359016" y="8.24905236582093" z="0" />
+  <node nid="102" x="-58.8936241539828" y="8.21302383677915" z="0" />
+  <node nid="103" x="-62.6784237920787" y="-2.70055699419543" z="0" />
+  <node nid="104" x="-60.8660117486602" y="-6.88322121008326" z="0" />
+  <node nid="105" x="-54.4710310602669" y="-8.70408085078156" z="0" />
+  <node nid="106" x="6.09535437143863" y="2.82813858928806" z="0" />
+  <node nid="107" x="-59.8400848732497" y="0.875363269244795" z="0" />
+  <elset name="Default" color="-6710887" material="Material">
+    <elem eid="1" shape="tri3" nodes="44 43 67" />
+    <elem eid="2" shape="tri3" nodes="3 2 69" />
+    <elem eid="3" shape="tri3" nodes="2 1 69" />
+    <elem eid="4" shape="tri3" nodes="4 3 70" />
+    <elem eid="5" shape="tri3" nodes="3 69 70" />
+    <elem eid="6" shape="tri3" nodes="70 71 4" />
+    <elem eid="7" shape="tri3" nodes="6 5 71" />
+    <elem eid="8" shape="tri3" nodes="5 4 71" />
+    <elem eid="9" shape="tri3" nodes="7 6 72" />
+    <elem eid="10" shape="tri3" nodes="6 71 72" />
+    <elem eid="11" shape="tri3" nodes="8 7 73" />
+    <elem eid="12" shape="tri3" nodes="7 72 73" />
+    <elem eid="13" shape="tri3" nodes="9 8 74" />
+    <elem eid="14" shape="tri3" nodes="10 9 74" />
+    <elem eid="15" shape="tri3" nodes="8 73 74" />
+    <elem eid="16" shape="tri3" nodes="11 10 75" />
+    <elem eid="17" shape="tri3" nodes="12 11 76" />
+    <elem eid="18" shape="tri3" nodes="11 75 76" />
+    <elem eid="19" shape="tri3" nodes="13 12 77" />
+    <elem eid="20" shape="tri3" nodes="12 76 77" />
+    <elem eid="21" shape="tri3" nodes="14 13 77" />
+    <elem eid="22" shape="tri3" nodes="15 14 78" />
+    <elem eid="23" shape="tri3" nodes="14 77 78" />
+    <elem eid="24" shape="tri3" nodes="16 15 79" />
+    <elem eid="25" shape="tri3" nodes="15 78 79" />
+    <elem eid="26" shape="tri3" nodes="16 79 17" />
+    <elem eid="27" shape="tri3" nodes="80 17 79" />
+    <elem eid="28" shape="tri3" nodes="19 18 81" />
+    <elem eid="29" shape="tri3" nodes="21 102 20" />
+    <elem eid="30" shape="tri3" nodes="22 23 82" />
+    <elem eid="31" shape="tri3" nodes="24 25 83" />
+    <elem eid="32" shape="tri3" nodes="26 27 84" />
+    <elem eid="33" shape="tri3" nodes="28 29 85" />
+    <elem eid="34" shape="tri3" nodes="30 31 86" />
+    <elem eid="35" shape="tri3" nodes="32 33 105" />
+    <elem eid="36" shape="tri3" nodes="36 35 59" />
+    <elem eid="37" shape="tri3" nodes="37 36 53" />
+    <elem eid="38" shape="tri3" nodes="38 37 52" />
+    <elem eid="39" shape="tri3" nodes="1 39 47" />
+    <elem eid="40" shape="tri3" nodes="42 41 56" />
+    <elem eid="41" shape="tri3" nodes="43 42 55" />
+    <elem eid="42" shape="tri3" nodes="93 78 92" />
+    <elem eid="43" shape="tri3" nodes="93 92 50" />
+    <elem eid="44" shape="tri3" nodes="75 74 87" />
+    <elem eid="45" shape="tri3" nodes="97 62 101" />
+    <elem eid="46" shape="tri3" nodes="96 63 98" />
+    <elem eid="47" shape="tri3" nodes="107 84 98" />
+    <elem eid="48" shape="tri3" nodes="50 49 80" />
+    <elem eid="49" shape="tri3" nodes="107 98 63" />
+    <elem eid="50" shape="tri3" nodes="59 58 91" />
+    <elem eid="51" shape="tri3" nodes="105 64 96" />
+    <elem eid="52" shape="tri3" nodes="52 51 89" />
+    <elem eid="53" shape="tri3" nodes="53 52 37" />
+    <elem eid="54" shape="tri3" nodes="61 60 88" />
+    <elem eid="55" shape="tri3" nodes="87 45 92" />
+    <elem eid="56" shape="tri3" nodes="95 62 97" />
+    <elem eid="57" shape="tri3" nodes="56 55 42" />
+    <elem eid="58" shape="tri3" nodes="61 88 81" />
+    <elem eid="59" shape="tri3" nodes="51 56 90" />
+    <elem eid="60" shape="tri3" nodes="58 57 91" />
+    <elem eid="61" shape="tri3" nodes="107 63 95" />
+    <elem eid="62" shape="tri3" nodes="83 107 95" />
+    <elem eid="63" shape="tri3" nodes="60 59 35" />
+    <elem eid="64" shape="tri3" nodes="95 82 83" />
+    <elem eid="65" shape="tri3" nodes="66 65 34" />
+    <elem eid="66" shape="tri3" nodes="68 67 100" />
+    <elem eid="67" shape="tri3" nodes="85 104 99" />
+    <elem eid="68" shape="tri3" nodes="63 62 95" />
+    <elem eid="69" shape="tri3" nodes="64 63 96" />
+    <elem eid="70" shape="tri3" nodes="98 85 99" />
+    <elem eid="71" shape="tri3" nodes="104 86 99" />
+    <elem eid="72" shape="tri3" nodes="105 34 65" />
+    <elem eid="73" shape="tri3" nodes="87 74 73" />
+    <elem eid="74" shape="tri3" nodes="67 66 44" />
+    <elem eid="75" shape="tri3" nodes="107 83 84" />
+    <elem eid="76" shape="tri3" nodes="71 70 94" />
+    <elem eid="77" shape="tri3" nodes="73 72 106" />
+    <elem eid="78" shape="tri3" nodes="57 68 100" />
+    <elem eid="79" shape="tri3" nodes="47 39 89" />
+    <elem eid="80" shape="tri3" nodes="56 41 90" />
+    <elem eid="81" shape="tri3" nodes="38 52 89" />
+    <elem eid="82" shape="tri3" nodes="10 74 75" />
+    <elem eid="83" shape="tri3" nodes="18 20 101" />
+    <elem eid="84" shape="tri3" nodes="21 22 102" />
+    <elem eid="85" shape="tri3" nodes="23 24 82" />
+    <elem eid="86" shape="tri3" nodes="26 84 25" />
+    <elem eid="87" shape="tri3" nodes="27 28 103" />
+    <elem eid="88" shape="tri3" nodes="29 30 104" />
+    <elem eid="89" shape="tri3" nodes="105 86 32" />
+    <elem eid="90" shape="tri3" nodes="36 59 91" />
+    <elem eid="91" shape="tri3" nodes="33 34 105" />
+    <elem eid="92" shape="tri3" nodes="102 22 82" />
+    <elem eid="93" shape="tri3" nodes="39 38 89" />
+    <elem eid="94" shape="tri3" nodes="73 106 87" />
+    <elem eid="95" shape="tri3" nodes="41 40 90" />
+    <elem eid="96" shape="tri3" nodes="43 55 100" />
+    <elem eid="97" shape="tri3" nodes="83 25 84" />
+    <elem eid="98" shape="tri3" nodes="100 67 43" />
+    <elem eid="99" shape="tri3" nodes="106 94 45" />
+    <elem eid="100" shape="tri3" nodes="48 47 89" />
+    <elem eid="101" shape="tri3" nodes="89 51 48" />
+    <elem eid="102" shape="tri3" nodes="86 96 99" />
+    <elem eid="103" shape="tri3" nodes="54 53 91" />
+    <elem eid="104" shape="tri3" nodes="104 30 86" />
+    <elem eid="105" shape="tri3" nodes="55 54 100" />
+    <elem eid="106" shape="tri3" nodes="103 28 85" />
+    <elem eid="107" shape="tri3" nodes="94 70 69" />
+    <elem eid="108" shape="tri3" nodes="91 57 54" />
+    <elem eid="109" shape="tri3" nodes="57 100 54" />
+    <elem eid="110" shape="tri3" nodes="35 19 88" />
+    <elem eid="111" shape="tri3" nodes="49 40 80" />
+    <elem eid="112" shape="tri3" nodes="62 61 101" />
+    <elem eid="113" shape="tri3" nodes="65 64 105" />
+    <elem eid="114" shape="tri3" nodes="60 35 88" />
+    <elem eid="115" shape="tri3" nodes="18 101 81" />
+    <elem eid="116" shape="tri3" nodes="101 20 102" />
+    <elem eid="117" shape="tri3" nodes="1 47 69" />
+    <elem eid="118" shape="tri3" nodes="46 94 69" />
+    <elem eid="119" shape="tri3" nodes="27 103 84" />
+    <elem eid="120" shape="tri3" nodes="29 104 85" />
+    <elem eid="121" shape="tri3" nodes="31 32 86" />
+    <elem eid="122" shape="tri3" nodes="36 91 53" />
+    <elem eid="123" shape="tri3" nodes="51 90 48" />
+    <elem eid="124" shape="tri3" nodes="46 45 94" />
+    <elem eid="125" shape="tri3" nodes="82 24 83" />
+    <elem eid="126" shape="tri3" nodes="86 105 96" />
+    <elem eid="127" shape="tri3" nodes="61 81 101" />
+    <elem eid="128" shape="tri3" nodes="72 71 106" />
+    <elem eid="129" shape="tri3" nodes="76 75 87" />
+    <elem eid="130" shape="tri3" nodes="19 81 88" />
+    <elem eid="131" shape="tri3" nodes="77 76 92" />
+    <elem eid="132" shape="tri3" nodes="78 77 92" />
+    <elem eid="133" shape="tri3" nodes="76 87 92" />
+    <elem eid="134" shape="tri3" nodes="98 99 96" />
+    <elem eid="135" shape="tri3" nodes="80 79 93" />
+    <elem eid="136" shape="tri3" nodes="50 80 93" />
+    <elem eid="137" shape="tri3" nodes="79 78 93" />
+    <elem eid="138" shape="tri3" nodes="66 34 44" />
+    <elem eid="139" shape="tri3" nodes="84 103 98" />
+    <elem eid="140" shape="tri3" nodes="106 71 94" />
+    <elem eid="141" shape="tri3" nodes="102 82 97" />
+    <elem eid="142" shape="tri3" nodes="101 102 97" />
+    <elem eid="143" shape="tri3" nodes="82 95 97" />
+    <elem eid="144" shape="tri3" nodes="49 48 90" />
+    <elem eid="145" shape="tri3" nodes="46 69 47" />
+    <elem eid="146" shape="tri3" nodes="17 80 40" />
+    <elem eid="147" shape="tri3" nodes="103 85 98" />
+    <elem eid="148" shape="tri3" nodes="106 45 87" />
+    <elem eid="149" shape="tri3" nodes="40 49 90" />
+    <elem eid="150" shape="tri3" nodes="50 92 45" />
+  </elset>
+  <fix selection="Unnamed" />
+  <force selection="Unnamed(2)">
+    <x>0</x>
+    <y>-50</y>
+    <z>0</z>
+  </force>
+  <mat mid="1" name="Material">
+    <geometric type="Plate" thickness="2" planestrain="0" />
+    <mechanical type="AnisotropicPlate" density="77000" q11p="200000" q12p="300000" q13p="400000" q22p="300000" q23p="500000" q33p="700000" />
+  </mat>
+  <faceselection name="Unnamed">
+    <face eid="48" faceid="1" />
+    <face eid="100" faceid="1" />
+    <face eid="124" faceid="1" />
+    <face eid="144" faceid="1" />
+    <face eid="145" faceid="3" />
+    <face eid="150" faceid="3" />
+  </faceselection>
+  <faceselection name="Unnamed(2)">
+    <face eid="36" faceid="1" />
+    <face eid="37" faceid="1" />
+    <face eid="38" faceid="1" />
+    <face eid="39" faceid="1" />
+    <face eid="93" faceid="1" />
+    <face eid="110" faceid="1" />
+  </faceselection>
+  <solution>
+    <analysis type="S20" />
+    <node nid="1" x="0" y="12" z="0" />
+    <node nid="2" x="2.34108386419354" y="11.7694233648388" z="0" />
+    <node nid="3" x="4.59220118838108" y="11.0865543901354" z="0" />
+    <node nid="4" x="6.66684279623523" y="9.97763534763054" z="0" />
+    <node nid="5" x="8.48528137423857" y="8.48528137423857" z="0" />
+    <node nid="6" x="9.97763534763054" y="6.66684279623523" z="0" />
+    <node nid="7" x="11.0865543901354" y="4.59220118838108" z="0" />
+    <node nid="8" x="11.7694233648388" y="2.34108386419354" z="0" />
+    <node nid="9" x="12" y="2.2E-15" z="0" />
+    <node nid="10" x="11.7694233648388" y="-2.34108386419354" z="0" />
+    <node nid="11" x="11.0865543901354" y="-4.59220118838108" z="0" />
+    <node nid="12" x="9.97763534763055" y="-6.66684279623522" z="0" />
+    <node nid="13" x="8.48528137423857" y="-8.48528137423857" z="0" />
+    <node nid="14" x="6.66684279623523" y="-9.97763534763054" z="0" />
+    <node nid="15" x="4.59220118838108" y="-11.0865543901354" z="0" />
+    <node nid="16" x="2.34108386419354" y="-11.7694233648388" z="0" />
+    <node nid="17" x="2.7E-15" y="-12" z="0" />
+    <node nid="18" x="-55.3410838641935" y="11.7694233648388" z="0" />
+    <node nid="19" x="-53" y="12" z="0" />
+    <node nid="20" x="-57.5922011883811" y="11.0865543901354" z="0" />
+    <node nid="21" x="-59.6668427962352" y="9.97763534763054" z="0" />
+    <node nid="22" x="-61.4852813742386" y="8.48528137423857" z="0" />
+    <node nid="23" x="-62.9776353476305" y="6.66684279623523" z="0" />
+    <node nid="24" x="-64.0865543901354" y="4.59220118838108" z="0" />
+    <node nid="25" x="-64.7694233648388" y="2.34108386419354" z="0" />
+    <node nid="26" x="-65" y="7E-16" z="0" />
+    <node nid="27" x="-64.7694233648388" y="-2.34108386419354" z="0" />
+    <node nid="28" x="-64.0865543901354" y="-4.59220118838108" z="0" />
+    <node nid="29" x="-62.9776353476305" y="-6.66684279623522" z="0" />
+    <node nid="30" x="-61.4852813742386" y="-8.48528137423857" z="0" />
+    <node nid="31" x="-59.6668427962352" y="-9.97763534763054" z="0" />
+    <node nid="32" x="-57.5922011883811" y="-11.0865543901354" z="0" />
+    <node nid="33" x="-55.3410838641935" y="-11.7694233648388" z="0" />
+    <node nid="34" x="-53" y="-12" z="0" />
+    <node nid="35" x="-44.1666666666666" y="12" z="0" />
+    <node nid="36" x="-35.333333333333" y="12" z="0" />
+    <node nid="37" x="-26.4999999999994" y="12" z="0" />
+    <node nid="38" x="-17.6666666666659" y="12" z="0" />
+    <node nid="39" x="-8.8333333333329" y="12" z="0" />
+    <node nid="40" x="-8.83333333333344" y="-12" z="0" />
+    <node nid="41" x="-17.666666666667" y="-12" z="0" />
+    <node nid="42" x="-26.5000000000006" y="-12" z="0" />
+    <node nid="43" x="-35.3333333333341" y="-12" z="0" />
+    <node nid="44" x="-44.1666666666671" y="-12" z="0" />
+    <node nid="45" x="3" y="0" z="0" />
+    <node nid="46" x="0.500000000000001" y="4.33012701892219" z="0" />
+    <node nid="47" x="-4.5" y="4.33012701892219" z="0" />
+    <node nid="48" x="-7" y="-9E-16" z="0" />
+    <node nid="49" x="-4.5" y="-4.33012701892219" z="0" />
+    <node nid="50" x="0.5" y="-4.33012701892219" z="0" />
+    <node nid="51" x="-16.8" y="0" z="0" />
+    <node nid="52" x="-20.3" y="6.06217782649107" z="0" />
+    <node nid="53" x="-27.3" y="6.06217782649107" z="0" />
+    <node nid="54" x="-30.8" y="4.4E-15" z="0" />
+    <node nid="55" x="-27.3" y="-6.06217782649107" z="0" />
+    <node nid="56" x="-20.3" y="-6.06217782649107" z="0" />
+    <node nid="57" x="-38" y="0" z="0" />
+    <node nid="58" x="-40.25" y="3.89711431702998" z="0" />
+    <node nid="59" x="-42.5" y="7.79422863405995" z="0" />
+    <node nid="60" x="-47" y="7.79422863405995" z="0" />
+    <node nid="61" x="-51.5" y="7.79422863405995" z="0" />
+    <node nid="62" x="-53.75" y="3.89711431702997" z="0" />
+    <node nid="63" x="-56" y="5.3E-15" z="0" />
+    <node nid="64" x="-53.75" y="-3.89711431702998" z="0" />
+    <node nid="65" x="-51.5" y="-7.79422863405995" z="0" />
+    <node nid="66" x="-47" y="-7.79422863405995" z="0" />
+    <node nid="67" x="-42.5" y="-7.79422863405995" z="0" />
+    <node nid="68" x="-40.25" y="-3.89711431702997" z="0" />
+    <node nid="69" x="1.19751993283076" y="8.65049393166934" z="0" />
+    <node nid="70" x="4.49696375063188" y="8.40981915572254" z="0" />
+    <node nid="71" x="6.73604536244474" y="6.57091656352662" z="0" />
+    <node nid="72" x="8.74186329795493" y="4.7372471333084" z="0" />
+    <node nid="73" x="9.02056871056037" y="2.22969752959595" z="0" />
+    <node nid="74" x="9.82188368773761" y="-0.166528419081806" z="0" />
+    <node nid="75" x="9.44313082957214" y="-2.59908961300747" z="0" />
+    <node nid="76" x="8.22621872070537" y="-4.81110184804393" z="0" />
+    <node nid="77" x="6.99504983491751" y="-6.9373142438682" z="0" />
+    <node nid="78" x="4.706801880858" y="-8.37316668945002" z="0" />
+    <node nid="79" x="1.67408758656784" y="-9.76184441195378" z="0" />
+    <node nid="80" x="-2.07311271327409" y="-8.11264953353154" z="0" />
+    <node nid="81" x="-53.1281861198979" y="9.89460343287609" z="0" />
+    <node nid="82" x="-60.8131738126146" y="5.72784921402057" z="0" />
+    <node nid="83" x="-62.2199798626246" y="3.09561092807255" z="0" />
+    <node nid="84" x="-62.5900510403456" y="0.0584028718124152" z="0" />
+    <node nid="85" x="-61.9925216602629" y="-4.56421204886884" z="0" />
+    <node nid="86" x="-58.3848569381722" y="-8.06326736693718" z="0" />
+    <node nid="87" x="6.59303725167528" y="-1.08776948189865" z="0" />
+    <node nid="88" x="-49.8275741428518" y="9.81907565380707" z="0" />
+    <node nid="89" x="-10.991024248702" y="5.59624469181392" z="0" />
+    <node nid="90" x="-11.5980408134241" y="-5.89060833207413" z="0" />
+    <node nid="91" x="-35.6613355521381" y="5.42105860652599" z="0" />
+    <node nid="92" x="4.46651648108985" y="-4.24719094344364" z="0" />
+    <node nid="93" x="1.76915100362408" y="-7.00618465631966" z="0" />
+    <node nid="94" x="3.69090551756326" y="5.23270980240572" z="0" />
+    <node nid="95" x="-58.1293079116212" y="3.16516642189125" z="0" />
+    <node nid="96" x="-56.6350600295591" y="-4.80634261736232" z="0" />
+    <node nid="97" x="-57.4752970912197" y="5.89194558420768" z="0" />
+    <node nid="98" x="-59.5034937435801" y="-2.16744361275042" z="0" />
+    <node nid="99" x="-59.0999221141961" y="-5.25637893646285" z="0" />
+    <node nid="100" x="-35.1159242300237" y="-6.15046070986552" z="0" />
+    <node nid="101" x="-55.4782772359016" y="8.24905236582093" z="0" />
+    <node nid="102" x="-58.8936241539828" y="8.21302383677915" z="0" />
+    <node nid="103" x="-62.6784237920787" y="-2.70055699419543" z="0" />
+    <node nid="104" x="-60.8660117486602" y="-6.88322121008326" z="0" />
+    <node nid="105" x="-54.4710310602669" y="-8.70408085078156" z="0" />
+    <node nid="106" x="6.09535437143863" y="2.82813858928806" z="0" />
+    <node nid="107" x="-59.8400848732497" y="0.875363269244795" z="0" />
+    <elset name="Default" color="-6710887" material="Material">
+      <elem eid="1" shape="tri3" nodes="44 43 67" />
+      <elem eid="2" shape="tri3" nodes="3 2 69" />
+      <elem eid="3" shape="tri3" nodes="2 1 69" />
+      <elem eid="4" shape="tri3" nodes="4 3 70" />
+      <elem eid="5" shape="tri3" nodes="3 69 70" />
+      <elem eid="6" shape="tri3" nodes="70 71 4" />
+      <elem eid="7" shape="tri3" nodes="6 5 71" />
+      <elem eid="8" shape="tri3" nodes="5 4 71" />
+      <elem eid="9" shape="tri3" nodes="7 6 72" />
+      <elem eid="10" shape="tri3" nodes="6 71 72" />
+      <elem eid="11" shape="tri3" nodes="8 7 73" />
+      <elem eid="12" shape="tri3" nodes="7 72 73" />
+      <elem eid="13" shape="tri3" nodes="9 8 74" />
+      <elem eid="14" shape="tri3" nodes="10 9 74" />
+      <elem eid="15" shape="tri3" nodes="8 73 74" />
+      <elem eid="16" shape="tri3" nodes="11 10 75" />
+      <elem eid="17" shape="tri3" nodes="12 11 76" />
+      <elem eid="18" shape="tri3" nodes="11 75 76" />
+      <elem eid="19" shape="tri3" nodes="13 12 77" />
+      <elem eid="20" shape="tri3" nodes="12 76 77" />
+      <elem eid="21" shape="tri3" nodes="14 13 77" />
+      <elem eid="22" shape="tri3" nodes="15 14 78" />
+      <elem eid="23" shape="tri3" nodes="14 77 78" />
+      <elem eid="24" shape="tri3" nodes="16 15 79" />
+      <elem eid="25" shape="tri3" nodes="15 78 79" />
+      <elem eid="26" shape="tri3" nodes="16 79 17" />
+      <elem eid="27" shape="tri3" nodes="80 17 79" />
+      <elem eid="28" shape="tri3" nodes="19 18 81" />
+      <elem eid="29" shape="tri3" nodes="21 102 20" />
+      <elem eid="30" shape="tri3" nodes="22 23 82" />
+      <elem eid="31" shape="tri3" nodes="24 25 83" />
+      <elem eid="32" shape="tri3" nodes="26 27 84" />
+      <elem eid="33" shape="tri3" nodes="28 29 85" />
+      <elem eid="34" shape="tri3" nodes="30 31 86" />
+      <elem eid="35" shape="tri3" nodes="32 33 105" />
+      <elem eid="36" shape="tri3" nodes="36 35 59" />
+      <elem eid="37" shape="tri3" nodes="37 36 53" />
+      <elem eid="38" shape="tri3" nodes="38 37 52" />
+      <elem eid="39" shape="tri3" nodes="1 39 47" />
+      <elem eid="40" shape="tri3" nodes="42 41 56" />
+      <elem eid="41" shape="tri3" nodes="43 42 55" />
+      <elem eid="42" shape="tri3" nodes="93 78 92" />
+      <elem eid="43" shape="tri3" nodes="93 92 50" />
+      <elem eid="44" shape="tri3" nodes="75 74 87" />
+      <elem eid="45" shape="tri3" nodes="97 62 101" />
+      <elem eid="46" shape="tri3" nodes="96 63 98" />
+      <elem eid="47" shape="tri3" nodes="107 84 98" />
+      <elem eid="48" shape="tri3" nodes="50 49 80" />
+      <elem eid="49" shape="tri3" nodes="107 98 63" />
+      <elem eid="50" shape="tri3" nodes="59 58 91" />
+      <elem eid="51" shape="tri3" nodes="105 64 96" />
+      <elem eid="52" shape="tri3" nodes="52 51 89" />
+      <elem eid="53" shape="tri3" nodes="53 52 37" />
+      <elem eid="54" shape="tri3" nodes="61 60 88" />
+      <elem eid="55" shape="tri3" nodes="87 45 92" />
+      <elem eid="56" shape="tri3" nodes="95 62 97" />
+      <elem eid="57" shape="tri3" nodes="56 55 42" />
+      <elem eid="58" shape="tri3" nodes="61 88 81" />
+      <elem eid="59" shape="tri3" nodes="51 56 90" />
+      <elem eid="60" shape="tri3" nodes="58 57 91" />
+      <elem eid="61" shape="tri3" nodes="107 63 95" />
+      <elem eid="62" shape="tri3" nodes="83 107 95" />
+      <elem eid="63" shape="tri3" nodes="60 59 35" />
+      <elem eid="64" shape="tri3" nodes="95 82 83" />
+      <elem eid="65" shape="tri3" nodes="66 65 34" />
+      <elem eid="66" shape="tri3" nodes="68 67 100" />
+      <elem eid="67" shape="tri3" nodes="85 104 99" />
+      <elem eid="68" shape="tri3" nodes="63 62 95" />
+      <elem eid="69" shape="tri3" nodes="64 63 96" />
+      <elem eid="70" shape="tri3" nodes="98 85 99" />
+      <elem eid="71" shape="tri3" nodes="104 86 99" />
+      <elem eid="72" shape="tri3" nodes="105 34 65" />
+      <elem eid="73" shape="tri3" nodes="87 74 73" />
+      <elem eid="74" shape="tri3" nodes="67 66 44" />
+      <elem eid="75" shape="tri3" nodes="107 83 84" />
+      <elem eid="76" shape="tri3" nodes="71 70 94" />
+      <elem eid="77" shape="tri3" nodes="73 72 106" />
+      <elem eid="78" shape="tri3" nodes="57 68 100" />
+      <elem eid="79" shape="tri3" nodes="47 39 89" />
+      <elem eid="80" shape="tri3" nodes="56 41 90" />
+      <elem eid="81" shape="tri3" nodes="38 52 89" />
+      <elem eid="82" shape="tri3" nodes="10 74 75" />
+      <elem eid="83" shape="tri3" nodes="18 20 101" />
+      <elem eid="84" shape="tri3" nodes="21 22 102" />
+      <elem eid="85" shape="tri3" nodes="23 24 82" />
+      <elem eid="86" shape="tri3" nodes="26 84 25" />
+      <elem eid="87" shape="tri3" nodes="27 28 103" />
+      <elem eid="88" shape="tri3" nodes="29 30 104" />
+      <elem eid="89" shape="tri3" nodes="105 86 32" />
+      <elem eid="90" shape="tri3" nodes="36 59 91" />
+      <elem eid="91" shape="tri3" nodes="33 34 105" />
+      <elem eid="92" shape="tri3" nodes="102 22 82" />
+      <elem eid="93" shape="tri3" nodes="39 38 89" />
+      <elem eid="94" shape="tri3" nodes="73 106 87" />
+      <elem eid="95" shape="tri3" nodes="41 40 90" />
+      <elem eid="96" shape="tri3" nodes="43 55 100" />
+      <elem eid="97" shape="tri3" nodes="83 25 84" />
+      <elem eid="98" shape="tri3" nodes="100 67 43" />
+      <elem eid="99" shape="tri3" nodes="106 94 45" />
+      <elem eid="100" shape="tri3" nodes="48 47 89" />
+      <elem eid="101" shape="tri3" nodes="89 51 48" />
+      <elem eid="102" shape="tri3" nodes="86 96 99" />
+      <elem eid="103" shape="tri3" nodes="54 53 91" />
+      <elem eid="104" shape="tri3" nodes="104 30 86" />
+      <elem eid="105" shape="tri3" nodes="55 54 100" />
+      <elem eid="106" shape="tri3" nodes="103 28 85" />
+      <elem eid="107" shape="tri3" nodes="94 70 69" />
+      <elem eid="108" shape="tri3" nodes="91 57 54" />
+      <elem eid="109" shape="tri3" nodes="57 100 54" />
+      <elem eid="110" shape="tri3" nodes="35 19 88" />
+      <elem eid="111" shape="tri3" nodes="49 40 80" />
+      <elem eid="112" shape="tri3" nodes="62 61 101" />
+      <elem eid="113" shape="tri3" nodes="65 64 105" />
+      <elem eid="114" shape="tri3" nodes="60 35 88" />
+      <elem eid="115" shape="tri3" nodes="18 101 81" />
+      <elem eid="116" shape="tri3" nodes="101 20 102" />
+      <elem eid="117" shape="tri3" nodes="1 47 69" />
+      <elem eid="118" shape="tri3" nodes="46 94 69" />
+      <elem eid="119" shape="tri3" nodes="27 103 84" />
+      <elem eid="120" shape="tri3" nodes="29 104 85" />
+      <elem eid="121" shape="tri3" nodes="31 32 86" />
+      <elem eid="122" shape="tri3" nodes="36 91 53" />
+      <elem eid="123" shape="tri3" nodes="51 90 48" />
+      <elem eid="124" shape="tri3" nodes="46 45 94" />
+      <elem eid="125" shape="tri3" nodes="82 24 83" />
+      <elem eid="126" shape="tri3" nodes="86 105 96" />
+      <elem eid="127" shape="tri3" nodes="61 81 101" />
+      <elem eid="128" shape="tri3" nodes="72 71 106" />
+      <elem eid="129" shape="tri3" nodes="76 75 87" />
+      <elem eid="130" shape="tri3" nodes="19 81 88" />
+      <elem eid="131" shape="tri3" nodes="77 76 92" />
+      <elem eid="132" shape="tri3" nodes="78 77 92" />
+      <elem eid="133" shape="tri3" nodes="76 87 92" />
+      <elem eid="134" shape="tri3" nodes="98 99 96" />
+      <elem eid="135" shape="tri3" nodes="80 79 93" />
+      <elem eid="136" shape="tri3" nodes="50 80 93" />
+      <elem eid="137" shape="tri3" nodes="79 78 93" />
+      <elem eid="138" shape="tri3" nodes="66 34 44" />
+      <elem eid="139" shape="tri3" nodes="84 103 98" />
+      <elem eid="140" shape="tri3" nodes="106 71 94" />
+      <elem eid="141" shape="tri3" nodes="102 82 97" />
+      <elem eid="142" shape="tri3" nodes="101 102 97" />
+      <elem eid="143" shape="tri3" nodes="82 95 97" />
+      <elem eid="144" shape="tri3" nodes="49 48 90" />
+      <elem eid="145" shape="tri3" nodes="46 69 47" />
+      <elem eid="146" shape="tri3" nodes="17 80 40" />
+      <elem eid="147" shape="tri3" nodes="103 85 98" />
+      <elem eid="148" shape="tri3" nodes="106 45 87" />
+      <elem eid="149" shape="tri3" nodes="40 49 90" />
+      <elem eid="150" shape="tri3" nodes="50 92 45" />
+    </elset>
+    <fix selection="Unnamed" />
+    <force selection="Unnamed(2)">
+      <x>0</x>
+      <y>-50</y>
+      <z>0</z>
+    </force>
+    <mat mid="1" name="Material">
+      <geometric type="Plate" thickness="2" planestrain="0" />
+      <mechanical type="AnisotropicPlate" density="77000" q11p="200000" q12p="300000" q13p="400000" q22p="300000" q23p="500000" q33p="700000" />
+    </mat>
+    <faceselection name="Unnamed">
+      <face eid="48" faceid="1" />
+      <face eid="100" faceid="1" />
+      <face eid="124" faceid="1" />
+      <face eid="144" faceid="1" />
+      <face eid="145" faceid="3" />
+      <face eid="150" faceid="3" />
+    </faceselection>
+    <faceselection name="Unnamed(2)">
+      <face eid="36" faceid="1" />
+      <face eid="37" faceid="1" />
+      <face eid="38" faceid="1" />
+      <face eid="39" faceid="1" />
+      <face eid="93" faceid="1" />
+      <face eid="110" faceid="1" />
+    </faceselection>
+    <table />
+    <results>
+      <stats start="2026-04-26T15:46:22.84" end="2026-04-26T15:46:23.11" duration=".27" />
+      <node nid="1" displx="0.0105220471092076" disply="-0.00738639741374163" rotz="0" stressxx="-126.77620153919" stressyy="2.32619079622835" stressxy="-99.4918172598058" tresca="266.786779539621" vonmises="239.502595714002" principal1="71.1683843983297" principal2="-195.618395141291" displmag="0.0128558291106452" />
+      <node nid="2" displx="0.0252154770664708" disply="-0.0221788784627082" rotz="0" stressxx="180.972626142179" stressyy="406.280686014074" stressxy="340.929580728897" tresca="1087.0006127312" vonmises="1025.46144103513" principal1="837.126962443725" principal2="-249.873650287472" displmag="0.0335815862274743" />
+      <node nid="3" displx="-0.00115373137373679" disply="-0.0199835049689129" rotz="0" stressxx="672.818771767124" stressyy="1032.47068103329" stressxy="971.430410566114" tresca="4123.56618753645" vonmises="3838.16466625968" principal1="2914.42782016844" principal2="-1209.13836736802" displmag="0.0200167821321338" />
+      <node nid="4" displx="-0.0281293609235804" disply="0.0219443992620299" rotz="0" stressxx="727.635944117712" stressyy="577.11845727912" stressxy="1019.44381844896" tresca="4794.01950694962" vonmises="4459.94394706205" principal1="3049.38695417322" principal2="-1744.63255277639" displmag="0.0356765694110355" />
+      <node nid="5" displx="-0.0149770531648607" disply="0.0237237785873841" rotz="0" stressxx="245.96710843845" stressyy="-471.267573513417" stressxy="186.476532420789" tresca="2536.7005818172" vonmises="2362.44722859736" principal1="1155.70005837112" principal2="-1381.00052344609" displmag="0.0280558334748103" />
+      <node nid="6" displx="0.010100952733953" disply="-0.00194293853626279" rotz="0" stressxx="-232.564174834238" stressyy="-550.181115928028" stressxy="-438.779903740081" tresca="969.570847747718" vonmises="926.87953700899" principal1="93.4127784927258" principal2="-876.158069254992" displmag="0.0102861195933766" />
+      <node nid="7" displx="0.0148129820354756" disply="-0.00100996973174657" rotz="0" stressxx="23.8797843084636" stressyy="-83.1201635787981" stressxy="50.4473603730649" tresca="773.201439239913" vonmises="721.119703092662" principal1="356.980529984789" principal2="-416.220909255124" displmag="0.0148473726848345" />
+      <node nid="8" displx="0.0184590955178005" disply="-0.0161901321869787" rotz="0" stressxx="-92.4005004084642" stressyy="-77.7490201944662" stressxy="-147.386534696723" tresca="922.054927270015" vonmises="868.906154064124" principal1="375.952703333542" principal2="-546.102223936472" displmag="0.0245531787670583" />
+      <node nid="9" displx="0.00445423448969141" disply="-0.0064122887284602" rotz="0" stressxx="152.594765241761" stressyy="228.885867171695" stressxy="236.806150900922" tresca="543.027377890254" vonmises="513.204428065449" principal1="462.254005151855" principal2="-80.7733727383996" displmag="0.00780753812839197" />
+      <node nid="10" displx="0.0015472165914386" disply="-0.00968344923152229" rotz="0" stressxx="35.0852580932364" stressyy="-85.0863836102645" stressxy="-56.8302288393996" tresca="275.517159761817" vonmises="254.445206012935" principal1="110.584306674849" principal2="-160.585432191878" displmag="0.00980627697958264" />
+      <node nid="11" displx="-0.00582444389939183" disply="-0.00182745494398447" rotz="0" stressxx="238.251377065354" stressyy="199.418549021757" stressxy="270.091874040062" tresca="899.896417536681" vonmises="841.969397062524" principal1="666.609461364351" principal2="-228.93953527724" displmag="0.00610440319027634" />
+      <node nid="12" displx="0.00110145868447469" disply="-0.00893469722875373" rotz="0" stressxx="-43.176870566447" stressyy="-232.977736413287" stressxy="-171.937887908015" tresca="406.438165399308" vonmises="378.49950991843" principal1="65.141779209787" principal2="-341.296386189521" displmag="0.00900233446407677" />
+      <node nid="13" displx="0.000987694045260326" disply="-0.01002412808252" rotz="0" stressxx="-188.118678915727" stressyy="-214.966301499822" stressxy="-266.847301783778" tresca="558.559278886398" vonmises="524.251472575105" principal1="77.7371492354242" principal2="-480.822129650974" displmag="0.0100726701197751" />
+      <node nid="14" displx="-0.00920535659143967" disply="-0.000533384519590229" rotz="0" stressxx="3.80268524543878" stressyy="58.6081133815261" stressxy="16.0866314852852" tresca="658.540900062886" vonmises="609.011649195847" principal1="360.475849344925" principal2="-298.06505071796" displmag="0.00922079655026074" />
+      <node nid="15" displx="-0.00820056125801551" disply="0.0034271981443512" rotz="0" stressxx="118.313630151688" stressyy="20.5499699940961" stressxy="75.9027812309391" tresca="476.859885480951" vonmises="435.386896140867" principal1="307.861742813368" principal2="-168.998142667583" displmag="0.00888790706899601" />
+      <node nid="16" displx="0.000596090674396091" disply="-0.000622979990734954" rotz="0" stressxx="-55.9400812535604" stressyy="-314.163459629705" stressxy="-253.857953789019" tresca="709.906502720486" vonmises="649.403924479771" principal1="169.901480918611" principal2="-540.005021801876" displmag="0.000862222802388171" />
+      <node nid="17" displx="0.00219117560557385" disply="0.00316361942296348" rotz="0" stressxx="-66.0543371762538" stressyy="-82.6034074135322" stressxy="-119.738836673266" tresca="541.85339029373" vonmises="502.054184625948" principal1="196.597822851972" principal2="-345.255567441758" displmag="0.00384834229088496" />
+      <node nid="18" displx="0.0133513411799644" disply="0.0884454466846961" rotz="0" stressxx="60.7635183129603" stressyy="74.1269131581573" stressxy="85.115727763162" tresca="190.808834073544" vonmises="179.11760548672" principal1="162.849632772331" principal2="-27.9592013012132" displmag="0.0894475005271765" />
+      <node nid="19" displx="0.0102128568223349" disply="0.0874682366132664" rotz="0" stressxx="-15.5483548573421" stressyy="-8.01279847208454" stressxy="-20.2106671509219" tresca="229.257369223507" vonmises="212.853035427784" principal1="102.84810794704" principal2="-126.409261276467" displmag="0.0880624486413356" />
+      <node nid="20" displx="0.0104627519577855" disply="0.0931314623313749" rotz="0" stressxx="-119.795607854567" stressyy="31.9126722786013" stressxy="-46.1583304111907" tresca="553.569473005431" vonmises="515.968988868631" principal1="232.843268714733" principal2="-320.726204290698" displmag="0.0937173327325871" />
+      <node nid="21" displx="-0.00405603658683437" disply="0.103268711522485" rotz="0" stressxx="-274.578849091858" stressyy="-301.149106585426" stressxy="-360.781303816745" tresca="764.28995054565" vonmises="721.797010950396" principal1="94.2809974341835" principal2="-670.008953111467" displmag="0.103348334347041" />
+      <node nid="22" displx="0.00129967911198476" disply="0.0974811455442283" rotz="0" stressxx="-25.8235359946917" stressyy="-21.2108508379385" stressxy="26.1976707158963" tresca="647.430320345276" vonmises="600.379430229267" principal1="300.197966756323" principal2="-347.232353588953" displmag="0.0974898092233703" />
+      <node nid="23" displx="-0.0110155880786715" disply="0.105548543326455" rotz="0" stressxx="-335.226909181048" stressyy="-113.937501086987" stressxy="-266.192932733038" tresca="604.856090976596" vonmises="570.265804316935" principal1="77.8458403542807" principal2="-527.010250622315" displmag="0.106121808216104" />
+      <node nid="24" displx="-0.0173339482032143" disply="0.108632042055826" rotz="0" stressxx="-417.117579826765" stressyy="-528.896208615123" stressxy="-583.996071945796" tresca="1212.62248186327" vonmises="1151.82021353794" principal1="133.304346710693" principal2="-1079.31813515258" displmag="0.11000630128102" />
+      <node nid="25" displx="-0.000816769439564107" disply="0.0914820446432941" rotz="0" stressxx="82.7036495812865" stressyy="60.3341124520634" stressxy="142.162379744673" tresca="1554.78397757219" vonmises="1447.68840263024" principal1="848.910869802768" principal2="-705.873107769418" displmag="0.0914856907086297" />
+      <node nid="26" displx="-0.00846504859039011" disply="0.102125884938416" rotz="0" stressxx="-283.230025713218" stressyy="-183.472908656595" stressxy="-377.111050397808" tresca="895.128015018394" vonmises="827.22802864026" principal1="214.21254032429" principal2="-680.915474694104" displmag="0.102476111470393" />
+      <node nid="27" displx="-0.00201953014915925" disply="0.0963156206161721" rotz="0" stressxx="-120.197627859373" stressyy="-301.519501117342" stressxy="-277.842795140123" tresca="1517.5573292193" vonmises="1413.19928864328" principal1="547.92010012129" principal2="-969.637229098005" displmag="0.096336790878157" />
+      <node nid="28" displx="0.00464575001992088" disply="0.0917156513693744" rotz="0" stressxx="163.540982039212" stressyy="-20.0252403896797" stressxy="52.6599087563" tresca="1265.80383723468" vonmises="1191.7791472232" principal1="703.896548894994" principal2="-560.380807245462" displmag="0.0918332385324411" />
+      <node nid="29" displx="-0.00438695095766194" disply="0.103992962790031" rotz="0" stressxx="369.922822104968" stressyy="326.680064989793" stressxy="349.815159657289" tresca="1691.59986683672" vonmises="1582.97256741012" principal1="1193.33813641863" principal2="-496.735249323867" displmag="0.104085453587683" />
+      <node nid="30" displx="-0.0285086200930471" disply="0.116209305650405" rotz="0" stressxx="148.922421998234" stressyy="173.8940879222" stressxy="164.38116032724" tresca="1755.75944911375" vonmises="1634.98124973757" principal1="1039.28797951709" principal2="-716.471469596659" displmag="0.119655104944832" />
+      <node nid="31" displx="-0.0348080812490381" disply="0.107552765162462" rotz="0" stressxx="-4.66098925643984" stressyy="8.27571805357947" stressxy="30.848070622586" tresca="100.863354334455" vonmises="92.4354204826513" principal1="52.2390415657975" principal2="-48.6243127686579" displmag="0.113045122912628" />
+      <node nid="32" displx="-0.0329752128146993" disply="0.0987310003788596" rotz="0" stressxx="-31.9661088151951" stressyy="17.2412520849107" stressxy="12.0646968515713" tresca="70.650525078272" vonmises="65.793422281301" principal1="25.4033760934602" principal2="-40.1282328237447" displmag="0.104092147138894" />
+      <node nid="33" displx="-0.0320546028344541" disply="0.0933376690707398" rotz="0" stressxx="-22.7616788660116" stressyy="36.5905348738465" stressxy="5.32536975942907" tresca="100.206226313373" vonmises="89.7074080714044" principal1="57.0175411606037" principal2="-43.1886851527688" displmag="0.0986884898579035" />
+      <node nid="34" displx="-0.0318588000391744" disply="0.0878617307547103" rotz="0" stressxx="-6.3687723862523" stressyy="1.23451388754845" stressxy="-6.11575995915638" tresca="79.5776481193527" vonmises="73.5441886088844" principal1="37.2216948103244" principal2="-42.3559533090283" displmag="0.0934594397112956" />
+      <node nid="35" displx="0.0187155068975156" disply="0.0698872209155037" rotz="0" stressxx="-9.42705324057634" stressyy="-0.547811508148808" stressxy="4.08131408268459" tresca="120.343442463379" vonmises="111.902491981763" principal1="55.184288857327" principal2="-65.1591536060521" displmag="0.0723498019743204" />
+      <node nid="36" displx="0.0194936298211222" disply="0.0500159264240599" rotz="0" stressxx="-0.42013799264476" stressyy="-15.4804635300641" stressxy="-10.3204495223958" tresca="42.0877287007621" vonmises="39.193894025666" principal1="13.0935635890266" principal2="-28.9941651117355" displmag="0.0536804852777983" />
+      <node nid="37" displx="0.0161049942206733" disply="0.0328472932156643" rotz="0" stressxx="3.9747417206851" stressyy="-23.7305009921181" stressxy="-21.2537230277076" tresca="114.232940051721" vonmises="104.7160891493" principal1="47.2385903901442" principal2="-66.9943496615772" displmag="0.0365829948260629" />
+      <node nid="38" displx="0.010683314970466" disply="0.0166499266457512" rotz="0" stressxx="-17.9607720513284" stressyy="-15.2977263171207" stressxy="-23.0719764449376" tresca="133.040503743818" vonmises="122.37871403077" principal1="49.8910026876846" principal2="-83.1495010561337" displmag="0.0197826508857402" />
+      <node nid="39" displx="0.0132689258073081" disply="0.0044434433791812" rotz="0" stressxx="2.59865969313755" stressyy="-17.0995164354626" stressxy="-11.2899244993779" tresca="129.632655228183" vonmises="120.409315452644" principal1="57.565899242929" principal2="-72.066755985254" displmag="0.0139931619423144" />
+      <node nid="40" displx="0.000236596231917472" disply="-0.00184348601299941" rotz="0" stressxx="-18.6109375375042" stressyy="4.01819297216554" stressxy="-4.25895496109175" tresca="85.9595855368004" vonmises="78.9263923902649" principal1="35.6834204857309" principal2="-50.2761650510695" displmag="0.00185860659018578" />
+      <node nid="41" displx="-0.0110567459262659" disply="0.00570719953007568" rotz="0" stressxx="-36.2385628394961" stressyy="-39.4008834324114" stressxy="-27.5635568654004" tresca="137.818759884602" vonmises="128.38764684684" principal1="31.0896568063472" principal2="-106.729103078255" displmag="0.0124428194937519" />
+      <node nid="42" displx="-0.0214370388921592" disply="0.025460228457089" rotz="0" stressxx="-37.2190216494083" stressyy="-14.6033702888093" stressxy="-21.7656005926702" tresca="282.209357160875" vonmises="263.67539199009" principal1="115.193482611329" principal2="-167.015874549546" displmag="0.0332831769750291" />
+      <node nid="43" displx="-0.032340398058618" disply="0.0475946754822446" rotz="0" stressxx="-11.5260923218904" stressyy="16.6288191518263" stressxy="4.9361323672294" tresca="214.467678076805" vonmises="198.111916475065" principal1="109.78520245337" principal2="-104.682475623434" displmag="0.0575426318554343" />
+      <node nid="44" displx="-0.0313301217060191" disply="0.0668783302564568" rotz="0" stressxx="-10.518050024108" stressyy="-22.3704849505565" stressxy="-20.1200290808088" tresca="114.576149692691" vonmises="106.784988226184" principal1="40.8438073590131" principal2="-73.7323423336777" displmag="0.0738531487751584" />
+      <node nid="45" displx="0" disply="0" rotz="0" stressxx="-61.6249899494033" stressyy="-97.7625617081035" stressxy="-86.9972327509771" tresca="407.923938646489" vonmises="377.709032735774" principal1="124.268193494491" principal2="-283.655745151998" displmag="0" />
+      <node nid="46" displx="0" disply="0" rotz="0" stressxx="65.0374325280663" stressyy="53.9726334045203" stressxy="30.9867730285129" tresca="755.258596846565" vonmises="702.173421827467" principal1="437.134331389576" principal2="-318.124265456989" displmag="0" />
+      <node nid="47" displx="0" disply="0" rotz="0" stressxx="-47.4027249078671" stressyy="-55.0923249012729" stressxy="-96.2943927730229" tresca="265.23304624443" vonmises="241.816500540907" principal1="81.3689982176452" principal2="-183.864048026785" displmag="0" />
+      <node nid="48" displx="0" disply="0" rotz="0" stressxx="10.4306784463058" stressyy="-14.5386451406432" stressxy="3.44545963860868" tresca="347.563178729042" vonmises="320.923185515479" principal1="171.727606017352" principal2="-175.83557271169" displmag="0" />
+      <node nid="49" displx="0" disply="0" rotz="0" stressxx="7.74246213655578" stressyy="7.27244336262969" stressxy="23.0607957334733" tresca="143.463981850113" vonmises="133.655175476771" principal1="79.239443674649" principal2="-64.2245381754635" displmag="0" />
+      <node nid="50" displx="0" disply="0" rotz="0" stressxx="-123.392747438724" stressyy="-121.890345800659" stressxy="-167.931940497291" tresca="337.394030887168" vonmises="316.898462883271" principal1="46.0554688238926" principal2="-291.338562063276" displmag="0" />
+      <node nid="51" displx="0.000807984810709001" disply="0.00958333338315226" rotz="0" stressxx="-9.16688310042412" stressyy="-28.6098168786834" stressxy="-11.6290274147586" tresca="250.639601544754" vonmises="234.226058033033" principal1="106.431450782823" principal2="-144.208150761931" displmag="0.00961733425575804" />
+      <node nid="52" displx="-0.000502542335419739" disply="0.0221929986375689" rotz="0" stressxx="-24.2579933779089" stressyy="-42.2060291146432" stressxy="-43.4101609127424" tresca="204.921853378694" vonmises="190.831782130711" principal1="69.2289154430707" principal2="-135.692937935623" displmag="0.0221986877388287" />
+      <node nid="53" displx="0.00426092207081111" disply="0.0338462488539912" rotz="0" stressxx="20.8375032362806" stressyy="-4.89528348591741" stressxy="11.7029829380812" tresca="65.0984074975756" vonmises="59.608614323726" principal1="40.5203136239694" principal2="-24.5780938736062" displmag="0.0341133993964223" />
+      <node nid="54" displx="-0.0066065808730711" disply="0.0391515940803665" rotz="0" stressxx="-0.476064713222982" stressyy="-29.3725375959678" stressxy="-12.3517979861123" tresca="158.503724668574" vonmises="147.155399323759" principal1="64.3275611796914" principal2="-94.1761634888822" displmag="0.0397050907298575" />
+      <node nid="55" displx="-0.0125040701819565" disply="0.0272387925535867" rotz="0" stressxx="-1.59318120932598" stressyy="30.8856853135855" stressxy="35.1757803774211" tresca="280.091187864406" vonmises="260.27272317012" principal1="154.691845984333" principal2="-125.399341880073" displmag="0.0299717131791398" />
+      <node nid="56" displx="-0.00875200297821909" disply="0.0154670017952446" rotz="0" stressxx="-5.58267058231631" stressyy="-0.81758058877368" stressxy="16.3855597457463" tresca="198.984242933347" vonmises="184.076928060359" principal1="96.2919958811283" principal2="-102.692247052218" displmag="0.0177714856065793" />
+      <node nid="57" displx="-0.00429724245423677" disply="0.0539187709805582" rotz="0" stressxx="48.4888832298302" stressyy="29.449567790822" stressxy="62.4312328719964" tresca="210.009682013863" vonmises="193.632151977238" principal1="143.974066517258" principal2="-66.0356154966055" displmag="0.0540897416962253" />
+      <node nid="58" displx="0.00529343055393161" disply="0.056719237484405" rotz="0" stressxx="66.7511322703992" stressyy="20.7378208203394" stressxy="81.502734566472" tresca="261.34781091558" vonmises="243.823647759097" principal1="174.418382003159" principal2="-86.9294289124208" displmag="0.0569657116855537" />
+      <node nid="59" displx="0.0101296147308445" disply="0.0655195039767421" rotz="0" stressxx="7.37328939176247" stressyy="-25.9102018477913" stressxy="-1.00256460457472" tresca="73.0687278708808" vonmises="68.3395059769444" principal1="27.265907707426" principal2="-45.8028201634548" displmag="0.0662979222597034" />
+      <node nid="60" displx="0.0109056181553052" disply="0.074409713348691" rotz="0" stressxx="-9.03116600590009" stressyy="-0.740137907865659" stressxy="12.1169363331774" tresca="154.633624506383" vonmises="142.566318243186" principal1="72.4311602963085" principal2="-82.2024642100743" displmag="0.0752046404684159" />
+      <node nid="61" displx="0.00538356372730552" disply="0.0838614420027074" rotz="0" stressxx="-6.19524007966594" stressyy="-1.39511538702489" stressxy="5.89598240885478" tresca="333.733984590916" vonmises="307.808510075479" principal1="163.071814562112" principal2="-170.662170028803" displmag="0.0840340657898892" />
+      <node nid="62" displx="-0.00359074641424419" disply="0.0902365033909062" rotz="0" stressxx="63.1516006452425" stressyy="74.7842936908397" stressxy="78.9982768716119" tresca="483.575240082165" vonmises="448.257902410942" principal1="310.755567209124" principal2="-172.819672873042" displmag="0.0903079177261243" />
+      <node nid="63" displx="-0.00980868498268542" disply="0.094256415072215" rotz="0" stressxx="85.8642533251393" stressyy="68.1951606594352" stressxy="72.1012260370079" tresca="438.42439420767" vonmises="410.102351184688" principal1="296.150292499966" principal2="-142.090878515392" displmag="0.0947654055199219" />
+      <node nid="64" displx="-0.0191795169384406" disply="0.0959611769471898" rotz="0" stressxx="8.37432048829974" stressyy="-20.0326266107688" stressxy="15.4371781041707" tresca="182.360267028386" vonmises="172.639144253267" principal1="85.3509804529584" principal2="-97.0092865754275" displmag="0.097859089261457" />
+      <node nid="65" displx="-0.0231295395620764" disply="0.0844593495026289" rotz="0" stressxx="-6.13125474739633" stressyy="-43.6585555420094" stressxy="-23.6337343477733" tresca="142.705787938004" vonmises="135.344662423698" principal1="46.4579888242991" principal2="-96.2477991137049" displmag="0.0875691573486971" />
+      <node nid="66" displx="-0.0225511869214783" disply="0.0748371980944072" rotz="0" stressxx="-32.111371539109" stressyy="-44.1191356011489" stressxy="-53.4618555747498" tresca="111.567689199147" vonmises="103.905355967984" principal1="17.6685910294445" principal2="-93.8990981697023" displmag="0.0781611300467758" />
+      <node nid="67" displx="-0.0217546938305987" disply="0.0632459049984542" rotz="0" stressxx="-17.0139295948213" stressyy="-21.6232741052338" stressxy="-30.795664391303" tresca="139.765310359819" vonmises="129.167952245943" principal1="50.5640533298822" principal2="-89.2012570299373" displmag="0.0668828169467807" />
+      <node nid="68" displx="-0.0124247973657089" disply="0.0579594760277853" rotz="0" stressxx="18.0491303295184" stressyy="5.04902053646999" stressxy="20.8611176317112" tresca="46.0570124125061" vonmises="41.7163520007389" principal1="34.5775816392473" principal2="-11.4794307732589" displmag="0.0592762722427309" />
+      <node nid="69" displx="0.00541806830450747" disply="-0.00855347056813698" rotz="0" stressxx="60.5001962648376" stressyy="201.628370675293" stressxy="74.8710944819542" tresca="1311.82983380358" vonmises="1212.82334816191" principal1="786.979200371855" principal2="-524.850633431725" displmag="0.0101250838471735" />
+      <node nid="70" displx="-0.0103571505345006" disply="0.00536484083544505" rotz="0" stressxx="77.5551335772111" stressyy="146.445764983378" stressxy="49.8182863091604" tresca="3746.11453315879" vonmises="3482.87996549311" principal1="1985.05771585969" principal2="-1761.0568172991" displmag="0.0116641366754666" />
+      <node nid="71" displx="0.00543456271305178" disply="-0.00278492794233662" rotz="0" stressxx="-201.620432834983" stressyy="-421.326366991816" stressxy="-334.940659221155" tresca="1816.6075084236" vonmises="1690.75436368787" principal1="596.830354298403" principal2="-1219.7771541252" displmag="0.00610657805371388" />
+      <node nid="72" displx="0.0107621716258703" disply="-0.00205749859437919" rotz="0" stressxx="-37.8507698774884" stressyy="61.866679627144" stressxy="58.4548851361604" tresca="781.840015127135" vonmises="724.156465315503" principal1="402.927962438395" principal2="-378.91205268874" displmag="0.0109570816630415" />
+      <node nid="73" displx="0.0160811861867235" disply="-0.00665023256854421" rotz="0" stressxx="-79.3400615965915" stressyy="-62.4341074668733" stressxy="-57.854526973755" tresca="1282.27647979237" vonmises="1194.42674281641" principal1="570.251155364453" principal2="-712.025324427918" displmag="0.0174020154691286" />
+      <node nid="74" displx="0.00666197700090758" disply="-0.00282217893145649" rotz="0" stressxx="112.515874695456" stressyy="116.434250030888" stressxy="157.196667984515" tresca="850.637765430916" vonmises="786.403393310996" principal1="539.79394507863" principal2="-310.843820352285" displmag="0.00723509719919356" />
+      <node nid="75" displx="0.00757964668381779" disply="-0.00881249855320541" rotz="0" stressxx="67.0443405388063" stressyy="0.0954987872240508" stressxy="30.9230309200034" tresca="886.84673497199" vonmises="824.070862928074" principal1="475.689060880483" principal2="-408.549221554452" displmag="0.0116237332471869" />
+      <node nid="76" displx="0.00425294565275429" disply="-0.00590688163934196" rotz="0" stressxx="52.3166449846425" stressyy="-10.7944713650828" stressxy="26.1844932716324" tresca="767.456862633176" vonmises="713.030241810709" principal1="404.489518126368" principal2="-362.967344506808" displmag="0.00727865354488568" />
+      <node nid="77" displx="0.000727183285146294" disply="-0.00368741677239324" rotz="0" stressxx="-31.530210635641" stressyy="-33.1055012245926" stressxy="-49.6036822810679" tresca="551.821484785643" vonmises="514.116888473567" principal1="243.592886462705" principal2="-308.228598322938" displmag="0.00375843557660938" />
+      <node nid="78" displx="-4.62292869102433E-05" disply="-2.19354696269212E-05" rotz="0" stressxx="50.3589019333134" stressyy="61.9885449287993" stressxy="38.8324760306266" tresca="917.196097651287" vonmises="847.452213976162" principal1="514.7717722567" principal2="-402.424325394587" displmag="5.11694420136E-05" />
+      <node nid="79" displx="0.00202128707155028" disply="0.0031299176072969" rotz="0" stressxx="15.8495692023206" stressyy="-18.7609008130514" stressxy="-23.7507169311408" tresca="851.854209909739" vonmises="786.988171893341" principal1="424.471439149504" principal2="-427.382770760235" displmag="0.0037258536812499" />
+      <node nid="80" displx="0.0012271169488831" disply="-0.00133373264833557" rotz="0" stressxx="32.6887579788503" stressyy="87.844930656253" stressxy="86.9407452286838" tresca="359.108104255528" vonmises="333.89094639251" principal1="239.820896445315" principal2="-119.287207810212" displmag="0.00181236276265884" />
+      <node nid="81" displx="0.00730617339881754" disply="0.0878807360435626" rotz="0" stressxx="-2.82338566756431" stressyy="-19.7369476086036" stressxy="-18.2067718871165" tresca="378.594857582931" vonmises="352.219278538522" principal1="178.017262153381" principal2="-200.577595429549" displmag="0.0881839210814075" />
+      <node nid="82" displx="0.0027967284203422" disply="0.094940890923736" rotz="0" stressxx="-65.6434480673346" stressyy="38.222794541608" stressxy="26.7274570797204" tresca="806.392626645515" vonmises="753.808112149933" principal1="389.485986559894" principal2="-416.906640085621" displmag="0.0949820744101216" />
+      <node nid="83" displx="-0.00459939467413799" disply="0.0989173437568503" rotz="0" stressxx="-96.887465203951" stressyy="-138.889602697225" stressxy="-118.627371391409" tresca="1682.33430387672" vonmises="1570.98245822843" principal1="723.27861798777" principal2="-959.055685888946" displmag="0.0990242158629867" />
+      <node nid="84" displx="-0.00398980361772584" disply="0.0993740296550654" rotz="0" stressxx="18.1740549122223" stressyy="93.1360925377939" stressxy="77.4877876830549" tresca="1204.43177817959" vonmises="1115.54538988262" principal1="657.870962814805" principal2="-546.560815364789" displmag="0.0994540914331524" />
+      <node nid="85" displx="-0.008132586532303" disply="0.102310025164207" rotz="0" stressxx="161.888845062423" stressyy="182.971069761162" stressxy="150.873407298603" tresca="913.026752240936" vonmises="852.581462056189" principal1="628.561713258704" principal2="-283.701798435119" displmag="0.102632744349969" />
+      <node nid="86" displx="-0.0272536314414055" disply="0.103177304938041" rotz="0" stressxx="-65.9081164178613" stressyy="-66.1994523680069" stressxy="-107.137264191749" tresca="804.097808830626" vonmises="743.342047247434" principal1="334.898209416436" principal2="-467.005778202304" displmag="0.106716056341215" />
+      <node nid="87" displx="0.00716708355853897" disply="-0.000849656540746255" rotz="0" stressxx="-18.8248821870651" stressyy="-15.3995522123445" stressxy="5.58636365023155" tresca="852.512415852467" vonmises="787.655935847011" principal1="409.143990726529" principal2="-443.368425125938" displmag="0.00721727115829193" />
+      <node nid="88" displx="0.00987964308436761" disply="0.0812005646676957" rotz="0" stressxx="-22.751017383951" stressyy="5.47189473810268" stressxy="4.53417705086373" tresca="247.979737206315" vonmises="227.989670488206" principal1="115.350307280233" principal2="-132.629429926081" displmag="0.0817993829428262" />
+      <node nid="89" displx="0.00679182768628489" disply="0.00536525662118545" rotz="0" stressxx="-14.341235599114" stressyy="-42.8174635549173" stressxy="-32.6846338515667" tresca="312.115565221872" vonmises="289.924753254565" principal1="127.478433033921" principal2="-184.637132187952" displmag="0.00865533950410729" />
+      <node nid="90" displx="-0.0034509287322588" disply="0.00178580975503722" rotz="0" stressxx="-4.97997840797897" stressyy="-1.25345462660385" stressxy="11.6722228779572" tresca="105.756033969085" vonmises="98.0201503910716" principal1="49.7613004672509" principal2="-55.9947335018337" displmag="0.00388561778824364" />
+      <node nid="91" displx="0.0057499352164464" disply="0.0500784307185058" rotz="0" stressxx="21.9934603414773" stressyy="-8.74995173689832" stressxy="16.5631686175686" tresca="132.729328585828" vonmises="123.213934674104" principal1="72.9864185952036" principal2="-59.7429099906246" displmag="0.0504074496302037" />
+      <node nid="92" displx="0.0062316791032749" disply="-0.00163236830219675" rotz="0" stressxx="0.357397536199459" stressyy="13.4566750495094" stressxy="17.5679249576936" tresca="500.680792409799" vonmises="463.28050218565" principal1="257.247432497754" principal2="-243.433359912045" displmag="0.00644192911480791" />
+      <node nid="93" displx="0.00483306122128848" disply="-0.00119907682140109" rotz="0" stressxx="-23.2645349964677" stressyy="27.7093119919453" stressxy="-12.5788577452805" tresca="919.821971114842" vonmises="852.035276438735" principal1="462.13337405516" principal2="-457.688597059682" displmag="0.00497958492169215" />
+      <node nid="94" displx="-0.0104773083215565" disply="0.0070628594608192" rotz="0" stressxx="-0.966869025671798" stressyy="43.25715632102" stressxy="22.4143142772395" tresca="1093.00068084574" vonmises="1022.37936496585" principal1="567.645484070544" principal2="-525.355196775196" displmag="0.0126355836204047" />
+      <node nid="95" displx="0.00021574284773482" disply="0.0951268767082861" rotz="0" stressxx="54.848272215372" stressyy="66.6371868761823" stressxy="82.0203496336758" tresca="795.521052871885" vonmises="738.108009062301" principal1="458.50325598172" principal2="-337.017796890166" displmag="0.0951271213547946" />
+      <node nid="96" displx="-0.0220880513861805" disply="0.101635476789762" rotz="0" stressxx="107.221881808935" stressyy="82.3051069106969" stressxy="118.718571894037" tresca="599.447154647656" vonmises="562.289358206297" principal1="394.410728686848" principal2="-204.883739967215" displmag="0.10400794275593" />
+      <node nid="97" displx="0.00442503185431227" disply="0.0920082401636032" rotz="0" stressxx="-77.4205893279136" stressyy="-119.133867308714" stressxy="-140.368115885793" tresca="690.481873315705" vonmises="643.922415567392" principal1="246.963708339539" principal2="-443.518164976167" displmag="0.0921145871451149" />
+      <node nid="98" displx="-0.00450014808049838" disply="0.0967093953968788" rotz="0" stressxx="19.3423636701895" stressyy="45.829991332523" stressxy="-4.7244958999577" tresca="388.851105186916" vonmises="361.057805090112" principal1="226.946293240417" principal2="-161.773938237705" displmag="0.0968140407728975" />
+      <node nid="99" displx="-0.0139078408057195" disply="0.101010664283225" rotz="0" stressxx="190.155730067084" stressyy="297.500770857625" stressxy="292.212497183041" tresca="810.614469278533" vonmises="758.193816311859" principal1="649.135485101621" principal2="-161.478984176912" displmag="0.101963632412815" />
+      <node nid="100" displx="-0.0184153433074473" disply="0.0458050423514336" rotz="0" stressxx="11.4113984369117" stressyy="10.983904528705" stressxy="23.1981388004057" tresca="174.921374003042" vonmises="161.657857897225" principal1="98.6583384843295" principal2="-76.2630355187128" displmag="0.0493682769999903" />
+      <node nid="101" displx="0.00665300985855641" disply="0.0903723320612805" rotz="0" stressxx="-13.3100188844842" stressyy="1.21345063879762" stressxy="-9.57720638041269" tresca="584.52546341249" vonmises="544.343003763128" principal1="286.214447583402" principal2="-298.311015829088" displmag="0.0906168910434053" />
+      <node nid="102" displx="0.000775458565910758" disply="0.0989131662568233" rotz="0" stressxx="-107.49016479296" stressyy="-139.539592722913" stressxy="-134.029143603434" tresca="821.811002805585" vonmises="768.362858296884" principal1="287.390622644856" principal2="-534.420380160729" displmag="0.0989162059267207" />
+      <node nid="103" displx="-0.00506521521241858" disply="0.0989903924137094" rotz="0" stressxx="91.8825709833095" stressyy="4.86582137463378" stressxy="60.6021109482901" tresca="1039.883160305" vonmises="963.401367949018" principal1="568.315776331473" principal2="-471.56738397353" displmag="0.0991198980798926" />
+      <node nid="104" displx="-0.0228619607164086" disply="0.111422850823947" rotz="0" stressxx="63.395842707276" stressyy="130.127208255693" stressxy="16.9001948354242" tresca="1665.71432788305" vonmises="1543.74814616165" principal1="929.61868942301" principal2="-736.095638460041" displmag="0.113744102851682" />
+      <node nid="105" displx="-0.0242852889230383" disply="0.0899909484567529" rotz="0" stressxx="-45.5421522613816" stressyy="-72.5034788000426" stressxy="-66.0459660076197" tresca="229.139252739644" vonmises="213.889894462307" principal1="54.449900233167" principal2="-172.495531294591" displmag="0.0932102250947899" />
+      <node nid="106" displx="0.000191242147710848" disply="0.00346142972362221" rotz="0" stressxx="-183.642399352912" stressyy="-67.3611654081796" stressxy="-143.030660317747" tresca="719.131462562296" vonmises="670.990920646125" principal1="234.063948900602" principal2="-485.067513661694" displmag="0.00346670871153554" />
+      <node nid="107" displx="0.00183173054669506" disply="0.0935580487966578" rotz="0" stressxx="-141.744872622627" stressyy="-177.122295632812" stressxy="-250.946718036004" tresca="983.342810193476" vonmises="910.413671965154" principal1="332.237820969018" principal2="-651.104989224457" displmag="0.0935759783888659" />
+      <elem eid="1">
+        <localnode id="1" stressxx="33.1550069098536" stressyy="35.6182143637163" stressxy="52.2670504063308" tresca="104.563117893799" vonmises="96.8634255477277" principal1="86.6681695836843" principal2="-17.8949483101144" />
+        <localnode id="2" stressxx="33.1550069098536" stressyy="35.6182143637163" stressxy="52.2670504063308" tresca="104.563117893799" vonmises="96.8634255477277" principal1="86.6681695836843" principal2="-17.8949483101144" />
+        <localnode id="3" stressxx="33.1550069098536" stressyy="35.6182143637163" stressxy="52.2670504063308" tresca="104.563117893799" vonmises="96.8634255477277" principal1="86.6681695836843" principal2="-17.8949483101144" />
+      </elem>
+      <elem eid="2">
+        <localnode id="1" stressxx="667.23950488114" stressyy="712.604244350772" stressxy="833.566825384897" tresca="1667.75075149621" vonmises="1600.63631719099" principal1="1523.79725036406" principal2="-143.953501132148" />
+        <localnode id="2" stressxx="667.23950488114" stressyy="712.604244350772" stressxy="833.566825384897" tresca="1667.75075149621" vonmises="1600.63631719099" principal1="1523.79725036406" principal2="-143.953501132148" />
+        <localnode id="3" stressxx="667.23950488114" stressyy="712.604244350772" stressxy="833.566825384897" tresca="1667.75075149621" vonmises="1600.63631719099" principal1="1523.79725036406" principal2="-143.953501132148" />
+      </elem>
+      <elem eid="3">
+        <localnode id="1" stressxx="-305.294252596783" stressyy="99.9571276773756" stressxy="-151.707663927104" tresca="506.250473966186" vonmises="450.286564879281" principal1="150.456674523389" principal2="-355.793799442797" />
+        <localnode id="2" stressxx="-305.294252596783" stressyy="99.9571276773756" stressxy="-151.707663927104" tresca="506.250473966186" vonmises="450.286564879281" principal1="150.456674523389" principal2="-355.793799442797" />
+        <localnode id="3" stressxx="-305.294252596783" stressyy="99.9571276773756" stressxy="-151.707663927104" tresca="506.250473966186" vonmises="450.286564879281" principal1="150.456674523389" principal2="-355.793799442797" />
+      </elem>
+      <elem eid="4">
+        <localnode id="1" stressxx="2286.44354596438" stressyy="3060.14389016705" stressxy="3703.426893699" tresca="7447.15349986231" vonmises="6981.51636400955" principal1="6396.87046799687" principal2="-1050.28303186544" />
+        <localnode id="2" stressxx="2286.44354596438" stressyy="3060.14389016705" stressxy="3703.426893699" tresca="7447.15349986231" vonmises="6981.51636400955" principal1="6396.87046799687" principal2="-1050.28303186544" />
+        <localnode id="3" stressxx="2286.44354596438" stressyy="3060.14389016705" stressxy="3703.426893699" tresca="7447.15349986231" vonmises="6981.51636400955" principal1="6396.87046799687" principal2="-1050.28303186544" />
+      </elem>
+      <elem eid="5">
+        <localnode id="1" stressxx="-935.226735544147" stressyy="-675.336091417944" stressxy="-1622.70248738555" tresca="3255.79431125085" vonmises="2932.34131757851" principal1="822.615742144379" principal2="-2433.17856910647" />
+        <localnode id="2" stressxx="-935.226735544147" stressyy="-675.336091417944" stressxy="-1622.70248738555" tresca="3255.79431125085" vonmises="2932.34131757851" principal1="822.615742144379" principal2="-2433.17856910647" />
+        <localnode id="3" stressxx="-935.226735544147" stressyy="-675.336091417944" stressxy="-1622.70248738555" tresca="3255.79431125085" vonmises="2932.34131757851" principal1="822.615742144379" principal2="-2433.17856910647" />
+      </elem>
+      <elem eid="6">
+        <localnode id="1" stressxx="-1024.16876243196" stressyy="-1881.04674622341" stressxy="-2027.78352313517" tresca="4145.10119851138" vonmises="3872.52724294592" principal1="619.942844928008" principal2="-3525.15835358338" />
+        <localnode id="2" stressxx="-1024.16876243196" stressyy="-1881.04674622341" stressxy="-2027.78352313517" tresca="4145.10119851138" vonmises="3872.52724294592" principal1="619.942844928008" principal2="-3525.15835358338" />
+        <localnode id="3" stressxx="-1024.16876243196" stressyy="-1881.04674622341" stressxy="-2027.78352313517" tresca="4145.10119851138" vonmises="3872.52724294592" principal1="619.942844928008" principal2="-3525.15835358338" />
+      </elem>
+      <elem eid="7">
+        <localnode id="1" stressxx="-428.698831943811" stressyy="-1494.79337492056" stressxy="-1009.73501994147" tresca="2283.59734115925" vonmises="2199.10622296404" principal1="180.052567147437" principal2="-2103.54477401181" />
+        <localnode id="2" stressxx="-428.698831943811" stressyy="-1494.79337492056" stressxy="-1009.73501994147" tresca="2283.59734115925" vonmises="2199.10622296404" principal1="180.052567147437" principal2="-2103.54477401181" />
+        <localnode id="3" stressxx="-428.698831943811" stressyy="-1494.79337492056" stressxy="-1009.73501994147" tresca="2283.59734115925" vonmises="2199.10622296404" principal1="180.052567147437" principal2="-2103.54477401181" />
+      </elem>
+      <elem eid="8">
+        <localnode id="1" stressxx="920.633048820712" stressyy="552.258227893727" stressxy="1382.68808478304" tresca="2789.80382247516" vonmises="2525.78823423068" principal1="2131.3475495948" principal2="-658.45627288036" />
+        <localnode id="2" stressxx="920.633048820712" stressyy="552.258227893727" stressxy="1382.68808478304" tresca="2789.80382247516" vonmises="2525.78823423068" principal1="2131.3475495948" principal2="-658.45627288036" />
+        <localnode id="3" stressxx="920.633048820712" stressyy="552.258227893727" stressxy="1382.68808478304" tresca="2789.80382247516" vonmises="2525.78823423068" principal1="2131.3475495948" principal2="-658.45627288036" />
+      </elem>
+      <elem eid="9">
+        <localnode id="1" stressxx="-121.395416594301" stressyy="-53.3146962578845" stressxy="-124.917987080664" tresca="258.945937343425" vonmises="240.667103554276" principal1="42.1179122456195" principal2="-216.828025097805" />
+        <localnode id="2" stressxx="-121.395416594301" stressyy="-53.3146962578845" stressxy="-124.917987080664" tresca="258.945937343425" vonmises="240.667103554276" principal1="42.1179122456195" principal2="-216.828025097805" />
+        <localnode id="3" stressxx="-121.395416594301" stressyy="-53.3146962578845" stressxy="-124.917987080664" tresca="258.945937343425" vonmises="240.667103554276" principal1="42.1179122456195" principal2="-216.828025097805" />
+      </elem>
+      <elem eid="10">
+        <localnode id="1" stressxx="-147.598275964602" stressyy="-102.435276605639" stressxy="-181.686704198111" tresca="366.169264740482" vonmises="340.86528450865" principal1="58.0678560851208" principal2="-308.101408655361" />
+        <localnode id="2" stressxx="-147.598275964602" stressyy="-102.435276605639" stressxy="-181.686704198111" tresca="366.169264740482" vonmises="340.86528450865" principal1="58.0678560851208" principal2="-308.101408655361" />
+        <localnode id="3" stressxx="-147.598275964602" stressyy="-102.435276605639" stressxy="-181.686704198111" tresca="366.169264740482" vonmises="340.86528450865" principal1="58.0678560851208" principal2="-308.101408655361" />
+      </elem>
+      <elem eid="11">
+        <localnode id="1" stressxx="-145.300242024383" stressyy="-557.270519144003" stressxy="-348.844326823561" tresca="810.24006729978" vonmises="784.708954712284" principal1="53.8346530656972" principal2="-756.405414234083" />
+        <localnode id="2" stressxx="-145.300242024383" stressyy="-557.270519144003" stressxy="-348.844326823561" tresca="810.24006729978" vonmises="784.708954712284" principal1="53.8346530656972" principal2="-756.405414234083" />
+        <localnode id="3" stressxx="-145.300242024383" stressyy="-557.270519144003" stressxy="-348.844326823561" tresca="810.24006729978" vonmises="784.708954712284" principal1="53.8346530656972" principal2="-756.405414234083" />
+      </elem>
+      <elem eid="12">
+        <localnode id="1" stressxx="338.335011544075" stressyy="361.224724665493" stressxy="625.10439502342" tresca="1250.41831307653" vonmises="1137.98305101143" principal1="974.989024643051" principal2="-275.429288433483" />
+        <localnode id="2" stressxx="338.335011544075" stressyy="361.224724665493" stressxy="625.10439502342" tresca="1250.41831307653" vonmises="1137.98305101143" principal1="974.989024643051" principal2="-275.429288433483" />
+        <localnode id="3" stressxx="338.335011544075" stressyy="361.224724665493" stressxy="625.10439502342" tresca="1250.41831307653" vonmises="1137.98305101143" principal1="974.989024643051" principal2="-275.429288433483" />
+      </elem>
+      <elem eid="13">
+        <localnode id="1" stressxx="223.80606535896" stressyy="529.749244511592" stressxy="426.325189838575" tresca="905.877419319858" vonmises="870.299847974094" principal1="829.716364595206" principal2="-76.1610547246528" />
+        <localnode id="2" stressxx="223.80606535896" stressyy="529.749244511592" stressxy="426.325189838575" tresca="905.877419319858" vonmises="870.299847974094" principal1="829.716364595206" principal2="-76.1610547246528" />
+        <localnode id="3" stressxx="223.80606535896" stressyy="529.749244511592" stressxy="426.325189838575" tresca="905.877419319858" vonmises="870.299847974094" principal1="829.716364595206" principal2="-76.1610547246528" />
+      </elem>
+      <elem eid="14">
+        <localnode id="1" stressxx="81.3834651245606" stressyy="-71.9775101682029" stressxy="47.2871119632688" tresca="180.177336460651" vonmises="156.109008156804" principal1="94.7916457085042" principal2="-85.3856907521464" />
+        <localnode id="2" stressxx="81.3834651245606" stressyy="-71.9775101682029" stressxy="47.2871119632688" tresca="180.177336460651" vonmises="156.109008156804" principal1="94.7916457085042" principal2="-85.3856907521464" />
+        <localnode id="3" stressxx="81.3834651245606" stressyy="-71.9775101682029" stressxy="47.2871119632688" tresca="180.177336460651" vonmises="156.109008156804" principal1="94.7916457085042" principal2="-85.3856907521464" />
+      </elem>
+      <elem eid="15">
+        <localnode id="1" stressxx="-355.70732455997" stressyy="-205.725785950988" stressxy="-519.640467105183" tresca="1050.04729519041" vonmises="951.709659505995" principal1="244.307092339724" principal2="-805.740202850682" />
+        <localnode id="2" stressxx="-355.70732455997" stressyy="-205.725785950988" stressxy="-519.640467105183" tresca="1050.04729519041" vonmises="951.709659505995" principal1="244.307092339724" principal2="-805.740202850682" />
+        <localnode id="3" stressxx="-355.70732455997" stressyy="-205.725785950988" stressxy="-519.640467105183" tresca="1050.04729519041" vonmises="951.709659505995" principal1="244.307092339724" principal2="-805.740202850682" />
+      </elem>
+      <elem eid="16">
+        <localnode id="1" stressxx="26.3220423996086" stressyy="141.973740853372" stressxy="-19.55488872356" tresca="135.127847613236" vonmises="135.127847613236" principal1="145.190684090473" principal2="23.1050991625075" />
+        <localnode id="2" stressxx="26.3220423996086" stressyy="141.973740853372" stressxy="-19.55488872356" tresca="135.127847613236" vonmises="135.127847613236" principal1="145.190684090473" principal2="23.1050991625075" />
+        <localnode id="3" stressxx="26.3220423996086" stressyy="141.973740853372" stressxy="-19.55488872356" tresca="135.127847613236" vonmises="135.127847613236" principal1="145.190684090473" principal2="23.1050991625075" />
+      </elem>
+      <elem eid="17">
+        <localnode id="1" stressxx="30.2726329849114" stressyy="-340.789157978154" stressxy="-186.800659841391" tresca="526.559397201715" vonmises="481.719552394902" principal1="108.021436104236" principal2="-418.537961097479" />
+        <localnode id="2" stressxx="30.2726329849114" stressyy="-340.789157978154" stressxy="-186.800659841391" tresca="526.559397201715" vonmises="481.719552394902" principal1="108.021436104236" principal2="-418.537961097479" />
+        <localnode id="3" stressxx="30.2726329849114" stressyy="-340.789157978154" stressxy="-186.800659841391" tresca="526.559397201715" vonmises="481.719552394902" principal1="108.021436104236" principal2="-418.537961097479" />
+      </elem>
+      <elem eid="18">
+        <localnode id="1" stressxx="658.159455811541" stressyy="797.071064190053" stressxy="1016.63117068514" tresca="2038.00200779509" vonmises="1909.06079117943" principal1="1746.61626389834" principal2="-291.385743896749" />
+        <localnode id="2" stressxx="658.159455811541" stressyy="797.071064190053" stressxy="1016.63117068514" tresca="2038.00200779509" vonmises="1909.06079117943" principal1="1746.61626389834" principal2="-291.385743896749" />
+        <localnode id="3" stressxx="658.159455811541" stressyy="797.071064190053" stressxy="1016.63117068514" tresca="2038.00200779509" vonmises="1909.06079117943" principal1="1746.61626389834" principal2="-291.385743896749" />
+      </elem>
+      <elem eid="19">
+        <localnode id="1" stressxx="-113.207118818465" stressyy="-300.575871401564" stressxy="-246.819871740273" tresca="528.003073654014" vonmises="501.890949400287" principal1="57.1100417169923" principal2="-470.893031937021" />
+        <localnode id="2" stressxx="-113.207118818465" stressyy="-300.575871401564" stressxy="-246.819871740273" tresca="528.003073654014" vonmises="501.890949400287" principal1="57.1100417169923" principal2="-470.893031937021" />
+        <localnode id="3" stressxx="-113.207118818465" stressyy="-300.575871401564" stressxy="-246.819871740273" tresca="528.003073654014" vonmises="501.890949400287" principal1="57.1100417169923" principal2="-470.893031937021" />
+      </elem>
+      <elem eid="20">
+        <localnode id="1" stressxx="-46.5961258657876" stressyy="-57.5681798601432" stressxy="-82.1931321423822" tresca="164.752025342196" vonmises="151.888027960099" principal1="30.2938598081325" principal2="-134.458165534063" />
+        <localnode id="2" stressxx="-46.5961258657876" stressyy="-57.5681798601432" stressxy="-82.1931321423822" tresca="164.752025342196" vonmises="151.888027960099" principal1="30.2938598081325" principal2="-134.458165534063" />
+        <localnode id="3" stressxx="-46.5961258657876" stressyy="-57.5681798601432" stressxy="-82.1931321423822" tresca="164.752025342196" vonmises="151.888027960099" principal1="30.2938598081325" principal2="-134.458165534063" />
+      </elem>
+      <elem eid="21">
+        <localnode id="1" stressxx="-263.03023901299" stressyy="-129.35673159808" stressxy="-286.874731827284" tresca="589.115484118782" vonmises="546.611995749923" principal1="98.3642567538561" principal2="-490.751227364926" />
+        <localnode id="2" stressxx="-263.03023901299" stressyy="-129.35673159808" stressxy="-286.874731827284" tresca="589.115484118782" vonmises="546.611995749923" principal1="98.3642567538561" principal2="-490.751227364926" />
+        <localnode id="3" stressxx="-263.03023901299" stressyy="-129.35673159808" stressxy="-286.874731827284" tresca="589.115484118782" vonmises="546.611995749923" principal1="98.3642567538561" principal2="-490.751227364926" />
+      </elem>
+      <elem eid="22">
+        <localnode id="1" stressxx="-58.1684268088295" stressyy="-88.3055672090459" stressxy="-178.290885603358" tresca="357.853051947893" vonmises="318.445855401202" principal1="105.689528965009" principal2="-252.163522982884" />
+        <localnode id="2" stressxx="-58.1684268088295" stressyy="-88.3055672090459" stressxy="-178.290885603358" tresca="357.853051947893" vonmises="318.445855401202" principal1="105.689528965009" principal2="-252.163522982884" />
+        <localnode id="3" stressxx="-58.1684268088295" stressyy="-88.3055672090459" stressxy="-178.290885603358" tresca="357.853051947893" vonmises="318.445855401202" principal1="105.689528965009" principal2="-252.163522982884" />
+      </elem>
+      <elem eid="23">
+        <localnode id="1" stressxx="332.606721558136" stressyy="393.486638951704" stressxy="513.425511886497" tresca="1028.65416412198" vonmises="961.977096436417" principal1="877.373762315911" principal2="-151.280401806071" />
+        <localnode id="2" stressxx="332.606721558136" stressyy="393.486638951704" stressxy="513.425511886497" tresca="1028.65416412198" vonmises="961.977096436417" principal1="877.373762315911" principal2="-151.280401806071" />
+        <localnode id="3" stressxx="332.606721558136" stressyy="393.486638951704" stressxy="513.425511886497" tresca="1028.65416412198" vonmises="961.977096436417" principal1="877.373762315911" principal2="-151.280401806071" />
+      </elem>
+      <elem eid="24">
+        <localnode id="1" stressxx="157.186648858498" stressyy="-158.887068398088" stressxy="31.7684584563147" tresca="322.39654860305" vonmises="279.204895677031" principal1="160.34806453173" principal2="-162.04848407132" />
+        <localnode id="2" stressxx="157.186648858498" stressyy="-158.887068398088" stressxy="31.7684584563147" tresca="322.39654860305" vonmises="279.204895677031" principal1="160.34806453173" principal2="-162.04848407132" />
+        <localnode id="3" stressxx="157.186648858498" stressyy="-158.887068398088" stressxy="31.7684584563147" tresca="322.39654860305" vonmises="279.204895677031" principal1="160.34806453173" principal2="-162.04848407132" />
+      </elem>
+      <elem eid="25">
+        <localnode id="1" stressxx="255.922668405396" stressyy="308.842545589423" stressxy="374.230770839861" tresca="750.33005589191" vonmises="708.509937344369" principal1="657.547634943365" principal2="-92.7824209485457" />
+        <localnode id="2" stressxx="255.922668405396" stressyy="308.842545589423" stressxy="374.230770839861" tresca="750.33005589191" vonmises="708.509937344369" principal1="657.547634943365" principal2="-92.7824209485457" />
+        <localnode id="3" stressxx="255.922668405396" stressyy="308.842545589423" stressxy="374.230770839861" tresca="750.33005589191" vonmises="708.509937344369" principal1="657.547634943365" principal2="-92.7824209485457" />
+      </elem>
+      <elem eid="26">
+        <localnode id="1" stressxx="-269.066811365619" stressyy="-469.439850861321" stressxy="-539.484366034353" tresca="1097.41645683792" vonmises="1019.60295328251" principal1="179.454897305491" principal2="-917.961559532431" />
+        <localnode id="2" stressxx="-269.066811365619" stressyy="-469.439850861321" stressxy="-539.484366034353" tresca="1097.41645683792" vonmises="1019.60295328251" principal1="179.454897305491" principal2="-917.961559532431" />
+        <localnode id="3" stressxx="-269.066811365619" stressyy="-469.439850861321" stressxy="-539.484366034353" tresca="1097.41645683792" vonmises="1019.60295328251" principal1="179.454897305491" principal2="-917.961559532431" />
+      </elem>
+      <elem eid="27">
+        <localnode id="1" stressxx="108.297467863799" stressyy="193.211228830673" stressxy="213.277508899115" tresca="434.924740628062" vonmises="405.704967992001" principal1="368.216718661267" principal2="-66.7080219667953" />
+        <localnode id="2" stressxx="108.297467863799" stressyy="193.211228830673" stressxy="213.277508899115" tresca="434.924740628062" vonmises="405.704967992001" principal1="368.216718661267" principal2="-66.7080219667953" />
+        <localnode id="3" stressxx="108.297467863799" stressyy="193.211228830673" stressxy="213.277508899115" tresca="434.924740628062" vonmises="405.704967992001" principal1="368.216718661267" principal2="-66.7080219667953" />
+      </elem>
+      <elem eid="28">
+        <localnode id="1" stressxx="79.6424156775256" stressyy="38.1436790934523" stressxy="69.3879283277253" tresca="144.847794351617" vonmises="138.578691279525" principal1="131.316944561298" principal2="-13.5308497903198" />
+        <localnode id="2" stressxx="79.6424156775256" stressyy="38.1436790934523" stressxy="69.3879283277253" tresca="144.847794351617" vonmises="138.578691279525" principal1="131.316944561298" principal2="-13.5308497903198" />
+        <localnode id="3" stressxx="79.6424156775256" stressyy="38.1436790934523" stressxy="69.3879283277253" tresca="144.847794351617" vonmises="138.578691279525" principal1="131.316944561298" principal2="-13.5308497903198" />
+      </elem>
+      <elem eid="29">
+        <localnode id="1" stressxx="-454.002624549566" stressyy="-244.589168507025" stressxy="-458.334765864498" tresca="940.285608723189" vonmises="886.064553410449" principal1="120.846907833299" principal2="-819.43870088989" />
+        <localnode id="2" stressxx="-454.002624549566" stressyy="-244.589168507025" stressxy="-458.334765864498" tresca="940.285608723189" vonmises="886.064553410449" principal1="120.846907833299" principal2="-819.43870088989" />
+        <localnode id="3" stressxx="-454.002624549566" stressyy="-244.589168507025" stressxy="-458.334765864498" tresca="940.285608723189" vonmises="886.064553410449" principal1="120.846907833299" principal2="-819.43870088989" />
+      </elem>
+      <elem eid="30">
+        <localnode id="1" stressxx="-277.636501050908" stressyy="19.5064135340033" stressxy="-134.593111256635" tresca="400.942806493619" vonmises="370.437762761312" principal1="71.4063594883575" principal2="-329.536447005262" />
+        <localnode id="2" stressxx="-277.636501050908" stressyy="19.5064135340033" stressxy="-134.593111256635" tresca="400.942806493619" vonmises="370.437762761312" principal1="71.4063594883575" principal2="-329.536447005262" />
+        <localnode id="3" stressxx="-277.636501050908" stressyy="19.5064135340033" stressxy="-134.593111256635" tresca="400.942806493619" vonmises="370.437762761312" principal1="71.4063594883575" principal2="-329.536447005262" />
+      </elem>
+      <elem eid="31">
+        <localnode id="1" stressxx="-365.324945649576" stressyy="-973.716033728471" stressxy="-786.482836889875" tresca="1686.52326605452" vonmises="1606.71348762648" principal1="173.741143338236" principal2="-1512.78212271628" />
+        <localnode id="2" stressxx="-365.324945649576" stressyy="-973.716033728471" stressxy="-786.482836889875" tresca="1686.52326605452" vonmises="1606.71348762648" principal1="173.741143338236" principal2="-1512.78212271628" />
+        <localnode id="3" stressxx="-365.324945649576" stressyy="-973.716033728471" stressxy="-786.482836889875" tresca="1686.52326605452" vonmises="1606.71348762648" principal1="173.741143338236" principal2="-1512.78212271628" />
+      </elem>
+      <elem eid="32">
+        <localnode id="1" stressxx="-412.388901370942" stressyy="-596.81190880324" stressxy="-684.818221299304" tresca="1381.99704434002" vonmises="1298.86813870287" principal1="186.398117082918" principal2="-1195.5989272571" />
+        <localnode id="2" stressxx="-412.388901370942" stressyy="-596.81190880324" stressxy="-684.818221299304" tresca="1381.99704434002" vonmises="1298.86813870287" principal1="186.398117082918" principal2="-1195.5989272571" />
+        <localnode id="3" stressxx="-412.388901370942" stressyy="-596.81190880324" stressxy="-684.818221299304" tresca="1381.99704434002" vonmises="1298.86813870287" principal1="186.398117082918" principal2="-1195.5989272571" />
+      </elem>
+      <elem eid="33">
+        <localnode id="1" stressxx="293.966459540713" stressyy="300.925920241383" stressxy="288.372047455017" tresca="581.365525905029" vonmises="581.365525905029" principal1="585.839231202224" principal2="9.0531485798719" />
+        <localnode id="2" stressxx="293.966459540713" stressyy="300.925920241383" stressxy="288.372047455017" tresca="581.365525905029" vonmises="581.365525905029" principal1="585.839231202224" principal2="9.0531485798719" />
+        <localnode id="3" stressxx="293.966459540713" stressyy="300.925920241383" stressxy="288.372047455017" tresca="581.365525905029" vonmises="581.365525905029" principal1="585.839231202224" principal2="9.0531485798719" />
+      </elem>
+      <elem eid="34">
+        <localnode id="1" stressxx="50.0220509936027" stressyy="11.5745134646874" stressxy="65.6999292469366" tresca="136.909225234267" vonmises="122.501576128438" principal1="99.2528948462786" principal2="-37.6563303879885" />
+        <localnode id="2" stressxx="50.0220509936027" stressyy="11.5745134646874" stressxy="65.6999292469366" tresca="136.909225234267" vonmises="122.501576128438" principal1="99.2528948462786" principal2="-37.6563303879885" />
+        <localnode id="3" stressxx="50.0220509936027" stressyy="11.5745134646874" stressxy="65.6999292469366" tresca="136.909225234267" vonmises="122.501576128438" principal1="99.2528948462786" principal2="-37.6563303879885" />
+      </elem>
+      <elem eid="35">
+        <localnode id="1" stressxx="-10.4849511961823" stressyy="69.5500687328174" stressxy="45.3513701265519" tresca="120.965249160482" vonmises="108.842159367348" principal1="90.0151833485584" principal2="-30.9500658119232" />
+        <localnode id="2" stressxx="-10.4849511961823" stressyy="69.5500687328174" stressxy="45.3513701265519" tresca="120.965249160482" vonmises="108.842159367348" principal1="90.0151833485584" principal2="-30.9500658119232" />
+        <localnode id="3" stressxx="-10.4849511961823" stressyy="69.5500687328174" stressxy="45.3513701265519" tresca="120.965249160482" vonmises="108.842159367348" principal1="90.0151833485584" principal2="-30.9500658119232" />
+      </elem>
+      <elem eid="36">
+        <localnode id="1" stressxx="-7.55718634062544" stressyy="-16.0700040897274" stressxy="-12.4966035648063" tresca="26.4031905013985" vonmises="25.7372761456587" principal1="1.38800003552285" principal2="-25.0151904658757" />
+        <localnode id="2" stressxx="-7.55718634062544" stressyy="-16.0700040897274" stressxy="-12.4966035648063" tresca="26.4031905013985" vonmises="25.7372761456587" principal1="1.38800003552285" principal2="-25.0151904658757" />
+        <localnode id="3" stressxx="-7.55718634062544" stressyy="-16.0700040897274" stressxy="-12.4966035648063" tresca="26.4031905013985" vonmises="25.7372761456587" principal1="1.38800003552285" principal2="-25.0151904658757" />
+      </elem>
+      <elem eid="37">
+        <localnode id="1" stressxx="-7.53624224933887" stressyy="-35.6232710062986" stressxy="-34.7100508205215" tresca="74.8867925354467" vonmises="68.3499061323508" principal1="15.8636396399046" principal2="-59.0231528955421" />
+        <localnode id="2" stressxx="-7.53624224933887" stressyy="-35.6232710062986" stressxy="-34.7100508205215" tresca="74.8867925354467" vonmises="68.3499061323508" principal1="15.8636396399046" principal2="-59.0231528955421" />
+        <localnode id="3" stressxx="-7.53624224933887" stressyy="-35.6232710062986" stressxy="-34.7100508205215" tresca="74.8867925354467" vonmises="68.3499061323508" principal1="15.8636396399046" principal2="-59.0231528955421" />
+      </elem>
+      <elem eid="38">
+        <localnode id="1" stressxx="-29.9032760837511" stressyy="-59.0440435551252" stressxy="-80.0115496119571" tresca="162.654777409234" vonmises="147.717090677655" principal1="36.8537288851787" principal2="-125.801048524055" />
+        <localnode id="2" stressxx="-29.9032760837511" stressyy="-59.0440435551252" stressxy="-80.0115496119571" tresca="162.654777409234" vonmises="147.717090677655" principal1="36.8537288851787" principal2="-125.801048524055" />
+        <localnode id="3" stressxx="-29.9032760837511" stressyy="-59.0440435551252" stressxy="-80.0115496119571" tresca="162.654777409234" vonmises="147.717090677655" principal1="36.8537288851787" principal2="-125.801048524055" />
+      </elem>
+      <elem eid="39">
+        <localnode id="1" stressxx="-29.3485357546271" stressyy="-38.9364784093201" stressxy="-62.4757871354424" tresca="125.318891461432" vonmises="113.773148008149" principal1="28.5169386487423" principal2="-96.8019528126895" />
+        <localnode id="2" stressxx="-29.3485357546271" stressyy="-38.9364784093201" stressxy="-62.4757871354424" tresca="125.318891461432" vonmises="113.773148008149" principal1="28.5169386487423" principal2="-96.8019528126895" />
+        <localnode id="3" stressxx="-29.3485357546271" stressyy="-38.9364784093201" stressxy="-62.4757871354424" tresca="125.318891461432" vonmises="113.773148008149" principal1="28.5169386487423" principal2="-96.8019528126895" />
+      </elem>
+      <elem eid="40">
+        <localnode id="1" stressxx="-100.147365582408" stressyy="-115.324085323763" stressxy="-132.800265698705" tresca="266.03378563764" vonmises="254.337311192092" principal1="25.2811673657346" principal2="-240.752618271906" />
+        <localnode id="2" stressxx="-100.147365582408" stressyy="-115.324085323763" stressxy="-132.800265698705" tresca="266.03378563764" vonmises="254.337311192092" principal1="25.2811673657346" principal2="-240.752618271906" />
+        <localnode id="3" stressxx="-100.147365582408" stressyy="-115.324085323763" stressxy="-132.800265698705" tresca="266.03378563764" vonmises="254.337311192092" principal1="25.2811673657346" principal2="-240.752618271906" />
+      </elem>
+      <elem eid="41">
+        <localnode id="1" stressxx="-98.5793859014205" stressyy="-58.6517012017342" stressxy="-109.844996697597" tresca="223.288855976867" vonmises="208.743475563917" principal1="33.0288844368564" principal2="-190.259971540011" />
+        <localnode id="2" stressxx="-98.5793859014205" stressyy="-58.6517012017342" stressxy="-109.844996697597" tresca="223.288855976867" vonmises="208.743475563917" principal1="33.0288844368564" principal2="-190.259971540011" />
+        <localnode id="3" stressxx="-98.5793859014205" stressyy="-58.6517012017342" stressxy="-109.844996697597" tresca="223.288855976867" vonmises="208.743475563917" principal1="33.0288844368564" principal2="-190.259971540011" />
+      </elem>
+      <elem eid="42">
+        <localnode id="1" stressxx="366.826965026455" stressyy="437.850616256953" stressxy="602.404023453396" tresca="1206.89965984148" vonmises="1119.96946125737" principal1="1005.78862056244" principal2="-201.111039279034" />
+        <localnode id="2" stressxx="366.826965026455" stressyy="437.850616256953" stressxy="602.404023453396" tresca="1206.89965984148" vonmises="1119.96946125737" principal1="1005.78862056244" principal2="-201.111039279034" />
+        <localnode id="3" stressxx="366.826965026455" stressyy="437.850616256953" stressxy="602.404023453396" tresca="1206.89965984148" vonmises="1119.96946125737" principal1="1005.78862056244" principal2="-201.111039279034" />
+      </elem>
+      <elem eid="43">
+        <localnode id="1" stressxx="-193.185753538096" stressyy="-180.611607599158" stressxy="-264.683659408414" tresca="529.516635600254" vonmises="495.198967417494" principal1="77.8596372314995" principal2="-451.656998368754" />
+        <localnode id="2" stressxx="-193.185753538096" stressyy="-180.611607599158" stressxy="-264.683659408414" tresca="529.516635600254" vonmises="495.198967417494" principal1="77.8596372314995" principal2="-451.656998368754" />
+        <localnode id="3" stressxx="-193.185753538096" stressyy="-180.611607599158" stressxy="-264.683659408414" tresca="529.516635600254" vonmises="495.198967417494" principal1="77.8596372314995" principal2="-451.656998368754" />
+      </elem>
+      <elem eid="44">
+        <localnode id="1" stressxx="95.2121125662001" stressyy="-84.2818873229045" stressxy="97.1531672213637" tresca="264.524190955683" vonmises="229.149848694116" principal1="137.72720809949" principal2="-126.796982856194" />
+        <localnode id="2" stressxx="95.2121125662001" stressyy="-84.2818873229045" stressxy="97.1531672213637" tresca="264.524190955683" vonmises="229.149848694116" principal1="137.72720809949" principal2="-126.796982856194" />
+        <localnode id="3" stressxx="95.2121125662001" stressyy="-84.2818873229045" stressxy="97.1531672213637" tresca="264.524190955683" vonmises="229.149848694116" principal1="137.72720809949" principal2="-126.796982856194" />
+      </elem>
+      <elem eid="45">
+        <localnode id="1" stressxx="242.111781446234" stressyy="261.057945854639" stressxy="372.101607308915" tresca="744.444344322195" vonmises="692.057064094418" principal1="623.807035811534" principal2="-120.637308510661" />
+        <localnode id="2" stressxx="242.111781446234" stressyy="261.057945854639" stressxy="372.101607308915" tresca="744.444344322195" vonmises="692.057064094418" principal1="623.807035811534" principal2="-120.637308510661" />
+        <localnode id="3" stressxx="242.111781446234" stressyy="261.057945854639" stressxy="372.101607308915" tresca="744.444344322195" vonmises="692.057064094418" principal1="623.807035811534" principal2="-120.637308510661" />
+      </elem>
+      <elem eid="46">
+        <localnode id="1" stressxx="163.23296740104" stressyy="153.31401042393" stressxy="156.370582657334" tresca="313.814537481852" vonmises="313.814537481852" principal1="314.722699672631" principal2="1.82427815233908" />
+        <localnode id="2" stressxx="163.23296740104" stressyy="153.31401042393" stressxy="156.370582657334" tresca="313.814537481852" vonmises="313.814537481852" principal1="314.722699672631" principal2="1.82427815233908" />
+        <localnode id="3" stressxx="163.23296740104" stressyy="153.31401042393" stressxy="156.370582657334" tresca="313.814537481852" vonmises="313.814537481852" principal1="314.722699672631" principal2="1.82427815233908" />
+      </elem>
+      <elem eid="47">
+        <localnode id="1" stressxx="118.123030256128" stressyy="312.398622650638" stressxy="309.998846923564" tresca="649.723130399399" vonmises="602.44695454238" principal1="540.122391653082" principal2="-109.600738746317" />
+        <localnode id="2" stressxx="118.123030256128" stressyy="312.398622650638" stressxy="309.998846923564" tresca="649.723130399399" vonmises="602.44695454238" principal1="540.122391653082" principal2="-109.600738746317" />
+        <localnode id="3" stressxx="118.123030256128" stressyy="312.398622650638" stressxy="309.998846923564" tresca="649.723130399399" vonmises="602.44695454238" principal1="540.122391653082" principal2="-109.600738746317" />
+      </elem>
+      <elem eid="48">
+        <localnode id="1" stressxx="-23.9858413802305" stressyy="-56.427603303486" stressxy="-50.7903229414694" tresca="106.635339051743" vonmises="100.721905127363" principal1="13.1109471840132" principal2="-93.5243918677298" />
+        <localnode id="2" stressxx="-23.9858413802305" stressyy="-56.427603303486" stressxy="-50.7903229414694" tresca="106.635339051743" vonmises="100.721905127363" principal1="13.1109471840132" principal2="-93.5243918677298" />
+        <localnode id="3" stressxx="-23.9858413802305" stressyy="-56.427603303486" stressxy="-50.7903229414694" tresca="106.635339051743" vonmises="100.721905127363" principal1="13.1109471840132" principal2="-93.5243918677298" />
+      </elem>
+      <elem eid="49">
+        <localnode id="1" stressxx="-143.104189077833" stressyy="-231.897285227465" stressxy="-355.540589013972" tresca="716.603555440137" vonmises="648.303183846008" principal1="170.801040567419" principal2="-545.802514872718" />
+        <localnode id="2" stressxx="-143.104189077833" stressyy="-231.897285227465" stressxy="-355.540589013972" tresca="716.603555440137" vonmises="648.303183846008" principal1="170.801040567419" principal2="-545.802514872718" />
+        <localnode id="3" stressxx="-143.104189077833" stressyy="-231.897285227465" stressxy="-355.540589013972" tresca="716.603555440137" vonmises="648.303183846008" principal1="170.801040567419" principal2="-545.802514872718" />
+      </elem>
+      <elem eid="50">
+        <localnode id="1" stressxx="3.97705492799275" stressyy="-97.6743454252806" stressxy="-36.0003317056912" tresca="124.567663241552" vonmises="117.612170312977" principal1="15.435186372132" principal2="-109.13247686942" />
+        <localnode id="2" stressxx="3.97705492799275" stressyy="-97.6743454252806" stressxy="-36.0003317056912" tresca="124.567663241552" vonmises="117.612170312977" principal1="15.435186372132" principal2="-109.13247686942" />
+        <localnode id="3" stressxx="3.97705492799275" stressyy="-97.6743454252806" stressxy="-36.0003317056912" tresca="124.567663241552" vonmises="117.612170312977" principal1="15.435186372132" principal2="-109.13247686942" />
+      </elem>
+      <elem eid="51">
+        <localnode id="1" stressxx="17.7150283340486" stressyy="-63.5110220752493" stressxy="26.0099611712271" tresca="96.4559152442647" vonmises="86.6148136861854" principal1="25.329960751532" principal2="-71.1259544927327" />
+        <localnode id="2" stressxx="17.7150283340486" stressyy="-63.5110220752493" stressxy="26.0099611712271" tresca="96.4559152442647" vonmises="86.6148136861854" principal1="25.329960751532" principal2="-71.1259544927327" />
+        <localnode id="3" stressxx="17.7150283340486" stressyy="-63.5110220752493" stressxy="26.0099611712271" tresca="96.4559152442647" vonmises="86.6148136861854" principal1="25.329960751532" principal2="-71.1259544927327" />
+      </elem>
+      <elem eid="52">
+        <localnode id="1" stressxx="-125.089243394661" stressyy="-196.615456046899" stressxy="-205.79881601372" tresca="417.766214271772" vonmises="395.941833797494" principal1="48.0307574151063" principal2="-369.735456856666" />
+        <localnode id="2" stressxx="-125.089243394661" stressyy="-196.615456046899" stressxy="-205.79881601372" tresca="417.766214271772" vonmises="395.941833797494" principal1="48.0307574151063" principal2="-369.735456856666" />
+        <localnode id="3" stressxx="-125.089243394661" stressyy="-196.615456046899" stressxy="-205.79881601372" tresca="417.766214271772" vonmises="395.941833797494" principal1="48.0307574151063" principal2="-369.735456856666" />
+      </elem>
+      <elem eid="53">
+        <localnode id="1" stressxx="49.3637434951453" stressyy="23.4758115850695" stressxy="50.9604313493558" tresca="105.157250210484" vonmises="98.0812706378932" principal1="88.9984026453494" principal2="-16.1588475651346" />
+        <localnode id="2" stressxx="49.3637434951453" stressyy="23.4758115850695" stressxy="50.9604313493558" tresca="105.157250210484" vonmises="98.0812706378932" principal1="88.9984026453494" principal2="-16.1588475651346" />
+        <localnode id="3" stressxx="49.3637434951453" stressyy="23.4758115850695" stressxy="50.9604313493558" tresca="105.157250210484" vonmises="98.0812706378932" principal1="88.9984026453494" principal2="-16.1588475651346" />
+      </elem>
+      <elem eid="54">
+        <localnode id="1" stressxx="14.2456486920324" stressyy="47.6104886257501" stressxy="75.7684680053645" tresca="155.166541236577" vonmises="137.891395926145" principal1="108.51133927718" principal2="-46.6552019593973" />
+        <localnode id="2" stressxx="14.2456486920324" stressyy="47.6104886257501" stressxy="75.7684680053645" tresca="155.166541236577" vonmises="137.891395926145" principal1="108.51133927718" principal2="-46.6552019593973" />
+        <localnode id="3" stressxx="14.2456486920324" stressyy="47.6104886257501" stressxy="75.7684680053645" tresca="155.166541236577" vonmises="137.891395926145" principal1="108.51133927718" principal2="-46.6552019593973" />
+      </elem>
+      <elem eid="55">
+        <localnode id="1" stressxx="46.307583390373" stressyy="119.108601850574" stressxy="159.163588591964" tresca="326.545831427582" vonmises="294.643451652951" principal1="245.981008334264" principal2="-80.5648230933176" />
+        <localnode id="2" stressxx="46.307583390373" stressyy="119.108601850574" stressxy="159.163588591964" tresca="326.545831427582" vonmises="294.643451652951" principal1="245.981008334264" principal2="-80.5648230933176" />
+        <localnode id="3" stressxx="46.307583390373" stressyy="119.108601850574" stressxy="159.163588591964" tresca="326.545831427582" vonmises="294.643451652951" principal1="245.981008334264" principal2="-80.5648230933176" />
+      </elem>
+      <elem eid="56">
+        <localnode id="1" stressxx="-164.135209006457" stressyy="-195.449519381926" stressxy="-323.139487020099" tresca="647.037169195668" vonmises="588.487993049216" principal1="143.726220403642" principal2="-503.310948792026" />
+        <localnode id="2" stressxx="-164.135209006457" stressyy="-195.449519381926" stressxy="-323.139487020099" tresca="647.037169195668" vonmises="588.487993049216" principal1="143.726220403642" principal2="-503.310948792026" />
+        <localnode id="3" stressxx="-164.135209006457" stressyy="-195.449519381926" stressxy="-323.139487020099" tresca="647.037169195668" vonmises="588.487993049216" principal1="143.726220403642" principal2="-503.310948792026" />
+      </elem>
+      <elem eid="57">
+        <localnode id="1" stressxx="87.0696865356035" stressyy="130.16567565907" stressxy="177.348460618292" tresca="357.305429868118" vonmises="327.945389214261" principal1="287.270396031396" principal2="-70.0350338367225" />
+        <localnode id="2" stressxx="87.0696865356035" stressyy="130.16567565907" stressxy="177.348460618292" tresca="357.305429868118" vonmises="327.945389214261" principal1="287.270396031396" principal2="-70.0350338367225" />
+        <localnode id="3" stressxx="87.0696865356035" stressyy="130.16567565907" stressxy="177.348460618292" tresca="357.305429868118" vonmises="327.945389214261" principal1="287.270396031396" principal2="-70.0350338367225" />
+      </elem>
+      <elem eid="58">
+        <localnode id="1" stressxx="80.8269296991881" stressyy="115.470078716539" stressxy="173.429255920583" tresca="348.584243778324" vonmises="317.437175101028" principal1="272.440626097026" principal2="-76.1436176812986" />
+        <localnode id="2" stressxx="80.8269296991881" stressyy="115.470078716539" stressxy="173.429255920583" tresca="348.584243778324" vonmises="317.437175101028" principal1="272.440626097026" principal2="-76.1436176812986" />
+        <localnode id="3" stressxx="80.8269296991881" stressyy="115.470078716539" stressxy="173.429255920583" tresca="348.584243778324" vonmises="317.437175101028" principal1="272.440626097026" principal2="-76.1436176812986" />
+      </elem>
+      <elem eid="59">
+        <localnode id="1" stressxx="-34.7445545505919" stressyy="-9.42573376504271" stressxy="-29.9764598248472" tresca="65.0799144167651" vonmises="60.5334621332836" principal1="10.4548130505652" principal2="-54.6251013661999" />
+        <localnode id="2" stressxx="-34.7445545505919" stressyy="-9.42573376504271" stressxy="-29.9764598248472" tresca="65.0799144167651" vonmises="60.5334621332836" principal1="10.4548130505652" principal2="-54.6251013661999" />
+        <localnode id="3" stressxx="-34.7445545505919" stressyy="-9.42573376504271" stressxy="-29.9764598248472" tresca="65.0799144167651" vonmises="60.5334621332836" principal1="10.4548130505652" principal2="-54.6251013661999" />
+      </elem>
+      <elem eid="60">
+        <localnode id="1" stressxx="129.525209612806" stressyy="139.149987065959" stressxy="199.005800838635" tresca="398.127958589608" vonmises="370.035125205216" principal1="333.401577634187" principal2="-64.7263809554217" />
+        <localnode id="2" stressxx="129.525209612806" stressyy="139.149987065959" stressxy="199.005800838635" tresca="398.127958589608" vonmises="370.035125205216" principal1="333.401577634187" principal2="-64.7263809554217" />
+        <localnode id="3" stressxx="129.525209612806" stressyy="139.149987065959" stressxy="199.005800838635" tresca="398.127958589608" vonmises="370.035125205216" principal1="333.401577634187" principal2="-64.7263809554217" />
+      </elem>
+      <elem eid="61">
+        <localnode id="1" stressxx="243.674459412888" stressyy="133.012230210446" stressxy="278.31596430719" tresca="567.525535042273" vonmises="526.343177241436" principal1="472.106112332803" principal2="-95.4194227094692" />
+        <localnode id="2" stressxx="243.674459412888" stressyy="133.012230210446" stressxy="278.31596430719" tresca="567.525535042273" vonmises="526.343177241436" principal1="472.106112332803" principal2="-95.4194227094692" />
+        <localnode id="3" stressxx="243.674459412888" stressyy="133.012230210446" stressxy="278.31596430719" tresca="567.525535042273" vonmises="526.343177241436" principal1="472.106112332803" principal2="-95.4194227094692" />
+      </elem>
+      <elem eid="62">
+        <localnode id="1" stressxx="-362.935962709325" stressyy="-498.086749700908" stressxy="-609.796795139084" tresca="1227.05919200014" vonmises="1146.55820756104" principal1="183.018239794953" principal2="-1044.04095220519" />
+        <localnode id="2" stressxx="-362.935962709325" stressyy="-498.086749700908" stressxy="-609.796795139084" tresca="1227.05919200014" vonmises="1146.55820756104" principal1="183.018239794953" principal2="-1044.04095220519" />
+        <localnode id="3" stressxx="-362.935962709325" stressyy="-498.086749700908" stressxy="-609.796795139084" tresca="1227.05919200014" vonmises="1146.55820756104" principal1="183.018239794953" principal2="-1044.04095220519" />
+      </elem>
+      <elem eid="63">
+        <localnode id="1" stressxx="41.2010383516909" stressyy="23.7081167927226" stressxy="57.0892498853054" tresca="115.510744584803" vonmises="105.168192393385" principal1="90.2099498646082" principal2="-25.3007947201947" />
+        <localnode id="2" stressxx="41.2010383516909" stressyy="23.7081167927226" stressxy="57.0892498853054" tresca="115.510744584803" vonmises="105.168192393385" principal1="90.2099498646082" principal2="-25.3007947201947" />
+        <localnode id="3" stressxx="41.2010383516909" stressyy="23.7081167927226" stressxy="57.0892498853054" tresca="115.510744584803" vonmises="105.168192393385" principal1="90.2099498646082" principal2="-25.3007947201947" />
+      </elem>
+      <elem eid="64">
+        <localnode id="1" stressxx="437.121250200787" stressyy="680.24236015711" stressxy="847.565190056096" tresca="1712.4762420792" vonmises="1584.78910874674" principal1="1414.91992621855" principal2="-297.556315860652" />
+        <localnode id="2" stressxx="437.121250200787" stressyy="680.24236015711" stressxy="847.565190056096" tresca="1712.4762420792" vonmises="1584.78910874674" principal1="1414.91992621855" principal2="-297.556315860652" />
+        <localnode id="3" stressxx="437.121250200787" stressyy="680.24236015711" stressxy="847.565190056096" tresca="1712.4762420792" vonmises="1584.78910874674" principal1="1414.91992621855" principal2="-297.556315860652" />
+      </elem>
+      <elem eid="65">
+        <localnode id="1" stressxx="-31.6249576351492" stressyy="-29.6277375880609" stressxy="-47.7584290754921" tresca="95.5377364131668" vonmises="88.224528773129" principal1="17.1425205949784" principal2="-78.3952158181884" />
+        <localnode id="2" stressxx="-31.6249576351492" stressyy="-29.6277375880609" stressxy="-47.7584290754921" tresca="95.5377364131668" vonmises="88.224528773129" principal1="17.1425205949784" principal2="-78.3952158181884" />
+        <localnode id="3" stressxx="-31.6249576351492" stressyy="-29.6277375880609" stressxy="-47.7584290754921" tresca="95.5377364131668" vonmises="88.224528773129" principal1="17.1425205949784" principal2="-78.3952158181884" />
+      </elem>
+      <elem eid="66">
+        <localnode id="1" stressxx="17.4412724693206" stressyy="16.5536329409154" stressxy="25.6860802875505" tresca="51.3798285914458" vonmises="47.6322211116329" principal1="42.6873670008409" principal2="-8.69246159060487" />
+        <localnode id="2" stressxx="17.4412724693206" stressyy="16.5536329409154" stressxy="25.6860802875505" tresca="51.3798285914458" vonmises="47.6322211116329" principal1="42.6873670008409" principal2="-8.69246159060487" />
+        <localnode id="3" stressxx="17.4412724693206" stressyy="16.5536329409154" stressxy="25.6860802875505" tresca="51.3798285914458" vonmises="47.6322211116329" principal1="42.6873670008409" principal2="-8.69246159060487" />
+      </elem>
+      <elem eid="67">
+        <localnode id="1" stressxx="291.014858789167" stressyy="688.802791223684" stressxy="599.640775025786" tresca="1263.53135120765" vonmises="1198.91378482051" principal1="1121.67450061025" principal2="-141.856850597399" />
+        <localnode id="2" stressxx="291.014858789167" stressyy="688.802791223684" stressxy="599.640775025786" tresca="1263.53135120765" vonmises="1198.91378482051" principal1="1121.67450061025" principal2="-141.856850597399" />
+        <localnode id="3" stressxx="291.014858789167" stressyy="688.802791223684" stressxy="599.640775025786" tresca="1263.53135120765" vonmises="1198.91378482051" principal1="1121.67450061025" principal2="-141.856850597399" />
+      </elem>
+      <elem eid="68">
+        <localnode id="1" stressxx="130.619410799891" stressyy="132.521899462389" stressxy="176.426984547777" tresca="352.859097898293" vonmises="332.705567309649" principal1="308.000204080286" principal2="-44.858893818007" />
+        <localnode id="2" stressxx="130.619410799891" stressyy="132.521899462389" stressxy="176.426984547777" tresca="352.859097898293" vonmises="332.705567309649" principal1="308.000204080286" principal2="-44.858893818007" />
+        <localnode id="3" stressxx="130.619410799891" stressyy="132.521899462389" stressxy="176.426984547777" tresca="352.859097898293" vonmises="332.705567309649" principal1="308.000204080286" principal2="-44.858893818007" />
+      </elem>
+      <elem eid="69">
+        <localnode id="1" stressxx="34.8986180897105" stressyy="154.024948427877" stressxy="104.93318768671" tresca="241.319245175794" vonmises="229.345290044493" principal1="215.121405846691" principal2="-26.1978393291034" />
+        <localnode id="2" stressxx="34.8986180897105" stressyy="154.024948427877" stressxy="104.93318768671" tresca="241.319245175794" vonmises="229.345290044493" principal1="215.121405846691" principal2="-26.1978393291034" />
+        <localnode id="3" stressxx="34.8986180897105" stressyy="154.024948427877" stressxy="104.93318768671" tresca="241.319245175794" vonmises="229.345290044493" principal1="215.121405846691" principal2="-26.1978393291034" />
+      </elem>
+      <elem eid="70">
+        <localnode id="1" stressxx="115.650740271251" stressyy="191.478427912955" stressxy="174.403947954223" tresca="356.954880147569" vonmises="345.173393142135" principal1="332.042024165887" principal2="-24.9128559816818" />
+        <localnode id="2" stressxx="115.650740271251" stressyy="191.478427912955" stressxy="174.403947954223" tresca="356.954880147569" vonmises="345.173393142135" principal1="332.042024165887" principal2="-24.9128559816818" />
+        <localnode id="3" stressxx="115.650740271251" stressyy="191.478427912955" stressxy="174.403947954223" tresca="356.954880147569" vonmises="345.173393142135" principal1="332.042024165887" principal2="-24.9128559816818" />
+      </elem>
+      <elem eid="71">
+        <localnode id="1" stressxx="-161.520209835544" stressyy="-35.823304650354" stressxy="-208.666134119276" tresca="435.85081631938" vonmises="390.141725840898" principal1="119.253650916741" principal2="-316.597165402639" />
+        <localnode id="2" stressxx="-161.520209835544" stressyy="-35.823304650354" stressxy="-208.666134119276" tresca="435.85081631938" vonmises="390.141725840898" principal1="119.253650916741" principal2="-316.597165402639" />
+        <localnode id="3" stressxx="-161.520209835544" stressyy="-35.823304650354" stressxy="-208.666134119276" tresca="435.85081631938" vonmises="390.141725840898" principal1="119.253650916741" principal2="-316.597165402639" />
+      </elem>
+      <elem eid="72">
+        <localnode id="1" stressxx="40.7218783518201" stressyy="49.2638771469668" stressxy="61.4888405775974" tresca="123.273986735747" vonmises="115.852129468843" principal1="106.629871117267" principal2="-16.6441156184799" />
+        <localnode id="2" stressxx="40.7218783518201" stressyy="49.2638771469668" stressxy="61.4888405775974" tresca="123.273986735747" vonmises="115.852129468843" principal1="106.629871117267" principal2="-16.6441156184799" />
+        <localnode id="3" stressxx="40.7218783518201" stressyy="49.2638771469668" stressxy="61.4888405775974" tresca="123.273986735747" vonmises="115.852129468843" principal1="106.629871117267" principal2="-16.6441156184799" />
+      </elem>
+      <elem eid="73">
+        <localnode id="1" stressxx="632.850662927448" stressyy="856.096820631793" stressxy="1090.27791574697" tresca="2191.95405544733" vonmises="2039.0532332662" principal1="1840.45076950329" principal2="-351.503285944044" />
+        <localnode id="2" stressxx="632.850662927448" stressyy="856.096820631793" stressxy="1090.27791574697" tresca="2191.95405544733" vonmises="2039.0532332662" principal1="1840.45076950329" principal2="-351.503285944044" />
+        <localnode id="3" stressxx="632.850662927448" stressyy="856.096820631793" stressxy="1090.27791574697" tresca="2191.95405544733" vonmises="2039.0532332662" principal1="1840.45076950329" principal2="-351.503285944044" />
+      </elem>
+      <elem eid="74">
+        <localnode id="1" stressxx="-65.1755532563386" stressyy="-84.400584191798" stressxy="-109.13431691772" tresca="219.11366532204" vonmises="203.964099712719" principal1="34.7687639369516" principal2="-184.344901385088" />
+        <localnode id="2" stressxx="-65.1755532563386" stressyy="-84.400584191798" stressxy="-109.13431691772" tresca="219.11366532204" vonmises="203.964099712719" principal1="34.7687639369516" principal2="-184.344901385088" />
+        <localnode id="3" stressxx="-65.1755532563386" stressyy="-84.400584191798" stressxy="-109.13431691772" tresca="219.11366532204" vonmises="203.964099712719" principal1="34.7687639369516" principal2="-184.344901385088" />
+      </elem>
+      <elem eid="75">
+        <localnode id="1" stressxx="-564.481700994991" stressyy="-601.038296096771" stressxy="-877.71101725772" tresca="1755.80263808543" vonmises="1628.4168366349" principal1="295.141320496835" principal2="-1460.6613175886" />
+        <localnode id="2" stressxx="-564.481700994991" stressyy="-601.038296096771" stressxy="-877.71101725772" tresca="1755.80263808543" vonmises="1628.4168366349" principal1="295.141320496835" principal2="-1460.6613175886" />
+        <localnode id="3" stressxx="-564.481700994991" stressyy="-601.038296096771" stressxy="-877.71101725772" tresca="1755.80263808543" vonmises="1628.4168366349" principal1="295.141320496835" principal2="-1460.6613175886" />
+      </elem>
+      <elem eid="76">
+        <localnode id="1" stressxx="-660.921873118736" stressyy="-557.179537541954" stressxy="-871.544827864182" tresca="1746.17410933107" vonmises="1630.27168801308" principal1="264.03634933519" principal2="-1482.13775999588" />
+        <localnode id="2" stressxx="-660.921873118736" stressyy="-557.179537541954" stressxy="-871.544827864182" tresca="1746.17410933107" vonmises="1630.27168801308" principal1="264.03634933519" principal2="-1482.13775999588" />
+        <localnode id="3" stressxx="-660.921873118736" stressyy="-557.179537541954" stressxy="-871.544827864182" tresca="1746.17410933107" vonmises="1630.27168801308" principal1="264.03634933519" principal2="-1482.13775999588" />
+      </elem>
+      <elem eid="77">
+        <localnode id="1" stressxx="-415.404246933959" stressyy="-374.613055697156" stressxy="-508.263382241318" tresca="1017.34486984112" vonmises="965.543770503532" principal1="113.663783605005" principal2="-903.68108623612" />
+        <localnode id="2" stressxx="-415.404246933959" stressyy="-374.613055697156" stressxy="-508.263382241318" tresca="1017.34486984112" vonmises="965.543770503532" principal1="113.663783605005" principal2="-903.68108623612" />
+        <localnode id="3" stressxx="-415.404246933959" stressyy="-374.613055697156" stressxy="-508.263382241318" tresca="1017.34486984112" vonmises="965.543770503532" principal1="113.663783605005" principal2="-903.68108623612" />
+      </elem>
+      <elem eid="78">
+        <localnode id="1" stressxx="18.6569881897162" stressyy="-6.45559186797547" stressxy="16.0361549758719" tresca="40.7341962335664" vonmises="35.8004828898448" principal1="26.4677962776536" principal2="-14.2663999559128" />
+        <localnode id="2" stressxx="18.6569881897162" stressyy="-6.45559186797547" stressxy="16.0361549758719" tresca="40.7341962335664" vonmises="35.8004828898448" principal1="26.4677962776536" principal2="-14.2663999559128" />
+        <localnode id="3" stressxx="18.6569881897162" stressyy="-6.45559186797547" stressxy="16.0361549758719" tresca="40.7341962335664" vonmises="35.8004828898448" principal1="26.4677962776536" principal2="-14.2663999559128" />
+      </elem>
+      <elem eid="79">
+        <localnode id="1" stressxx="69.720357375905" stressyy="37.8466360575509" stressxy="79.0196839855155" tresca="161.221512024181" vonmises="149.622680344928" principal1="134.394252728818" principal2="-26.8272592953625" />
+        <localnode id="2" stressxx="69.720357375905" stressyy="37.8466360575509" stressxy="79.0196839855155" tresca="161.221512024181" vonmises="149.622680344928" principal1="134.394252728818" principal2="-26.8272592953625" />
+        <localnode id="3" stressxx="69.720357375905" stressyy="37.8466360575509" stressxy="79.0196839855155" tresca="161.221512024181" vonmises="149.622680344928" principal1="134.394252728818" principal2="-26.8272592953625" />
+      </elem>
+      <elem eid="80">
+        <localnode id="1" stressxx="25.491551268131" stressyy="-8.68617892535849" stressxy="50.9705038882457" tresca="107.517841810863" vonmises="93.4915497017995" principal1="62.1616070768175" principal2="-45.356234734045" />
+        <localnode id="2" stressxx="25.491551268131" stressyy="-8.68617892535849" stressxy="50.9705038882457" tresca="107.517841810863" vonmises="93.4915497017995" principal1="62.1616070768175" principal2="-45.356234734045" />
+        <localnode id="3" stressxx="25.491551268131" stressyy="-8.68617892535849" stressxy="50.9705038882457" tresca="107.517841810863" vonmises="93.4915497017995" principal1="62.1616070768175" principal2="-45.356234734045" />
+      </elem>
+      <elem eid="81">
+        <localnode id="1" stressxx="8.59680247163108" stressyy="63.3595715583815" stressxy="61.2092906253512" tresca="134.109171623284" vonmises="121.586933409801" principal1="103.032772826649" principal2="-31.0763987966359" />
+        <localnode id="2" stressxx="8.59680247163108" stressyy="63.3595715583815" stressxy="61.2092906253512" tresca="134.109171623284" vonmises="121.586933409801" principal1="103.032772826649" principal2="-31.0763987966359" />
+        <localnode id="3" stressxx="8.59680247163108" stressyy="63.3595715583815" stressxy="61.2092906253512" tresca="134.109171623284" vonmises="121.586933409801" principal1="103.032772826649" principal2="-31.0763987966359" />
+      </elem>
+      <elem eid="82">
+        <localnode id="1" stressxx="-2.44973324446002" stressyy="-325.255381515962" stressxy="-198.222909757908" tresca="511.246295211565" vonmises="472.098762268764" principal1="91.7705902255715" principal2="-419.475704985994" />
+        <localnode id="2" stressxx="-2.44973324446002" stressyy="-325.255381515962" stressxy="-198.222909757908" tresca="511.246295211565" vonmises="472.098762268764" principal1="91.7705902255715" principal2="-419.475704985994" />
+        <localnode id="3" stressxx="-2.44973324446002" stressyy="-325.255381515962" stressxy="-198.222909757908" tresca="511.246295211565" vonmises="472.098762268764" principal1="91.7705902255715" principal2="-419.475704985994" />
+      </elem>
+      <elem eid="83">
+        <localnode id="1" stressxx="-24.1051454129012" stressyy="40.9759435991978" stressxy="5.33305302340098" tresca="65.9493287699153" vonmises="57.7333649786886" principal1="41.4100634781059" principal2="-24.5392652918094" />
+        <localnode id="2" stressxx="-24.1051454129012" stressyy="40.9759435991978" stressxy="5.33305302340098" tresca="65.9493287699153" vonmises="57.7333649786886" principal1="41.4100634781059" principal2="-24.5392652918094" />
+        <localnode id="3" stressxx="-24.1051454129012" stressyy="40.9759435991978" stressxy="5.33305302340098" tresca="65.9493287699153" vonmises="57.7333649786886" principal1="41.4100634781059" principal2="-24.5392652918094" />
+      </elem>
+      <elem eid="84">
+        <localnode id="1" stressxx="-95.1550736341495" stressyy="-357.709044663826" stressxy="-263.227841768991" tresca="588.294292368111" vonmises="557.529468490342" principal1="67.7150870350677" principal2="-520.579205333044" />
+        <localnode id="2" stressxx="-95.1550736341495" stressyy="-357.709044663826" stressxy="-263.227841768991" tresca="588.294292368111" vonmises="557.529468490342" principal1="67.7150870350677" principal2="-520.579205333044" />
+        <localnode id="3" stressxx="-95.1550736341495" stressyy="-357.709044663826" stressxy="-263.227841768991" tresca="588.294292368111" vonmises="557.529468490342" principal1="67.7150870350677" principal2="-520.579205333044" />
+      </elem>
+      <elem eid="85">
+        <localnode id="1" stressxx="-392.817317311188" stressyy="-247.381415707976" stressxy="-397.79275420944" tresca="808.769375459572" vonmises="770.093845872557" principal1="84.285321220204" principal2="-724.484054239368" />
+        <localnode id="2" stressxx="-392.817317311188" stressyy="-247.381415707976" stressxy="-397.79275420944" tresca="808.769375459572" vonmises="770.093845872557" principal1="84.285321220204" principal2="-724.484054239368" />
+        <localnode id="3" stressxx="-392.817317311188" stressyy="-247.381415707976" stressxy="-397.79275420944" tresca="808.769375459572" vonmises="770.093845872557" principal1="84.285321220204" principal2="-724.484054239368" />
+      </elem>
+      <elem eid="86">
+        <localnode id="1" stressxx="-154.071150055495" stressyy="229.866091490049" stressxy="-69.4038794963108" tresca="408.25898569677" vonmises="355.587918577647" principal1="242.026963565662" principal2="-166.232022131108" />
+        <localnode id="2" stressxx="-154.071150055495" stressyy="229.866091490049" stressxy="-69.4038794963108" tresca="408.25898569677" vonmises="355.587918577647" principal1="242.026963565662" principal2="-166.232022131108" />
+        <localnode id="3" stressxx="-154.071150055495" stressyy="229.866091490049" stressxy="-69.4038794963108" tresca="408.25898569677" vonmises="355.587918577647" principal1="242.026963565662" principal2="-166.232022131108" />
+      </elem>
+      <elem eid="87">
+        <localnode id="1" stressxx="-393.078869377124" stressyy="-787.427226841829" stressxy="-855.705266370266" tresca="1756.25642735062" vonmises="1631.47973930426" principal1="287.875165565831" principal2="-1468.38126178478" />
+        <localnode id="2" stressxx="-393.078869377124" stressyy="-787.427226841829" stressxy="-855.705266370266" tresca="1756.25642735062" vonmises="1631.47973930426" principal1="287.875165565831" principal2="-1468.38126178478" />
+        <localnode id="3" stressxx="-393.078869377124" stressyy="-787.427226841829" stressxy="-855.705266370266" tresca="1756.25642735062" vonmises="1631.47973930426" principal1="287.875165565831" principal2="-1468.38126178478" />
+      </elem>
+      <elem eid="88">
+        <localnode id="1" stressxx="1025.06265719253" stressyy="1191.56547032478" stressxy="1494.99064998102" tresca="2994.6137248239" vonmises="2820.30912926278" principal1="2605.6209261706" principal2="-388.992798653295" />
+        <localnode id="2" stressxx="1025.06265719253" stressyy="1191.56547032478" stressxy="1494.99064998102" tresca="2994.6137248239" vonmises="2820.30912926278" principal1="2605.6209261706" principal2="-388.992798653295" />
+        <localnode id="3" stressxx="1025.06265719253" stressyy="1191.56547032478" stressxy="1494.99064998102" tresca="2994.6137248239" vonmises="2820.30912926278" principal1="2605.6209261706" principal2="-388.992798653295" />
+      </elem>
+      <elem eid="89">
+        <localnode id="1" stressxx="-26.0693457429208" stressyy="-22.8032351205569" stressxy="-5.15349157007347" tresca="26.1688426396905" vonmises="26.1688426396905" principal1="-19.0302433534942" principal2="-29.8423375099835" />
+        <localnode id="2" stressxx="-26.0693457429208" stressyy="-22.8032351205569" stressxy="-5.15349157007347" tresca="26.1688426396905" vonmises="26.1688426396905" principal1="-19.0302433534942" principal2="-29.8423375099835" />
+        <localnode id="3" stressxx="-26.0693457429208" stressyy="-22.8032351205569" stressxy="-5.15349157007347" tresca="26.1688426396905" vonmises="26.1688426396905" principal1="-19.0302433534942" principal2="-29.8423375099835" />
+      </elem>
+      <elem eid="90">
+        <localnode id="1" stressxx="-8.12774937200831" stressyy="-13.6045746688798" stressxy="-12.6025730331068" tresca="25.7933131557699" vonmises="24.8403850557565" principal1="2.03049455744087" principal2="-23.762818598329" />
+        <localnode id="2" stressxx="-8.12774937200831" stressyy="-13.6045746688798" stressxy="-12.6025730331068" tresca="25.7933131557699" vonmises="24.8403850557565" principal1="2.03049455744087" principal2="-23.762818598329" />
+        <localnode id="3" stressxx="-8.12774937200831" stressyy="-13.6045746688798" stressxy="-12.6025730331068" tresca="25.7933131557699" vonmises="24.8403850557565" principal1="2.03049455744087" principal2="-23.762818598329" />
+      </elem>
+      <elem eid="91">
+        <localnode id="1" stressxx="-35.038406535841" stressyy="3.63100101487562" stressxy="-34.7006306076938" tresca="79.4472034662635" vonmises="70.5726567754608" principal1="24.0198989726491" principal2="-55.4273044936144" />
+        <localnode id="2" stressxx="-35.038406535841" stressyy="3.63100101487562" stressxy="-34.7006306076938" tresca="79.4472034662635" vonmises="70.5726567754608" principal1="24.0198989726491" principal2="-55.4273044936144" />
+        <localnode id="3" stressxx="-35.038406535841" stressyy="3.63100101487562" stressxy="-34.7006306076938" tresca="79.4472034662635" vonmises="70.5726567754608" principal1="24.0198989726491" principal2="-55.4273044936144" />
+      </elem>
+      <elem eid="92">
+        <localnode id="1" stressxx="295.320966700982" stressyy="274.570078616008" stressxy="476.413965173316" tresca="953.053862174096" vonmises="873.171059436147" principal1="761.472453745543" principal2="-191.581408428553" />
+        <localnode id="2" stressxx="295.320966700982" stressyy="274.570078616008" stressxy="476.413965173316" tresca="953.053862174096" vonmises="873.171059436147" principal1="761.472453745543" principal2="-191.581408428553" />
+        <localnode id="3" stressxx="295.320966700982" stressyy="274.570078616008" stressxy="476.413965173316" tresca="953.053862174096" vonmises="873.171059436147" principal1="761.472453745543" principal2="-191.581408428553" />
+      </elem>
+      <elem eid="93">
+        <localnode id="1" stressxx="-32.5758425418653" stressyy="-50.2087069546185" stressxy="-50.4136703482068" tresca="102.357562198937" vonmises="97.8321180048548" principal1="9.78650635122649" principal2="-92.5710558477102" />
+        <localnode id="2" stressxx="-32.5758425418653" stressyy="-50.2087069546185" stressxy="-50.4136703482068" tresca="102.357562198937" vonmises="97.8321180048548" principal1="9.78650635122649" principal2="-92.5710558477102" />
+        <localnode id="3" stressxx="-32.5758425418653" stressyy="-50.2087069546185" stressxy="-50.4136703482068" tresca="102.357562198937" vonmises="97.8321180048548" principal1="9.78650635122649" principal2="-92.5710558477102" />
+      </elem>
+      <elem eid="94">
+        <localnode id="1" stressxx="-530.81423053276" stressyy="-454.316829306379" stressxy="-685.761296442859" tresca="1373.65427789905" vonmises="1287.56178789902" principal1="194.261609029955" principal2="-1179.39266886909" />
+        <localnode id="2" stressxx="-530.81423053276" stressyy="-454.316829306379" stressxy="-685.761296442859" tresca="1373.65427789905" vonmises="1287.56178789902" principal1="194.261609029955" principal2="-1179.39266886909" />
+        <localnode id="3" stressxx="-530.81423053276" stressyy="-454.316829306379" stressxy="-685.761296442859" tresca="1373.65427789905" vonmises="1287.56178789902" principal1="194.261609029955" principal2="-1179.39266886909" />
+      </elem>
+      <elem eid="95">
+        <localnode id="1" stressxx="-34.0598742042116" stressyy="5.80761395188762" stressxy="-0.86090878574214" tresca="39.9046522053029" vonmises="37.3340796466298" principal1="5.82619597648944" principal2="-34.0784562288134" />
+        <localnode id="2" stressxx="-34.0598742042116" stressyy="5.80761395188762" stressxy="-0.86090878574214" tresca="39.9046522053029" vonmises="37.3340796466298" principal1="5.82619597648944" principal2="-34.0784562288134" />
+        <localnode id="3" stressxx="-34.0598742042116" stressyy="5.80761395188762" stressxy="-0.86090878574214" tresca="39.9046522053029" vonmises="37.3340796466298" principal1="5.82619597648944" principal2="-34.0784562288134" />
+      </elem>
+      <elem eid="96">
+        <localnode id="1" stressxx="72.7964542061262" stressyy="143.813122979092" stressxy="169.323947101557" tresca="346.014108804559" vonmises="318.628702176922" principal1="281.311842994889" principal2="-64.7022658096703" />
+        <localnode id="2" stressxx="72.7964542061262" stressyy="143.813122979092" stressxy="169.323947101557" tresca="346.014108804559" vonmises="318.628702176922" principal1="281.311842994889" principal2="-64.7022658096703" />
+        <localnode id="3" stressxx="72.7964542061262" stressyy="143.813122979092" stressxy="169.323947101557" tresca="346.014108804559" vonmises="318.628702176922" principal1="281.311842994889" principal2="-64.7022658096703" />
+      </elem>
+      <elem eid="97">
+        <localnode id="1" stressxx="767.50704444893" stressyy="924.852279594612" stressxy="1282.3738556202" tresca="2569.56968096527" vonmises="2380.7638016866" principal1="2130.96450250441" principal2="-438.605178460864" />
+        <localnode id="2" stressxx="767.50704444893" stressyy="924.852279594612" stressxy="1282.3738556202" tresca="2569.56968096527" vonmises="2380.7638016866" principal1="2130.96450250441" principal2="-438.605178460864" />
+        <localnode id="3" stressxx="767.50704444893" stressyy="924.852279594612" stressxy="1282.3738556202" tresca="2569.56968096527" vonmises="2380.7638016866" principal1="2130.96450250441" principal2="-438.605178460864" />
+      </elem>
+      <elem eid="98">
+        <localnode id="1" stressxx="-53.4764445021209" stressyy="-54.264359533769" stressxy="-92.0014713413732" tresca="184.004629631994" vonmises="168.212062611694" principal1="38.1319127980518" principal2="-145.872716833942" />
+        <localnode id="2" stressxx="-53.4764445021209" stressyy="-54.264359533769" stressxy="-92.0014713413732" tresca="184.004629631994" vonmises="168.212062611694" principal1="38.1319127980518" principal2="-145.872716833942" />
+        <localnode id="3" stressxx="-53.4764445021209" stressyy="-54.264359533769" stressxy="-92.0014713413732" tresca="184.004629631994" vonmises="168.212062611694" principal1="38.1319127980518" principal2="-145.872716833942" />
+      </elem>
+      <elem eid="99">
+        <localnode id="1" stressxx="-126.553898158979" stressyy="-153.185754911027" stressxy="-148.112021743754" tresca="297.418795193161" vonmises="293.098998933031" principal1="8.83957106157752" principal2="-288.579224131583" />
+        <localnode id="2" stressxx="-126.553898158979" stressyy="-153.185754911027" stressxy="-148.112021743754" tresca="297.418795193161" vonmises="293.098998933031" principal1="8.83957106157752" principal2="-288.579224131583" />
+        <localnode id="3" stressxx="-126.553898158979" stressyy="-153.185754911027" stressxy="-148.112021743754" tresca="297.418795193161" vonmises="293.098998933031" principal1="8.83957106157752" principal2="-288.579224131583" />
+      </elem>
+      <elem eid="100">
+        <localnode id="1" stressxx="-139.389449603651" stressyy="-253.427121467062" stressxy="-301.676091674525" tresca="614.034565603675" vonmises="566.881866391939" principal1="110.608997266481" principal2="-503.425568337194" />
+        <localnode id="2" stressxx="-139.389449603651" stressyy="-253.427121467062" stressxy="-301.676091674525" tresca="614.034565603675" vonmises="566.881866391939" principal1="110.608997266481" principal2="-503.425568337194" />
+        <localnode id="3" stressxx="-139.389449603651" stressyy="-253.427121467062" stressxy="-301.676091674525" tresca="614.034565603675" vonmises="566.881866391939" principal1="110.608997266481" principal2="-503.425568337194" />
+      </elem>
+      <elem eid="101">
+        <localnode id="1" stressxx="132.689962097957" stressyy="142.140295523143" stressxy="221.551800316184" tresca="443.204365609385" vonmises="407.68308757837" principal1="359.017311615243" principal2="-84.1870539941421" />
+        <localnode id="2" stressxx="132.689962097957" stressyy="142.140295523143" stressxy="221.551800316184" tresca="443.204365609385" vonmises="407.68308757837" principal1="359.017311615243" principal2="-84.1870539941421" />
+        <localnode id="3" stressxx="132.689962097957" stressyy="142.140295523143" stressxy="221.551800316184" tresca="443.204365609385" vonmises="407.68308757837" principal1="359.017311615243" principal2="-84.1870539941421" />
+      </elem>
+      <elem eid="102">
+        <localnode id="1" stressxx="642.020745439485" stressyy="653.179892224785" stressxy="940.395930553691" tresca="1880.82496563735" vonmises="1752.85854719514" principal1="1588.01280165081" principal2="-292.812163986541" />
+        <localnode id="2" stressxx="642.020745439485" stressyy="653.179892224785" stressxy="940.395930553691" tresca="1880.82496563735" vonmises="1752.85854719514" principal1="1588.01280165081" principal2="-292.812163986541" />
+        <localnode id="3" stressxx="642.020745439485" stressyy="653.179892224785" stressxy="940.395930553691" tresca="1880.82496563735" vonmises="1752.85854719514" principal1="1588.01280165081" principal2="-292.812163986541" />
+      </elem>
+      <elem eid="103">
+        <localnode id="1" stressxx="19.9818857079222" stressyy="-10.8096701670899" stressxy="12.0341218946392" tresca="39.0819686339382" vonmises="34.1552717557622" principal1="24.1270920873853" principal2="-14.9548765465529" />
+        <localnode id="2" stressxx="19.9818857079222" stressyy="-10.8096701670899" stressxy="12.0341218946392" tresca="39.0819686339382" vonmises="34.1552717557622" principal1="24.1270920873853" principal2="-14.9548765465529" />
+        <localnode id="3" stressxx="19.9818857079222" stressyy="-10.8096701670899" stressxy="12.0341218946392" tresca="39.0819686339382" vonmises="34.1552717557622" principal1="24.1270920873853" principal2="-14.9548765465529" />
+      </elem>
+      <elem eid="104">
+        <localnode id="1" stressxx="-628.317442191433" stressyy="-681.457720022864" stressxy="-1067.54709824624" tresca="2135.75539728309" vonmises="1962.13304382151" principal1="412.990117534396" principal2="-1722.76527974869" />
+        <localnode id="2" stressxx="-628.317442191433" stressyy="-681.457720022864" stressxy="-1067.54709824624" tresca="2135.75539728309" vonmises="1962.13304382151" principal1="412.990117534396" principal2="-1722.76527974869" />
+        <localnode id="3" stressxx="-628.317442191433" stressyy="-681.457720022864" stressxy="-1067.54709824624" tresca="2135.75539728309" vonmises="1962.13304382151" principal1="412.990117534396" principal2="-1722.76527974869" />
+      </elem>
+      <elem eid="105">
+        <localnode id="1" stressxx="-67.6594796776131" stressyy="-91.7843561820855" stressxy="-96.124289512567" tresca="193.756356808078" vonmises="185.77332572538" principal1="17.1562604741897" principal2="-176.600096333888" />
+        <localnode id="2" stressxx="-67.6594796776131" stressyy="-91.7843561820855" stressxy="-96.124289512567" tresca="193.756356808078" vonmises="185.77332572538" principal1="17.1562604741897" principal2="-176.600096333888" />
+        <localnode id="3" stressxx="-67.6594796776131" stressyy="-91.7843561820855" stressxy="-96.124289512567" tresca="193.756356808078" vonmises="185.77332572538" principal1="17.1562604741897" principal2="-176.600096333888" />
+      </elem>
+      <elem eid="106">
+        <localnode id="1" stressxx="589.735355954046" stressyy="426.425585431407" stressxy="725.312945184149" tresca="1459.7895584484" vonmises="1362.49217646032" principal1="1237.97524991693" principal2="-221.814308531473" />
+        <localnode id="2" stressxx="589.735355954046" stressyy="426.425585431407" stressxy="725.312945184149" tresca="1459.7895584484" vonmises="1362.49217646032" principal1="1237.97524991693" principal2="-221.814308531473" />
+        <localnode id="3" stressxx="589.735355954046" stressyy="426.425585431407" stressxy="725.312945184149" tresca="1459.7895584484" vonmises="1362.49217646032" principal1="1237.97524991693" principal2="-221.814308531473" />
+      </elem>
+      <elem eid="107">
+        <localnode id="1" stressxx="721.649493016515" stressyy="785.647309933153" stressxy="1067.69537623171" tresca="2136.34954683835" vonmises="1997.74321491849" principal1="1821.82317489401" principal2="-314.52637194434" />
+        <localnode id="2" stressxx="721.649493016515" stressyy="785.647309933153" stressxy="1067.69537623171" tresca="2136.34954683835" vonmises="1997.74321491849" principal1="1821.82317489401" principal2="-314.52637194434" />
+        <localnode id="3" stressxx="721.649493016515" stressyy="785.647309933153" stressxy="1067.69537623171" tresca="2136.34954683835" vonmises="1997.74321491849" principal1="1821.82317489401" principal2="-314.52637194434" />
+      </elem>
+      <elem eid="108">
+        <localnode id="1" stressxx="-34.9362648192419" stressyy="-72.9371028707482" stressxy="-81.5854356179162" tresca="167.537449283667" vonmises="154.792646946013" principal1="29.8320407968386" principal2="-137.705408486829" />
+        <localnode id="2" stressxx="-34.9362648192419" stressyy="-72.9371028707482" stressxy="-81.5854356179162" tresca="167.537449283667" vonmises="154.792646946013" principal1="29.8320407968386" principal2="-137.705408486829" />
+        <localnode id="3" stressxx="-34.9362648192419" stressyy="-72.9371028707482" stressxy="-81.5854356179162" tresca="167.537449283667" vonmises="154.792646946013" principal1="29.8320407968386" principal2="-137.705408486829" />
+      </elem>
+      <elem eid="109">
+        <localnode id="1" stressxx="80.709599936041" stressyy="58.0409788360523" stressxy="116.268411291395" tresca="233.639123948611" vonmises="213.90035286788" principal1="186.194851360352" principal2="-47.4442725882589" />
+        <localnode id="2" stressxx="80.709599936041" stressyy="58.0409788360523" stressxy="116.268411291395" tresca="233.639123948611" vonmises="213.90035286788" principal1="186.194851360352" principal2="-47.4442725882589" />
+        <localnode id="3" stressxx="80.709599936041" stressyy="58.0409788360523" stressxy="116.268411291395" tresca="233.639123948611" vonmises="213.90035286788" principal1="186.194851360352" principal2="-47.4442725882589" />
+      </elem>
+      <elem eid="110">
+        <localnode id="1" stressxx="11.1881200880527" stressyy="63.7096604064792" stressxy="68.2395189013769" tresca="146.236247069547" vonmises="132.065132977978" principal1="110.567013782039" principal2="-35.6692332875075" />
+        <localnode id="2" stressxx="11.1881200880527" stressyy="63.7096604064792" stressxy="68.2395189013769" tresca="146.236247069547" vonmises="132.065132977978" principal1="110.567013782039" principal2="-35.6692332875075" />
+        <localnode id="3" stressxx="11.1881200880527" stressyy="63.7096604064792" stressxy="68.2395189013769" tresca="146.236247069547" vonmises="132.065132977978" principal1="110.567013782039" principal2="-35.6692332875075" />
+      </elem>
+      <elem eid="111">
+        <localnode id="1" stressxx="31.9989863332544" stressyy="30.1954325491787" stressxy="60.8406697486235" tresca="121.694704848224" vonmises="109.882834537989" principal1="91.9445618653286" principal2="-29.7501429828954" />
+        <localnode id="2" stressxx="31.9989863332544" stressyy="30.1954325491787" stressxy="60.8406697486235" tresca="121.694704848224" vonmises="109.882834537989" principal1="91.9445618653286" principal2="-29.7501429828954" />
+        <localnode id="3" stressxx="31.9989863332544" stressyy="30.1954325491787" stressxy="60.8406697486235" tresca="121.694704848224" vonmises="109.882834537989" principal1="91.9445618653286" principal2="-29.7501429828954" />
+      </elem>
+      <elem eid="112">
+        <localnode id="1" stressxx="44.0104193413029" stressyy="101.006848828258" stressxy="90.6040026498544" tresca="189.960348912505" vonmises="179.780985190484" principal1="167.488808541033" principal2="-22.4715403714724" />
+        <localnode id="2" stressxx="44.0104193413029" stressyy="101.006848828258" stressxy="90.6040026498544" tresca="189.960348912505" vonmises="179.780985190484" principal1="167.488808541033" principal2="-22.4715403714724" />
+        <localnode id="3" stressxx="44.0104193413029" stressyy="101.006848828258" stressxy="90.6040026498544" tresca="189.960348912505" vonmises="179.780985190484" principal1="167.488808541033" principal2="-22.4715403714724" />
+      </elem>
+      <elem eid="113">
+        <localnode id="1" stressxx="-27.4906849588599" stressyy="-150.611806184934" stressxy="-84.6316145454251" tresca="209.305640665098" vonmises="201.957329029121" principal1="15.6015747606522" principal2="-193.704065904446" />
+        <localnode id="2" stressxx="-27.4906849588599" stressyy="-150.611806184934" stressxy="-84.6316145454251" tresca="209.305640665098" vonmises="201.957329029121" principal1="15.6015747606522" principal2="-193.704065904446" />
+        <localnode id="3" stressxx="-27.4906849588599" stressyy="-150.611806184934" stressxy="-84.6316145454251" tresca="209.305640665098" vonmises="201.957329029121" principal1="15.6015747606522" principal2="-193.704065904446" />
+      </elem>
+      <elem eid="114">
+        <localnode id="1" stressxx="-82.5401850614235" stressyy="-73.5390191420697" stressxy="-96.5069088911376" tresca="193.223587697768" vonmises="184.639366410029" principal1="18.5721917471375" principal2="-174.651395950631" />
+        <localnode id="2" stressxx="-82.5401850614235" stressyy="-73.5390191420697" stressxy="-96.5069088911376" tresca="193.223587697768" vonmises="184.639366410029" principal1="18.5721917471375" principal2="-174.651395950631" />
+        <localnode id="3" stressxx="-82.5401850614235" stressyy="-73.5390191420697" stressxy="-96.5069088911376" tresca="193.223587697768" vonmises="184.639366410029" principal1="18.5721917471375" principal2="-174.651395950631" />
+      </elem>
+      <elem eid="115">
+        <localnode id="1" stressxx="126.753284674256" stressyy="143.261116781822" stressxy="180.62620193836" tresca="361.629379099099" vonmises="341.040760201946" principal1="315.821890277589" principal2="-45.8074888215104" />
+        <localnode id="2" stressxx="126.753284674256" stressyy="143.261116781822" stressxy="180.62620193836" tresca="361.629379099099" vonmises="341.040760201946" principal1="315.821890277589" principal2="-45.8074888215104" />
+        <localnode id="3" stressxx="126.753284674256" stressyy="143.261116781822" stressxy="180.62620193836" tresca="361.629379099099" vonmises="341.040760201946" principal1="315.821890277589" principal2="-45.8074888215104" />
+      </elem>
+      <elem eid="116">
+        <localnode id="1" stressxx="118.720946398766" stressyy="299.351241743631" stressxy="314.526721607525" tresca="654.473481523188" vonmises="604.109048216756" principal1="536.272834832792" principal2="-118.200646690396" />
+        <localnode id="2" stressxx="118.720946398766" stressyy="299.351241743631" stressxy="314.526721607525" tresca="654.473481523188" vonmises="604.109048216756" principal1="536.272834832792" principal2="-118.200646690396" />
+        <localnode id="3" stressxx="118.720946398766" stressyy="299.351241743631" stressxy="314.526721607525" tresca="654.473481523188" vonmises="604.109048216756" principal1="536.272834832792" principal2="-118.200646690396" />
+      </elem>
+      <elem eid="117">
+        <localnode id="1" stressxx="-45.6858162661595" stressyy="-54.0420768793705" stressxy="-84.292000716871" tresca="168.790973191246" vonmises="154.448074254577" principal1="34.5315400228579" principal2="-134.259433168388" />
+        <localnode id="2" stressxx="-45.6858162661595" stressyy="-54.0420768793705" stressxy="-84.292000716871" tresca="168.790973191246" vonmises="154.448074254577" principal1="34.5315400228579" principal2="-134.259433168388" />
+        <localnode id="3" stressxx="-45.6858162661595" stressyy="-54.0420768793705" stressxy="-84.292000716871" tresca="168.790973191246" vonmises="154.448074254577" principal1="34.5315400228579" principal2="-134.259433168388" />
+      </elem>
+      <elem eid="118">
+        <localnode id="1" stressxx="413.129360654101" stressyy="509.470664871224" stressxy="593.58538011039" tresca="1191.07349094061" vonmises="1129.95121460659" principal1="1056.83675823297" principal2="-134.236732707641" />
+        <localnode id="2" stressxx="413.129360654101" stressyy="509.470664871224" stressxy="593.58538011039" tresca="1191.07349094061" vonmises="1129.95121460659" principal1="1056.83675823297" principal2="-134.236732707641" />
+        <localnode id="3" stressxx="413.129360654101" stressyy="509.470664871224" stressxy="593.58538011039" tresca="1191.07349094061" vonmises="1129.95121460659" principal1="1056.83675823297" principal2="-134.236732707641" />
+      </elem>
+      <elem eid="119">
+        <localnode id="1" stressxx="444.874887169947" stressyy="479.680632293044" stressxy="706.995102249202" tresca="1414.41851596725" vonmises="1309.24998792271" principal1="1169.48701771512" principal2="-244.931498252132" />
+        <localnode id="2" stressxx="444.874887169947" stressyy="479.680632293044" stressxy="706.995102249202" tresca="1414.41851596725" vonmises="1309.24998792271" principal1="1169.48701771512" principal2="-244.931498252132" />
+        <localnode id="3" stressxx="444.874887169947" stressyy="479.680632293044" stressxy="706.995102249202" tresca="1414.41851596725" vonmises="1309.24998792271" principal1="1169.48701771512" principal2="-244.931498252132" />
+      </elem>
+      <elem eid="120">
+        <localnode id="1" stressxx="-209.260650418341" stressyy="-512.451195596779" stressxy="-733.917218464172" tresca="1498.82034978124" vonmises="1347.24304706256" principal1="388.554251883059" principal2="-1110.26609789818" />
+        <localnode id="2" stressxx="-209.260650418341" stressyy="-512.451195596779" stressxy="-733.917218464172" tresca="1498.82034978124" vonmises="1347.24304706256" principal1="388.554251883059" principal2="-1110.26609789818" />
+        <localnode id="3" stressxx="-209.260650418341" stressyy="-512.451195596779" stressxy="-733.917218464172" tresca="1498.82034978124" vonmises="1347.24304706256" principal1="388.554251883059" principal2="-1110.26609789818" />
+      </elem>
+      <elem eid="121">
+        <localnode id="1" stressxx="-59.3440295064823" stressyy="4.97692264247155" stressxy="-4.00378800176463" tresca="64.8174834346437" vonmises="62.3692648368644" principal1="5.22518828531646" principal2="-59.5922951493273" />
+        <localnode id="2" stressxx="-59.3440295064823" stressyy="4.97692264247155" stressxy="-4.00378800176463" tresca="64.8174834346437" vonmises="62.3692648368644" principal1="5.22518828531646" principal2="-59.5922951493273" />
+        <localnode id="3" stressxx="-59.3440295064823" stressyy="4.97692264247155" stressxy="-4.00378800176463" tresca="64.8174834346437" vonmises="62.3692648368644" principal1="5.22518828531646" principal2="-59.5922951493273" />
+      </elem>
+      <elem eid="122">
+        <localnode id="1" stressxx="21.5406259913936" stressyy="3.37599564464927" stressxy="18.5274293288514" tresca="41.2676186104335" vonmises="37.848008768898" principal1="33.0921201232382" principal2="-8.17549848719532" />
+        <localnode id="2" stressxx="21.5406259913936" stressyy="3.37599564464927" stressxy="18.5274293288514" tresca="41.2676186104335" vonmises="37.848008768898" principal1="33.0921201232382" principal2="-8.17549848719532" />
+        <localnode id="3" stressxx="21.5406259913936" stressyy="3.37599564464927" stressxy="18.5274293288514" tresca="41.2676186104335" vonmises="37.848008768898" principal1="33.0921201232382" principal2="-8.17549848719532" />
+      </elem>
+      <elem eid="123">
+        <localnode id="1" stressxx="-9.52369655440057" stressyy="-50.5383732259356" stressxy="-32.2926341366521" tresca="76.5079118810938" vonmises="72.7458486229861" principal1="8.22292105037885" principal2="-68.284990830715" />
+        <localnode id="2" stressxx="-9.52369655440057" stressyy="-50.5383732259356" stressxy="-32.2926341366521" tresca="76.5079118810938" vonmises="72.7458486229861" principal1="8.22292105037885" principal2="-68.284990830715" />
+        <localnode id="3" stressxx="-9.52369655440057" stressyy="-50.5383732259356" stressxy="-32.2926341366521" tresca="76.5079118810938" vonmises="72.7458486229861" principal1="8.22292105037885" principal2="-68.284990830715" />
+      </elem>
+      <elem eid="124">
+        <localnode id="1" stressxx="-125.706882779099" stressyy="-380.6501808495" stressxy="-388.57729270106" tresca="817.903010657471" vonmises="752.212317170864" principal1="155.772973514436" principal2="-662.130037143035" />
+        <localnode id="2" stressxx="-125.706882779099" stressyy="-380.6501808495" stressxy="-388.57729270106" tresca="817.903010657471" vonmises="752.212317170864" principal1="155.772973514436" principal2="-662.130037143035" />
+        <localnode id="3" stressxx="-125.706882779099" stressyy="-380.6501808495" stressxy="-388.57729270106" tresca="817.903010657471" vonmises="752.212317170864" principal1="155.772973514436" principal2="-662.130037143035" />
+      </elem>
+      <elem eid="125">
+        <localnode id="1" stressxx="-493.210476519532" stressyy="-365.591176408923" stressxy="-567.712624738073" tresca="1142.57480407573" vonmises="1078.65330711479" principal1="141.886575573638" principal2="-1000.68822850209" />
+        <localnode id="2" stressxx="-493.210476519532" stressyy="-365.591176408923" stressxy="-567.712624738073" tresca="1142.57480407573" vonmises="1078.65330711479" principal1="141.886575573638" principal2="-1000.68822850209" />
+        <localnode id="3" stressxx="-493.210476519532" stressyy="-365.591176408923" stressxy="-567.712624738073" tresca="1142.57480407573" vonmises="1078.65330711479" principal1="141.886575573638" principal2="-1000.68822850209" />
+      </elem>
+      <elem eid="126">
+        <localnode id="1" stressxx="-278.148584081736" stressyy="-393.043235114217" stressxy="-470.686197205522" tresca="948.357931265963" vonmises="887.221330269503" principal1="138.583056035005" principal2="-809.774875230958" />
+        <localnode id="2" stressxx="-278.148584081736" stressyy="-393.043235114217" stressxy="-470.686197205522" tresca="948.357931265963" vonmises="887.221330269503" principal1="138.583056035005" principal2="-809.774875230958" />
+        <localnode id="3" stressxx="-278.148584081736" stressyy="-393.043235114217" stressxy="-470.686197205522" tresca="948.357931265963" vonmises="887.221330269503" principal1="138.583056035005" principal2="-809.774875230958" />
+      </elem>
+      <elem eid="127">
+        <localnode id="1" stressxx="-163.863958051187" stressyy="-269.667877718646" stressxy="-316.217796940382" tresca="641.224804436255" vonmises="596.124484084261" principal1="103.846484333211" principal2="-537.378320103044" />
+        <localnode id="2" stressxx="-163.863958051187" stressyy="-269.667877718646" stressxy="-316.217796940382" tresca="641.224804436255" vonmises="596.124484084261" principal1="103.846484333211" principal2="-537.378320103044" />
+        <localnode id="3" stressxx="-163.863958051187" stressyy="-269.667877718646" stressxy="-316.217796940382" tresca="641.224804436255" vonmises="596.124484084261" principal1="103.846484333211" principal2="-537.378320103044" />
+      </elem>
+      <elem eid="128">
+        <localnode id="1" stressxx="156.809078561346" stressyy="478.471702030906" stressxy="482.038104177475" tresca="1016.32169063411" vonmises="935.723116999632" principal1="825.801235613181" principal2="-190.520455020929" />
+        <localnode id="2" stressxx="156.809078561346" stressyy="478.471702030906" stressxy="482.038104177475" tresca="1016.32169063411" vonmises="935.723116999632" principal1="825.801235613181" principal2="-190.520455020929" />
+        <localnode id="3" stressxx="156.809078561346" stressyy="478.471702030906" stressxy="482.038104177475" tresca="1016.32169063411" vonmises="935.723116999632" principal1="825.801235613181" principal2="-190.520455020929" />
+      </elem>
+      <elem eid="129">
+        <localnode id="1" stressxx="-442.022174838858" stressyy="-529.030042268437" stressxy="-741.391384825015" tresca="1485.33333328437" vonmises="1374.91706488482" principal1="257.140558088538" principal2="-1228.19277519583" />
+        <localnode id="2" stressxx="-442.022174838858" stressyy="-529.030042268437" stressxy="-741.391384825015" tresca="1485.33333328437" vonmises="1374.91706488482" principal1="257.140558088538" principal2="-1228.19277519583" />
+        <localnode id="3" stressxx="-442.022174838858" stressyy="-529.030042268437" stressxy="-741.391384825015" tresca="1485.33333328437" vonmises="1374.91706488482" principal1="257.140558088538" principal2="-1228.19277519583" />
+      </elem>
+      <elem eid="130">
+        <localnode id="1" stressxx="-137.475600337605" stressyy="-125.891734916185" stressxy="-198.259448681868" tresca="396.688066249357" vonmises="367.91528202585" principal1="66.6603654977835" principal2="-330.027700751573" />
+        <localnode id="2" stressxx="-137.475600337605" stressyy="-125.891734916185" stressxy="-198.259448681868" tresca="396.688066249357" vonmises="367.91528202585" principal1="66.6603654977835" principal2="-330.027700751573" />
+        <localnode id="3" stressxx="-137.475600337605" stressyy="-125.891734916185" stressxy="-198.259448681868" tresca="396.688066249357" vonmises="367.91528202585" principal1="66.6603654977835" principal2="-330.027700751573" />
+      </elem>
+      <elem eid="131">
+        <localnode id="1" stressxx="88.90052535262" stressyy="124.959525807597" stressxy="151.673773207893" tresca="305.48319991497" vonmises="285.348943301495" principal1="259.671625537593" principal2="-45.8115743773767" />
+        <localnode id="2" stressxx="88.90052535262" stressyy="124.959525807597" stressxy="151.673773207893" tresca="305.48319991497" vonmises="285.348943301495" principal1="259.671625537593" principal2="-45.8115743773767" />
+        <localnode id="3" stressxx="88.90052535262" stressyy="124.959525807597" stressxy="151.673773207893" tresca="305.48319991497" vonmises="285.348943301495" principal1="259.671625537593" principal2="-45.8115743773767" />
+      </elem>
+      <elem eid="132">
+        <localnode id="1" stressxx="-187.855027027359" stressyy="-229.578389247069" stressxy="-346.833643070859" tresca="694.920961561912" vonmises="636.984317993178" principal1="138.743772643742" principal2="-556.17718891817" />
+        <localnode id="2" stressxx="-187.855027027359" stressyy="-229.578389247069" stressxy="-346.833643070859" tresca="694.920961561912" vonmises="636.984317993178" principal1="138.743772643742" principal2="-556.17718891817" />
+        <localnode id="3" stressxx="-187.855027027359" stressyy="-229.578389247069" stressxy="-346.833643070859" tresca="694.920961561912" vonmises="636.984317993178" principal1="138.743772643742" principal2="-556.17718891817" />
+      </elem>
+      <elem eid="133">
+        <localnode id="1" stressxx="25.185556463428" stressyy="-59.4100380814118" stressxy="-0.812807454447125" tresca="84.6112122607101" vonmises="75.2470711435012" principal1="25.1933653213632" principal2="-59.417846939347" />
+        <localnode id="2" stressxx="25.185556463428" stressyy="-59.4100380814118" stressxy="-0.812807454447125" tresca="84.6112122607101" vonmises="75.2470711435012" principal1="25.1933653213632" principal2="-59.417846939347" />
+        <localnode id="3" stressxx="25.185556463428" stressyy="-59.4100380814118" stressxy="-0.812807454447125" tresca="84.6112122607101" vonmises="75.2470711435012" principal1="25.1933653213632" principal2="-59.417846939347" />
+      </elem>
+      <elem eid="134">
+        <localnode id="1" stressxx="63.6125156710625" stressyy="-10.1339524229436" stressxy="-44.7120334992196" tresca="115.910333080712" vonmises="103.881630560614" principal1="84.6944481644155" principal2="-31.2158849162966" />
+        <localnode id="2" stressxx="63.6125156710625" stressyy="-10.1339524229436" stressxy="-44.7120334992196" tresca="115.910333080712" vonmises="103.881630560614" principal1="84.6944481644155" principal2="-31.2158849162966" />
+        <localnode id="3" stressxx="63.6125156710625" stressyy="-10.1339524229436" stressxy="-44.7120334992196" tresca="115.910333080712" vonmises="103.881630560614" principal1="84.6944481644155" principal2="-31.2158849162966" />
+      </elem>
+      <elem eid="135">
+        <localnode id="1" stressxx="249.936931005766" stressyy="464.072314730175" stressxy="509.644247573997" tresca="1041.53876495494" vonmises="970.079661639701" principal1="877.77400534544" principal2="-163.764759609499" />
+        <localnode id="2" stressxx="249.936931005766" stressyy="464.072314730175" stressxy="509.644247573997" tresca="1041.53876495494" vonmises="970.079661639701" principal1="877.77400534544" principal2="-163.764759609499" />
+        <localnode id="3" stressxx="249.936931005766" stressyy="464.072314730175" stressxy="509.644247573997" tresca="1041.53876495494" vonmises="970.079661639701" principal1="877.77400534544" principal2="-163.764759609499" />
+      </elem>
+      <elem eid="136">
+        <localnode id="1" stressxx="-132.721327922546" stressyy="-132.400188659074" stressxy="-178.317979023603" tresca="356.63610263499" vonmises="336.101676454672" principal1="45.7572930266851" principal2="-310.878809608305" />
+        <localnode id="2" stressxx="-132.721327922546" stressyy="-132.400188659074" stressxy="-178.317979023603" tresca="356.63610263499" vonmises="336.101676454672" principal1="45.7572930266851" principal2="-310.878809608305" />
+        <localnode id="3" stressxx="-132.721327922546" stressyy="-132.400188659074" stressxy="-178.317979023603" tresca="356.63610263499" vonmises="336.101676454672" principal1="45.7572930266851" principal2="-310.878809608305" />
+      </elem>
+      <elem eid="137">
+        <localnode id="1" stressxx="-407.179489553917" stressyy="-450.36457476917" stressxy="-731.940921321778" tresca="1464.51869254255" vonmises="1338.82661542443" principal1="303.487314109732" principal2="-1161.03137843282" />
+        <localnode id="2" stressxx="-407.179489553917" stressyy="-450.36457476917" stressxy="-731.940921321778" tresca="1464.51869254255" vonmises="1338.82661542443" principal1="303.487314109732" principal2="-1161.03137843282" />
+        <localnode id="3" stressxx="-407.179489553917" stressyy="-450.36457476917" stressxy="-731.940921321778" tresca="1464.51869254255" vonmises="1338.82661542443" principal1="303.487314109732" principal2="-1161.03137843282" />
+      </elem>
+      <elem eid="138">
+        <localnode id="1" stressxx="0.466396274160886" stressyy="-18.3290850235877" stressxy="-3.49282073103706" tresca="20.0516658622337" vonmises="19.5274394181041" principal1="1.09448855640341" principal2="-18.9571773058303" />
+        <localnode id="2" stressxx="0.466396274160886" stressyy="-18.3290850235877" stressxy="-3.49282073103706" tresca="20.0516658622337" vonmises="19.5274394181041" principal1="1.09448855640341" principal2="-18.9571773058303" />
+        <localnode id="3" stressxx="0.466396274160886" stressyy="-18.3290850235877" stressxy="-3.49282073103706" tresca="20.0516658622337" vonmises="19.5274394181041" principal1="1.09448855640341" principal2="-18.9571773058303" />
+      </elem>
+      <elem eid="139">
+        <localnode id="1" stressxx="-72.3448250680209" stressyy="-96.9947733637741" stressxy="-125.02017295825" tresca="251.252451803015" vonmises="233.484091111215" principal1="40.9564266856102" principal2="-210.296025117405" />
+        <localnode id="2" stressxx="-72.3448250680209" stressyy="-96.9947733637741" stressxy="-125.02017295825" tresca="251.252451803015" vonmises="233.484091111215" principal1="40.9564266856102" principal2="-210.296025117405" />
+        <localnode id="3" stressxx="-72.3448250680209" stressyy="-96.9947733637741" stressxy="-125.02017295825" tresca="251.252451803015" vonmises="233.484091111215" principal1="40.9564266856102" principal2="-210.296025117405" />
+      </elem>
+      <elem eid="140">
+        <localnode id="1" stressxx="-227.397413767833" stressyy="55.4404364242239" stressxy="-118.56072836967" tresca="369.085132113786" vonmises="330.998756153064" principal1="98.5640773850883" principal2="-270.521054728697" />
+        <localnode id="2" stressxx="-227.397413767833" stressyy="55.4404364242239" stressxy="-118.56072836967" tresca="369.085132113786" vonmises="330.998756153064" principal1="98.5640773850883" principal2="-270.521054728697" />
+        <localnode id="3" stressxx="-227.397413767833" stressyy="55.4404364242239" stressxy="-118.56072836967" tresca="369.085132113786" vonmises="330.998756153064" principal1="98.5640773850883" principal2="-270.521054728697" />
+      </elem>
+      <elem eid="141">
+        <localnode id="1" stressxx="-73.0277430859326" stressyy="-241.36959890895" stressxy="-159.538706517395" tresca="360.762215220651" vonmises="349.747700652264" principal1="23.1824366128844" principal2="-337.579778607767" />
+        <localnode id="2" stressxx="-73.0277430859326" stressyy="-241.36959890895" stressxy="-159.538706517395" tresca="360.762215220651" vonmises="349.747700652264" principal1="23.1824366128844" principal2="-337.579778607767" />
+        <localnode id="3" stressxx="-73.0277430859326" stressyy="-241.36959890895" stressxy="-159.538706517395" tresca="360.762215220651" vonmises="349.747700652264" principal1="23.1824366128844" principal2="-337.579778607767" />
+      </elem>
+      <elem eid="142">
+        <localnode id="1" stressxx="-436.79746058786" stressyy="-567.491064617318" stressxy="-714.014234250562" tresca="1433.99655682427" vonmises="1339.55531957534" principal1="214.854015809548" principal2="-1219.14254101473" />
+        <localnode id="2" stressxx="-436.79746058786" stressyy="-567.491064617318" stressxy="-714.014234250562" tresca="1433.99655682427" vonmises="1339.55531957534" principal1="214.854015809548" principal2="-1219.14254101473" />
+        <localnode id="3" stressxx="-436.79746058786" stressyy="-567.491064617318" stressxy="-714.014234250562" tresca="1433.99655682427" vonmises="1339.55531957534" principal1="214.854015809548" principal2="-1219.14254101473" />
+      </elem>
+      <elem eid="143">
+        <localnode id="1" stressxx="44.7456845944479" stressyy="147.582900509983" stressxy="122.750241050175" tresca="266.169081015738" vonmises="249.76400046572" principal1="229.248833060085" principal2="-36.9202479556533" />
+        <localnode id="2" stressxx="44.7456845944479" stressyy="147.582900509983" stressxy="122.750241050175" tresca="266.169081015738" vonmises="249.76400046572" principal1="229.248833060085" principal2="-36.9202479556533" />
+        <localnode id="3" stressxx="44.7456845944479" stressyy="147.582900509983" stressxy="122.750241050175" tresca="266.169081015738" vonmises="249.76400046572" principal1="229.248833060085" principal2="-36.9202479556533" />
+      </elem>
+      <elem eid="144">
+        <localnode id="1" stressxx="57.9458978453174" stressyy="103.670618607281" stressxy="126.198764049427" tresca="256.505871822015" vonmises="236.381939468622" principal1="209.061194137307" principal2="-47.444677684708" />
+        <localnode id="2" stressxx="57.9458978453174" stressyy="103.670618607281" stressxy="126.198764049427" tresca="256.505871822015" vonmises="236.381939468622" principal1="209.061194137307" principal2="-47.444677684708" />
+        <localnode id="3" stressxx="57.9458978453174" stressyy="103.670618607281" stressxy="126.198764049427" tresca="256.505871822015" vonmises="236.381939468622" principal1="209.061194137307" principal2="-47.444677684708" />
+      </elem>
+      <elem eid="145">
+        <localnode id="1" stressxx="-92.3101802908031" stressyy="33.0974161918375" stressxy="-112.047768323792" tresca="256.799288941619" vonmises="224.356733704943" principal1="98.7932624213266" principal2="-158.006026520292" />
+        <localnode id="2" stressxx="-92.3101802908031" stressyy="33.0974161918375" stressxy="-112.047768323792" tresca="256.799288941619" vonmises="224.356733704943" principal1="98.7932624213266" principal2="-158.006026520292" />
+        <localnode id="3" stressxx="-92.3101802908031" stressyy="33.0974161918375" stressxy="-112.047768323792" tresca="256.799288941619" vonmises="224.356733704943" principal1="98.7932624213266" principal2="-158.006026520292" />
+      </elem>
+      <elem eid="146">
+        <localnode id="1" stressxx="-37.3936680269413" stressyy="28.4183997900512" stressxy="-33.00965288456" tresca="93.2189734152065" vonmises="80.8546326033318" principal1="42.1218525891582" principal2="-51.0971208260483" />
+        <localnode id="2" stressxx="-37.3936680269413" stressyy="28.4183997900512" stressxy="-33.00965288456" tresca="93.2189734152065" vonmises="80.8546326033318" principal1="42.1218525891582" principal2="-51.0971208260483" />
+        <localnode id="3" stressxx="-37.3936680269413" stressyy="28.4183997900512" stressxy="-33.00965288456" tresca="93.2189734152065" vonmises="80.8546326033318" principal1="42.1218525891582" principal2="-51.0971208260483" />
+      </elem>
+      <elem eid="147">
+        <localnode id="1" stressxx="-109.7736937623" stressyy="2.64488935432132" stressxy="-148.572053363383" tresca="317.698847955728" vonmises="280.300844946583" principal1="105.285021773875" principal2="-212.413826181854" />
+        <localnode id="2" stressxx="-109.7736937623" stressyy="2.64488935432132" stressxy="-148.572053363383" tresca="317.698847955728" vonmises="280.300844946583" principal1="105.285021773875" principal2="-212.413826181854" />
+        <localnode id="3" stressxx="-109.7736937623" stressyy="2.64488935432132" stressxy="-148.572053363383" tresca="317.698847955728" vonmises="280.300844946583" principal1="105.285021773875" principal2="-212.413826181854" />
+      </elem>
+      <elem eid="148">
+        <localnode id="1" stressxx="41.5063147147124" stressyy="44.0365090103541" stressxy="120.475362713643" tresca="240.964009692546" vonmises="213.019093388471" principal1="163.253416708806" principal2="-77.7105929837395" />
+        <localnode id="2" stressxx="41.5063147147124" stressyy="44.0365090103541" stressxy="120.475362713643" tresca="240.964009692546" vonmises="213.019093388471" principal1="163.253416708806" principal2="-77.7105929837395" />
+        <localnode id="3" stressxx="41.5063147147124" stressyy="44.0365090103541" stressxy="120.475362713643" tresca="240.964009692546" vonmises="213.019093388471" principal1="163.253416708806" principal2="-77.7105929837395" />
+      </elem>
+      <elem eid="149">
+        <localnode id="1" stressxx="-34.9891942521182" stressyy="-48.3486744024553" stressxy="-44.0059279226884" tresca="89.0200116784684" vonmises="87.6340227731087" principal1="2.84107151194743" principal2="-86.178940166521" />
+        <localnode id="2" stressxx="-34.9891942521182" stressyy="-48.3486744024553" stressxy="-44.0059279226884" tresca="89.0200116784684" vonmises="87.6340227731087" principal1="2.84107151194743" principal2="-86.178940166521" />
+        <localnode id="3" stressxx="-34.9891942521182" stressyy="-48.3486744024553" stressxy="-44.0059279226884" tresca="89.0200116784684" vonmises="87.6340227731087" principal1="2.84107151194743" principal2="-86.178940166521" />
+      </elem>
+      <elem eid="150">
+        <localnode id="1" stressxx="-143.678066914024" stressyy="-118.121983640918" stressxy="-177.935800615678" tresca="356.788046261687" vonmises="335.571302533554" principal1="47.4939978533723" principal2="-309.294048408314" />
+        <localnode id="2" stressxx="-143.678066914024" stressyy="-118.121983640918" stressxy="-177.935800615678" tresca="356.788046261687" vonmises="335.571302533554" principal1="47.4939978533723" principal2="-309.294048408314" />
+        <localnode id="3" stressxx="-143.678066914024" stressyy="-118.121983640918" stressxy="-177.935800615678" tresca="356.788046261687" vonmises="335.571302533554" principal1="47.4939978533723" principal2="-309.294048408314" />
+      </elem>
+      <reactions>
+        <forcex nid="50" value="-62.0589043189082" />
+        <forcey nid="50" value="531.567360360763" />
+        <momz nid="50" value="0" />
+        <forcex nid="49" value="-327.413853868968" />
+        <forcey nid="49" value="-121.273899231737" />
+        <momz nid="49" value="0" />
+        <forcex nid="48" value="2171.50188820907" />
+        <forcey nid="48" value="2526.93323278262" />
+        <momz nid="48" value="0" />
+        <forcex nid="47" value="-581.587990512715" />
+        <forcey nid="47" value="-1077.16013252432" />
+        <momz nid="47" value="0" />
+        <forcex nid="46" value="-2263.12621521463" />
+        <forcey nid="46" value="-2201.39526423091" />
+        <momz nid="46" value="0" />
+        <forcex nid="45" value="1062.68507570629" />
+        <forcey nid="45" value="391.32870284384" />
+        <momz nid="45" value="0" />
+      </reactions>
+    </results>
+  </solution>
+</liml8>
